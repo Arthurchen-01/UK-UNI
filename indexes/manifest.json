@@ -1,0 +1,1108 @@
+{
+  "repo": "Arthurchen-01/UK-UNI",
+  "repo_url": "https://github.com/Arthurchen-01/UK-UNI",
+  "raw_base": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/",
+  "live_console": "https://england.samuraiguan.cloud/",
+  "live_foi_ui": "https://england.samuraiguan.cloud/foi",
+  "live_api": {
+    "stats": "https://england.samuraiguan.cloud/api/foi/stats",
+    "search": "https://england.samuraiguan.cloud/api/foi/search?q=<keyword>&school=<CAM_ALL|CAM|CAM_COL|OXF_ALL|OXF|OXF_COL|IC|UCL|LSE|KCL|EDI|ALL>&category=<cat>&year=<yr>&has_att=1&page=1&limit=30",
+    "detail": "https://england.samuraiguan.cloud/api/foi/detail?slug=<slug>"
+  },
+  "coverage": {
+    "qs_2027_uk_top5": [
+      {
+        "rank_uk": 1,
+        "qs_2027": 2,
+        "name": "Imperial College London",
+        "group": "G5 + QS5"
+      },
+      {
+        "rank_uk": 2,
+        "qs_2027": 4,
+        "name": "University of Oxford",
+        "group": "G5 + QS5"
+      },
+      {
+        "rank_uk": 3,
+        "qs_2027": 6,
+        "name": "University of Cambridge",
+        "group": "G5 + QS5"
+      },
+      {
+        "rank_uk": 4,
+        "qs_2027": 8,
+        "name": "UCL",
+        "group": "G5 + QS5"
+      },
+      {
+        "rank_uk": 5,
+        "qs_2027": 35,
+        "name": "University of Edinburgh",
+        "group": "QS5"
+      }
+    ],
+    "also_included": [
+      {
+        "qs_2027": null,
+        "name": "London School of Economics (LSE)",
+        "group": "G5"
+      },
+      {
+        "qs_2027": 37,
+        "name": "King's College London (KCL)",
+        "group": "UK7 (QS 2026 #31)"
+      }
+    ],
+    "master_wdtk_foi_rows": 17412,
+    "kcl_edinburgh_admissions_slug_rows": 2197,
+    "interview_catalog_rows": 609,
+    "spreadsheets_index_rows": 2730,
+    "uk6_dashboard_programmes": 596,
+    "uatuk_2027_rows": 112
+  },
+  "totals": {
+    "files": 129,
+    "total_bytes": 37319200,
+    "total_mb": 35.59,
+    "largest_file": {
+      "path": "indexes/master_foi_index_all.csv",
+      "bytes": 13644828,
+      "mb": 13.01
+    }
+  },
+  "files": [
+    {
+      "path": "AI_PROMPT_选校体检提示词.md",
+      "category": "root",
+      "bytes": 10005,
+      "rows": null,
+      "sha256": "4a9a16b77deb1e6071bb0b8dd3a3d6796117e391a68326ad96ce2dede03c5e29",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/AI_PROMPT_选校体检提示词.md"
+    },
+    {
+      "path": "data/cambridge/CAM_ESAT_1014_H100_accepted_asia_china.csv",
+      "category": "data",
+      "bytes": 2150,
+      "rows": 50,
+      "sha256": "04c7ea3eadf2593a097ea136e15322e38e7a07d3ac5b408b04ce6e3fb71dd3ea",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/cambridge/CAM_ESAT_1014_H100_accepted_asia_china.csv"
+    },
+    {
+      "path": "data/cambridge/CAM_ESAT_243_BCF0_bycollege.csv",
+      "category": "data",
+      "bytes": 1838,
+      "rows": 29,
+      "sha256": "771d99d1725c6b5cfa93b278d2d86c2477427f459b20bd8b4738305dba4a734a",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/cambridge/CAM_ESAT_243_BCF0_bycollege.csv"
+    },
+    {
+      "path": "data/cambridge/CAM_FOI_2026_902_verified_29colleges_ESAT.csv",
+      "category": "data",
+      "bytes": 15030,
+      "rows": 109,
+      "sha256": "56d1835749e0135a761fcc19f826e95851981b7f104cab1ff9df728f0bac2a1e",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/cambridge/CAM_FOI_2026_902_verified_29colleges_ESAT.csv"
+    },
+    {
+      "path": "data/cambridge/CAM_H100_2025_2026_apps_offers_home_intl_bycollege.csv",
+      "category": "data",
+      "bytes": 4188,
+      "rows": 58,
+      "sha256": "25b6ea6cd7c962d4ddd22eed2026001280c05548ea60e68f4ca8e6b265f88e39",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/cambridge/CAM_H100_2025_2026_apps_offers_home_intl_bycollege.csv"
+    },
+    {
+      "path": "data/cambridge/CAM_H100_2025_applicant_level.csv",
+      "category": "data",
+      "bytes": 191214,
+      "rows": 3179,
+      "sha256": "0cf87f5acd95cf00dfe51f154155609f0540d5c0ead4905ff9d22e8a94f671a8",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/cambridge/CAM_H100_2025_applicant_level.csv"
+    },
+    {
+      "path": "data/cambridge/CAM_H100_2025_esat_home_intl_minavgmax.csv",
+      "category": "data",
+      "bytes": 522,
+      "rows": 6,
+      "sha256": "65ac147fb671b3fbfb0504680db18679e595f2b24557db31a629d882f4c858ba",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/cambridge/CAM_H100_2025_esat_home_intl_minavgmax.csv"
+    },
+    {
+      "path": "data/cambridge/CAM_H100_2025_esat_minavgmax_by_college.csv",
+      "category": "data",
+      "bytes": 3792,
+      "rows": 29,
+      "sha256": "1203a7f32f2640a9449a89a679f00eae28541af81fd13a2ba95576a1b6303cb3",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/cambridge/CAM_H100_2025_esat_minavgmax_by_college.csv"
+    },
+    {
+      "path": "data/cambridge/CAM_H100_2025_offer_conditions_final.csv",
+      "category": "data",
+      "bytes": 72717,
+      "rows": 354,
+      "sha256": "b73c5bcf8183f7681859591ad6e063885fe3a0880cf4a31c6ac1e6c438edc9c2",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/cambridge/CAM_H100_2025_offer_conditions_final.csv"
+    },
+    {
+      "path": "data/cambridge/CAM_H100_China_vs_All_2020_2025_by_year.csv",
+      "category": "data",
+      "bytes": 3894,
+      "rows": 72,
+      "sha256": "6287676b40c662a674d0bfe4daa9eab23d287b083e53a750d7c4af0c3a26cefb",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/cambridge/CAM_H100_China_vs_All_2020_2025_by_year.csv"
+    },
+    {
+      "path": "data/cambridge/CAM_LNAT_Law_M100_2023_2025.csv",
+      "category": "data",
+      "bytes": 2319,
+      "rows": 29,
+      "sha256": "5d2b2d093d1721a8f32db8e519f474dee1c88c8acfbe60f309e62748688dc182",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/cambridge/CAM_LNAT_Law_M100_2023_2025.csv"
+    },
+    {
+      "path": "data/cambridge/CAM_TMUA_2025_2026_minavgmax_by_college.csv",
+      "category": "data",
+      "bytes": 4553,
+      "rows": 56,
+      "sha256": "c6d2f22da6b7b673788aa5c81f93614a9c709e015e5fff7ffd3dac6272f3759c",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/cambridge/CAM_TMUA_2025_2026_minavgmax_by_college.csv"
+    },
+    {
+      "path": "data/cambridge/international_students_detailed_matrix.csv",
+      "category": "data",
+      "bytes": 816602,
+      "rows": 16413,
+      "sha256": "aebfd96e3b9c4237d0cd1f4289aca84e4b0f764e1ecc62b325a6defce5cf4896",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/cambridge/international_students_detailed_matrix.csv"
+    },
+    {
+      "path": "data/cambridge/mature_colleges_rds_15yr_direct_vs_open_pool.csv",
+      "category": "data",
+      "bytes": 73126,
+      "rows": 1146,
+      "sha256": "a4b6028cf648f4c154698bc69529a1a9ac00274148cc4f9f33fd4e55c8593ca1",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/cambridge/mature_colleges_rds_15yr_direct_vs_open_pool.csv"
+    },
+    {
+      "path": "data/cambridge/mature_colleges_school_type_5yr.csv",
+      "category": "data",
+      "bytes": 105917,
+      "rows": 1313,
+      "sha256": "56d3f871fbf565d00f39c5be5fed49145c0da97620a9998d988344b750e98206",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/cambridge/mature_colleges_school_type_5yr.csv"
+    },
+    {
+      "path": "data/cambridge/mature_colleges_winter_pool_by_domicile.csv",
+      "category": "data",
+      "bytes": 99364,
+      "rows": 1712,
+      "sha256": "f483c5de819e3d763e3f10c97d9a819485d2c9b6b7225734d01906bb227ee74f",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/cambridge/mature_colleges_winter_pool_by_domicile.csv"
+    },
+    {
+      "path": "data/cambridge/rds_college_course_14dims_15yr.csv",
+      "category": "data",
+      "bytes": 586035,
+      "rows": 9087,
+      "sha256": "5bbbdea90dda74868d3d89592384358c344ece129f3a65a7369c338a5cdb4c6b",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/cambridge/rds_college_course_14dims_15yr.csv"
+    },
+    {
+      "path": "data/cambridge/target_courses_alevel_grades_profile.csv",
+      "category": "data",
+      "bytes": 10053,
+      "rows": 213,
+      "sha256": "3a95bddb6ef7d50f85dd1dfc1ddc801d40d2c777f65962379c967f0c21d1844d",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/cambridge/target_courses_alevel_grades_profile.csv"
+    },
+    {
+      "path": "data/edinburgh/edinburgh_medicine_domicile_foi2026_00855.csv",
+      "category": "data",
+      "bytes": 2520,
+      "rows": 118,
+      "sha256": "893f3d510c7baabf5142e503b51043d80b2526b771089a76653bb5471569c1ae",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/edinburgh/edinburgh_medicine_domicile_foi2026_00855.csv"
+    },
+    {
+      "path": "data/edinburgh/edinburgh_ug_2025_2026_overseas_vs_home_wide.csv",
+      "category": "data",
+      "bytes": 19881,
+      "rows": 169,
+      "sha256": "16b4c92515bd9d42491989214327e2652ae0f0b2ed78504584b19cd75b12d5f3",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/edinburgh/edinburgh_ug_2025_2026_overseas_vs_home_wide.csv"
+    },
+    {
+      "path": "data/edinburgh/edinburgh_ug_china_vs_all_2023_2025.csv",
+      "category": "data",
+      "bytes": 95184,
+      "rows": 1110,
+      "sha256": "1b9a723463677568cdbf5f72300c5b63081c109f699a1f856f477d19a09b600c",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/edinburgh/edinburgh_ug_china_vs_all_2023_2025.csv"
+    },
+    {
+      "path": "data/imperial/IC_achieved_alevel_by_dept_2025.csv",
+      "category": "data",
+      "bytes": 1223,
+      "rows": 18,
+      "sha256": "541e6f3657e32565371ed7fc10578573cd719c045288d24888f23519f4bcf07e",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/imperial/IC_achieved_alevel_by_dept_2025.csv"
+    },
+    {
+      "path": "data/imperial/IC_ap_only_offers_2022_2025.csv",
+      "category": "data",
+      "bytes": 699,
+      "rows": 17,
+      "sha256": "b3b26a2c889997ea23dd64bc18208f1857de3f2951d4d98086f4f88ff9d736e6",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/imperial/IC_ap_only_offers_2022_2025.csv"
+    },
+    {
+      "path": "data/imperial/IC_china_2023_2025_official_foi.csv",
+      "category": "data",
+      "bytes": 5057,
+      "rows": 67,
+      "sha256": "1cf7d97cbd61a6fd2b3d1ab04a4ca636a3ab47d990827acb9abceaa01479968b",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/imperial/IC_china_2023_2025_official_foi.csv"
+    },
+    {
+      "path": "data/imperial/ic_dashboard_data.json",
+      "category": "data",
+      "bytes": 866632,
+      "rows": null,
+      "sha256": "40296197462efd72ad429571f1c8c668650017f9dc53355d037228406933cf00",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/imperial/ic_dashboard_data.json"
+    },
+    {
+      "path": "data/imperial/IC_esat_dept_bin_outcome_2025.csv",
+      "category": "data",
+      "bytes": 9373,
+      "rows": 159,
+      "sha256": "e507c38412b2fcb68a1073d982ad72b8c31dcba7f2113eddfbe22b78dc218543",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/imperial/IC_esat_dept_bin_outcome_2025.csv"
+    },
+    {
+      "path": "data/imperial/IC_outcomes_by_interview_stage.csv",
+      "category": "data",
+      "bytes": 669,
+      "rows": 8,
+      "sha256": "dabfff8670fc20b37cc9b1095b6b713323d7836b6228eada01fdbd552597a9dd",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/imperial/IC_outcomes_by_interview_stage.csv"
+    },
+    {
+      "path": "data/imperial/IC_tmua_dept_bin_outcome_2025.csv",
+      "category": "data",
+      "bytes": 4985,
+      "rows": 85,
+      "sha256": "ae60db8a68e33b5abd4cc3b8ea053ed86926a2093b847f56b5e2c889624dea25",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/imperial/IC_tmua_dept_bin_outcome_2025.csv"
+    },
+    {
+      "path": "data/kcl/KCL_China_vs_all_2024.csv",
+      "category": "data",
+      "bytes": 18962,
+      "rows": 148,
+      "sha256": "d93c7d0f5fd5df63b7103e4dcdf25b420dd482e17c5f89ca50ab7bfc4fe626b2",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/kcl/KCL_China_vs_all_2024.csv"
+    },
+    {
+      "path": "data/kcl/KCL_China_vs_all_5cyc.csv",
+      "category": "data",
+      "bytes": 81169,
+      "rows": 595,
+      "sha256": "646a961dde00a18e0d3b90e687317a93655992c9cb5f1c9338ae0bafa09162a4",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/kcl/KCL_China_vs_all_5cyc.csv"
+    },
+    {
+      "path": "data/kcl/KCL_med_funnel_5cyc.csv",
+      "category": "data",
+      "bytes": 1132,
+      "rows": 30,
+      "sha256": "f82b3055da79d0ef2dce6e957adaf261349c87b8f71acb31dc5c7696d9a54851",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/kcl/KCL_med_funnel_5cyc.csv"
+    },
+    {
+      "path": "data/kcl/KCL_official_admissions_5cyc_fixed.csv",
+      "category": "data",
+      "bytes": 384010,
+      "rows": 2668,
+      "sha256": "88cb316459b26803cde1fe18f1c71a6deae51ea69672e3401ecb305b3197a30b",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/kcl/KCL_official_admissions_5cyc_fixed.csv"
+    },
+    {
+      "path": "data/lse/lse_2020_21_nat.csv",
+      "category": "data",
+      "bytes": 654815,
+      "rows": 9109,
+      "sha256": "9ae9ca5e91e3bd2b713f70e864527557cfc16b2e1bf8d2b0e91633144c699196",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_2020_21_nat.csv"
+    },
+    {
+      "path": "data/lse/lse_2025_by_subject.csv",
+      "category": "data",
+      "bytes": 646,
+      "rows": 9,
+      "sha256": "e596114f94895403faea7ad700c11bff1a32f16d5d90f0a12d85f916a7f97f0c",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_2025_by_subject.csv"
+    },
+    {
+      "path": "data/lse/lse_2025_home_vs_intl.csv",
+      "category": "data",
+      "bytes": 274,
+      "rows": 2,
+      "sha256": "b4e8bb72c6df3f120537a61d0740f35fab6417f4e0011ddd1112c3064b2d3eb0",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_2025_home_vs_intl.csv"
+    },
+    {
+      "path": "data/lse/lse_2025_track.csv",
+      "category": "data",
+      "bytes": 259,
+      "rows": 1,
+      "sha256": "f26d06a241a4d30a158c32e6ae678b7243bcde467db48269ea97816faa3ab56f",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_2025_track.csv"
+    },
+    {
+      "path": "data/lse/lse_china_2020_21_ug.csv",
+      "category": "data",
+      "bytes": 1846,
+      "rows": 38,
+      "sha256": "ee12aacfcda817870763b6d15ce79018bdf433d1efa8454897691d47421a1780",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_china_2020_21_ug.csv"
+    },
+    {
+      "path": "data/lse/lse_china_2021_22_ug_by_prog.csv",
+      "category": "data",
+      "bytes": 3102,
+      "rows": 55,
+      "sha256": "c6cd5dd485d9e00dad149745f9554d44ade332827bec0f8427199fa1d7b1ce0f",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_china_2021_22_ug_by_prog.csv"
+    },
+    {
+      "path": "data/lse/lse_china_ug_2yr.csv",
+      "category": "data",
+      "bytes": 2032,
+      "rows": 38,
+      "sha256": "f3b5f8bca11c43907b1349274a2eba56b383b4210f05ef5e897d0f4013586134",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_china_ug_2yr.csv"
+    },
+    {
+      "path": "data/lse/lse_china_ug_2yr_aligned.csv",
+      "category": "data",
+      "bytes": 1975,
+      "rows": 34,
+      "sha256": "445cb7bd4da6f2fd550a1d8eb99a2ca6edbc14259668dd7f2c38ec8c0119aa66",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_china_ug_2yr_aligned.csv"
+    },
+    {
+      "path": "data/lse/lse_chinese_ug_2020_21.csv",
+      "category": "data",
+      "bytes": 2220,
+      "rows": 38,
+      "sha256": "017c201d701979293532a5321263de7538664a00b5e7edbb217377ff30b4dc86",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_chinese_ug_2020_21.csv"
+    },
+    {
+      "path": "data/lse/lse_chinese_ug_2021_22.csv",
+      "category": "data",
+      "bytes": 2984,
+      "rows": 39,
+      "sha256": "e63ae8b2668ceb977b20693ff916ee68c309731343bfe02e3951bd665eacb2a5",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_chinese_ug_2021_22.csv"
+    },
+    {
+      "path": "data/lse/lse_cn_programme_3yr.csv",
+      "category": "data",
+      "bytes": 3914,
+      "rows": 42,
+      "sha256": "3fcb3e8badf856cf1f333d38f23f741f0d55e98e5def58821c7f3d6302af1048",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_cn_programme_3yr.csv"
+    },
+    {
+      "path": "data/lse/lse_cn_programme_3yr.md",
+      "category": "data",
+      "bytes": 4108,
+      "rows": null,
+      "sha256": "134fac1266c2ea4256882db0a4cbce39ef0e5f7e28b0d5835c34ae61839dd296",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_cn_programme_3yr.md"
+    },
+    {
+      "path": "data/lse/lse_course_offer_rates_3rdparty.csv",
+      "category": "data",
+      "bytes": 2203,
+      "rows": 40,
+      "sha256": "e52abe6cdde277dad644d6098ce275ee49518d37cff4d225adf69e1419389637",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_course_offer_rates_3rdparty.csv"
+    },
+    {
+      "path": "data/lse/lse_department_apps_offers_2024_2027.csv",
+      "category": "data",
+      "bytes": 6580,
+      "rows": 93,
+      "sha256": "48fda356d023e4a16bc7aa9b375500eac4be13c3e0e5e74fc9a16df202f35ef1",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_department_apps_offers_2024_2027.csv"
+    },
+    {
+      "path": "data/lse/LSE_DeptBreakdown_raw.csv",
+      "category": "data",
+      "bytes": 748,
+      "rows": 83,
+      "sha256": "fb9f8e4ed5e843afada4d5b69588371d533328c4ed8d3a6aec38a7d47e68d3ee",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/LSE_DeptBreakdown_raw.csv"
+    },
+    {
+      "path": "data/lse/LSE_foi_refusals_2026.csv",
+      "category": "data",
+      "bytes": 759,
+      "rows": 4,
+      "sha256": "a52db03226f625e185fb3add0f0cc81dfa399d9b25aae8810de7e09a4b980eb4",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/LSE_foi_refusals_2026.csv"
+    },
+    {
+      "path": "data/lse/lse_general_course_2024_2027.csv",
+      "category": "data",
+      "bytes": 4670,
+      "rows": 57,
+      "sha256": "a378c4b494bf86d061792a4b13a82f636e8c4dcacd16f7f1f926f48865fd977f",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_general_course_2024_2027.csv"
+    },
+    {
+      "path": "data/lse/lse_level_totals.csv",
+      "category": "data",
+      "bytes": 3336,
+      "rows": 58,
+      "sha256": "24f8f9b63444da23a0c5be139490b41ddb33d3fcb1829e11a09a331c2dfa482f",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_level_totals.csv"
+    },
+    {
+      "path": "data/lse/lse_ofs_attainment_2026.csv",
+      "category": "data",
+      "bytes": 9559,
+      "rows": 120,
+      "sha256": "06539a3ff40d0e03f289a8f177d3de1bd3dbceec90f9eb4a078afdea77e60122",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_ofs_attainment_2026.csv"
+    },
+    {
+      "path": "data/lse/lse_prog_2020_21_full.csv",
+      "category": "data",
+      "bytes": 23663,
+      "rows": 390,
+      "sha256": "1fda9bfbae5367b65f88cd581b12acce1884b8d41a0cc007248c2e40685d6281",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_prog_2020_21_full.csv"
+    },
+    {
+      "path": "data/lse/lse_prog_2021_22_full.csv",
+      "category": "data",
+      "bytes": 48126,
+      "rows": 503,
+      "sha256": "5d717b385e7cb4ae7c9917c70ae6ab45d3ea97026a5945313e4f0d7da8804766",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_prog_2021_22_full.csv"
+    },
+    {
+      "path": "data/lse/lse_programme_apps_offers_2024_2027.csv",
+      "category": "data",
+      "bytes": 6151,
+      "rows": 93,
+      "sha256": "d2c6e3a9055b05191dce3c702229a418279563406373efc40c8f14ec1def4d91",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_programme_apps_offers_2024_2027.csv"
+    },
+    {
+      "path": "data/lse/lse_programme_clean_2024_2027.csv",
+      "category": "data",
+      "bytes": 65124,
+      "rows": 798,
+      "sha256": "9d9cf0f91c3c4720368a6a6d268e771b3568cde3f875c8eab80d04e0079c490c",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_programme_clean_2024_2027.csv"
+    },
+    {
+      "path": "data/lse/lse_programme_full_2024_2027.csv",
+      "category": "data",
+      "bytes": 62818,
+      "rows": 798,
+      "sha256": "200816260afec9ced5b08bf4191b99dec1f4b27b3d9e6c94ad9eb4b4592abea8",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_programme_full_2024_2027.csv"
+    },
+    {
+      "path": "data/lse/lse_programme_type_apps_offers_2024_2027.csv",
+      "category": "data",
+      "bytes": 427,
+      "rows": 6,
+      "sha256": "46b362ea39c64171ba999c6893d5a3113bc7f968847a1d0877ae3c9b5c29fc22",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_programme_type_apps_offers_2024_2027.csv"
+    },
+    {
+      "path": "data/lse/lse_stat_tablee.csv",
+      "category": "data",
+      "bytes": 204366,
+      "rows": 2045,
+      "sha256": "56753ca1fd078fa064a7d485db666eab059d7de60c7e6381a44dcd0352914a3f",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_stat_tablee.csv"
+    },
+    {
+      "path": "data/lse/lse_stat_tablef.csv",
+      "category": "data",
+      "bytes": 12412,
+      "rows": 195,
+      "sha256": "76702cf779d3f6ade2642ce4305a3bb52f58d127c80602b53a74771ed3a932f0",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_stat_tablef.csv"
+    },
+    {
+      "path": "data/lse/lse_stat_tablei.csv",
+      "category": "data",
+      "bytes": 75313,
+      "rows": 2745,
+      "sha256": "6b367ba47f6b76ae8ef44e27920ea02f0a4def81534b724398e80a9bedad69a9",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_stat_tablei.csv"
+    },
+    {
+      "path": "data/lse/lse_tableau_2024_2027_long.csv",
+      "category": "data",
+      "bytes": 39610,
+      "rows": 592,
+      "sha256": "0220675011e91d56c1a3e344d4aea1d7a4e33f7dc49c268f30433dff58156341",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_tableau_2024_2027_long.csv"
+    },
+    {
+      "path": "data/lse/LSE_Tableau_本科录取_2024-2026.csv",
+      "category": "data",
+      "bytes": 2525,
+      "rows": 54,
+      "sha256": "641661910b442d086057e81de0127512e85d4fc3d07fe4a1b6af5443d516f5b3",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/LSE_Tableau_本科录取_2024-2026.csv"
+    },
+    {
+      "path": "data/lse/lse_ucas_domicile_timeseries.csv",
+      "category": "data",
+      "bytes": 5174,
+      "rows": 90,
+      "sha256": "cdd3a1ba71c5063240b333b8d18da8ce84b01192a4c7798226f1fd0fdf2bf5f8",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_ucas_domicile_timeseries.csv"
+    },
+    {
+      "path": "data/lse/lse_ucas_qualification.csv",
+      "category": "data",
+      "bytes": 5348,
+      "rows": 113,
+      "sha256": "69905cfe8903ed1e3754d44f20141d618fd28a1b8db8f0bb02d65bf6b53595c8",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_ucas_qualification.csv"
+    },
+    {
+      "path": "data/lse/lse_ucas_subject_timeseries.csv",
+      "category": "data",
+      "bytes": 4381,
+      "rows": 66,
+      "sha256": "7edb95c4f9722b42dffb6acc2078e601e1dacb78cc03e9dec5949f7a9b5c7522",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_ucas_subject_timeseries.csv"
+    },
+    {
+      "path": "data/lse/lse_ug_by_nationality.csv",
+      "category": "data",
+      "bytes": 211159,
+      "rows": 4305,
+      "sha256": "ea111eea61beaf91a176120c85540fd5390c7eb7162468aeb69041489a0e5a77",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_ug_by_nationality.csv"
+    },
+    {
+      "path": "data/lse/lse_ug_by_nationality_2020_21.csv",
+      "category": "data",
+      "bytes": 183997,
+      "rows": 2026,
+      "sha256": "b663bebcce0ed2bbb4bc644800911ed70a990129728ef0a20a2188f72d8c4679",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_ug_by_nationality_2020_21.csv"
+    },
+    {
+      "path": "data/lse/lse_ug_by_nationality_2021_22.csv",
+      "category": "data",
+      "bytes": 230321,
+      "rows": 2192,
+      "sha256": "be20a217ddd473abf5b5d6e4884d0c9343b9559ee4c9775d10aedeb1632e8540",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_ug_by_nationality_2021_22.csv"
+    },
+    {
+      "path": "data/lse/lse_ug_by_programme_2020_21.csv",
+      "category": "data",
+      "bytes": 4283,
+      "rows": 61,
+      "sha256": "dc26dff1593a19f80d187379478e23de385d8330803825e857a71662b5713b30",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_ug_by_programme_2020_21.csv"
+    },
+    {
+      "path": "data/lse/lse_ug_by_programme_2021_22.csv",
+      "category": "data",
+      "bytes": 5226,
+      "rows": 60,
+      "sha256": "1829729459cc07641e1091ae2c65f7988511a27d6fd1c3cd1c0848a413f91b1f",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_ug_by_programme_2021_22.csv"
+    },
+    {
+      "path": "data/lse/LSE_UG_Degree_按Domicile_三学年.csv",
+      "category": "data",
+      "bytes": 17810,
+      "rows": 603,
+      "sha256": "70cc6633a7ef62acda18e271f6e429e740267cef740670faf91acebd7e11e362",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/LSE_UG_Degree_按Domicile_三学年.csv"
+    },
+    {
+      "path": "data/lse/LSE_UG_Degree_按Nationality_三学年.csv",
+      "category": "data",
+      "bytes": 17587,
+      "rows": 591,
+      "sha256": "23c3bec4308cdfa028ff66bbef422c5cd887a4b0337921866baaae8b3ef8ddaa",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/LSE_UG_Degree_按Nationality_三学年.csv"
+    },
+    {
+      "path": "data/lse/lse_ug_departments.csv",
+      "category": "data",
+      "bytes": 2758,
+      "rows": 79,
+      "sha256": "2252d32d3104fc4f4e0676bf492aeb640d8d3cadfdc9c89ea2b7949580854c87",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_ug_departments.csv"
+    },
+    {
+      "path": "data/lse/lse_ug_nationality_summary_2020_21.csv",
+      "category": "data",
+      "bytes": 2714,
+      "rows": 94,
+      "sha256": "0402082abb6ff090938e79aad37028232f458e3ba8bb4b8e42d0bec59f878f97",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_ug_nationality_summary_2020_21.csv"
+    },
+    {
+      "path": "data/lse/lse_ug_nationality_summary_2021_22.csv",
+      "category": "data",
+      "bytes": 2629,
+      "rows": 94,
+      "sha256": "5b331911e40141f92f0ba8698a60f83bec063c14e6f7240342e2fc731353b2c1",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_ug_nationality_summary_2021_22.csv"
+    },
+    {
+      "path": "data/lse/lse_ug_programme_2024_2027.csv",
+      "category": "data",
+      "bytes": 10188,
+      "rows": 135,
+      "sha256": "1cbd1cac6ad59266a9ba8b45304a74b0eaa05acd9d8238000db469f53f9cea13",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_ug_programme_2024_2027.csv"
+    },
+    {
+      "path": "data/lse/lse_ug_programmes.csv",
+      "category": "data",
+      "bytes": 5893,
+      "rows": 85,
+      "sha256": "c347747e69ec031d28fac2fdf3547f51779c4d20d791b2d75d0985d21d8e60d3",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_ug_programmes.csv"
+    },
+    {
+      "path": "data/lse/lse_ug_raw.csv",
+      "category": "data",
+      "bytes": 306581,
+      "rows": 5569,
+      "sha256": "81c756d6e7b289858cb1ff81fcc74c6b9da5a126133dad31ecfc15e8b0ef8e0d",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/lse_ug_raw.csv"
+    },
+    {
+      "path": "data/lse/LSE_专业类型三学年_2024_2027.csv",
+      "category": "data",
+      "bytes": 901,
+      "rows": 15,
+      "sha256": "ecc1284f101b75149aaf8833cd4f6e0879ee66da61d9e3c309fc9ff62eaeeeb9",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/LSE_专业类型三学年_2024_2027.csv"
+    },
+    {
+      "path": "data/lse/LSE_系级×专业类型三学年_2024_2027.csv",
+      "category": "data",
+      "bytes": 5457,
+      "rows": 93,
+      "sha256": "92f1b31a170e09f1fbce5be6d279c036c555be2affcc9c34a4d9a1d433193441",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/lse/LSE_系级×专业类型三学年_2024_2027.csv"
+    },
+    {
+      "path": "data/oxford/oxford_2025_by_subject.csv",
+      "category": "data",
+      "bytes": 1076,
+      "rows": 15,
+      "sha256": "4806c51d65b6305bc863977e82c25206810e4723c20a7a7b57f8842447c05480",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/oxford/oxford_2025_by_subject.csv"
+    },
+    {
+      "path": "data/oxford/oxford_2025_home_vs_intl.csv",
+      "category": "data",
+      "bytes": 277,
+      "rows": 2,
+      "sha256": "1f58d2b73405725af20152c1e8e4602f4f6dffc41a282a8543a31258d3203e05",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/oxford/oxford_2025_home_vs_intl.csv"
+    },
+    {
+      "path": "data/oxford/oxford_2025_track.csv",
+      "category": "data",
+      "bytes": 259,
+      "rows": 1,
+      "sha256": "91c68f8f82b8d55eab773aae5f8d8380dc3763679afb9f3dce7093d97c171d40",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/oxford/oxford_2025_track.csv"
+    },
+    {
+      "path": "data/oxford/oxford_alevel_grade_profile_2025.csv",
+      "category": "data",
+      "bytes": 482,
+      "rows": 15,
+      "sha256": "62254fefad3464d8603150bb25f607429dff675cadb2f56f5af3b484a87e70f9",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/oxford/oxford_alevel_grade_profile_2025.csv"
+    },
+    {
+      "path": "data/oxford/oxford_by_domicile_2021_2025.csv",
+      "category": "data",
+      "bytes": 622,
+      "rows": 15,
+      "sha256": "998fdf427ea618352a047ccc02251077986cb081fcfffbfaebd57c365dc77726",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/oxford/oxford_by_domicile_2021_2025.csv"
+    },
+    {
+      "path": "data/oxford/oxford_college_profile_2023_2025.csv",
+      "category": "data",
+      "bytes": 8003,
+      "rows": 27,
+      "sha256": "fbe52cea77bb045b12aabf5ef32c514154428b3cded1819d8af85ecc81fb11e0",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/oxford/oxford_college_profile_2023_2025.csv"
+    },
+    {
+      "path": "data/oxford/oxford_course_admission_requirements_2027.csv",
+      "category": "data",
+      "bytes": 6955,
+      "rows": 52,
+      "sha256": "e3abf40b7cdae48f773363162374af2dd7e95c459bbe822d9e168e88a7a665c6",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/oxford/oxford_course_admission_requirements_2027.csv"
+    },
+    {
+      "path": "data/oxford/oxford_hardest_courses_2023_2025.csv",
+      "category": "data",
+      "bytes": 249,
+      "rows": 10,
+      "sha256": "e3613e2c002263cda9cc387aa162731b257960d108b5bc3207b413fecee0a0f1",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/oxford/oxford_hardest_courses_2023_2025.csv"
+    },
+    {
+      "path": "data/oxford/oxford_top_countries_2023_2025.csv",
+      "category": "data",
+      "bytes": 298,
+      "rows": 12,
+      "sha256": "aff6f9fe29d5e363530b5a661fd44ad48b1cebcd0c737ca7bb6b9f3cdbc3d660",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/oxford/oxford_top_countries_2023_2025.csv"
+    },
+    {
+      "path": "data/oxford/oxford_ucas_domicile_timeseries.csv",
+      "category": "data",
+      "bytes": 5474,
+      "rows": 90,
+      "sha256": "4d2bd7b12162286a820b78f5b5d1fa628f0ea1204ed35155e2d7ea59ac05f3ce",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/oxford/oxford_ucas_domicile_timeseries.csv"
+    },
+    {
+      "path": "data/oxford/oxford_ucas_qualification.csv",
+      "category": "data",
+      "bytes": 5779,
+      "rows": 113,
+      "sha256": "5e90043fe03c501045fe71934d39e7adbdab2d18424db2481513717c57f87edd",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/oxford/oxford_ucas_qualification.csv"
+    },
+    {
+      "path": "data/oxford/oxford_ucas_subject_timeseries.csv",
+      "category": "data",
+      "bytes": 7890,
+      "rows": 112,
+      "sha256": "384c3044b532112b5e4136a1ab9cb949adbf0e5937e99ad85084b58321bd9f80",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/oxford/oxford_ucas_subject_timeseries.csv"
+    },
+    {
+      "path": "data/oxford/oxford_ug_admissions_statistics_2021_2025.csv",
+      "category": "data",
+      "bytes": 15687,
+      "rows": 194,
+      "sha256": "1d7629899f56565b691e23b3bf7d70f7733681162179137961afaa517be1eb3e",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/oxford/oxford_ug_admissions_statistics_2021_2025.csv"
+    },
+    {
+      "path": "data/uatuk_2027_course_list_raw.txt",
+      "category": "data",
+      "bytes": 16112,
+      "rows": null,
+      "sha256": "790489e7ac2d77c1617a6a4b0a8d78fd6f60320692ed26738fc0bebf01fe8d6a",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/uatuk_2027_course_list_raw.txt"
+    },
+    {
+      "path": "data/uatuk_2027_test_matrix.csv",
+      "category": "data",
+      "bytes": 12548,
+      "rows": 112,
+      "sha256": "1fcacc5f3b040ed7906780da8ce683aecd7fcf775614b87be643a1b38332d380",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/uatuk_2027_test_matrix.csv"
+    },
+    {
+      "path": "data/ucl/UCL_2026_offer_holder_test_scores.csv",
+      "category": "data",
+      "bytes": 587,
+      "rows": 8,
+      "sha256": "25bf590bebd182f9293a6ae9ac192cee9226c26f7d6061cde34130a91bfe43b4",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/ucl/UCL_2026_offer_holder_test_scores.csv"
+    },
+    {
+      "path": "data/ucl/UCL_course_China_vs_all_2024_25.csv",
+      "category": "data",
+      "bytes": 9644,
+      "rows": 146,
+      "sha256": "6afed0c4d22385fdfb00776c6e33898cae9c44d4f010b929955b7d89f44ab3e2",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/ucl/UCL_course_China_vs_all_2024_25.csv"
+    },
+    {
+      "path": "data/ucl/UCL_official_dept_2024_25_to_2026_27.csv",
+      "category": "data",
+      "bytes": 21738,
+      "rows": 229,
+      "sha256": "8d75653b7c04ea088274079262baac0553a59ed9967cb632f450da4462a29ee0",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/ucl/UCL_official_dept_2024_25_to_2026_27.csv"
+    },
+    {
+      "path": "data/ucl/UCL_thresholds_and_tests_2027.csv",
+      "category": "data",
+      "bytes": 195315,
+      "rows": 437,
+      "sha256": "17bb8412ca80e2bf42ebfcc141b6f119950e7e5822e39aac71f6b43a371ced74",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/ucl/UCL_thresholds_and_tests_2027.csv"
+    },
+    {
+      "path": "data/uk6_dashboard_data.json",
+      "category": "data",
+      "bytes": 1866487,
+      "rows": null,
+      "sha256": "559470fc6bae63261cd3603470cf383a1e6b6b581298e22e3b95dc2819eaf5cc",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/uk6_dashboard_data.json"
+    },
+    {
+      "path": "data/uk6_programmes_flat.csv",
+      "category": "data",
+      "bytes": 660662,
+      "rows": 596,
+      "sha256": "a5602b0d2299ec64b09320d711e7a7653416b34968d373ebddfbd0a9754b75d5",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/data/uk6_programmes_flat.csv"
+    },
+    {
+      "path": "docs/DATA_SCHEMA_AND_BOUNDARIES.md",
+      "category": "docs",
+      "bytes": 9172,
+      "rows": null,
+      "sha256": "85bfe254b19170f60c5f7ceb170b6a7f8117a8b813c236761ca151b91624727b",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/docs/DATA_SCHEMA_AND_BOUNDARIES.md"
+    },
+    {
+      "path": "docs/LIVE_SITE_AND_API_GUIDE.md",
+      "category": "docs",
+      "bytes": 5691,
+      "rows": null,
+      "sha256": "18f4e217125e8b0392af9789b4bd3f0ce4498559674b5a9381d38e44ec0aa435",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/docs/LIVE_SITE_AND_API_GUIDE.md"
+    },
+    {
+      "path": "docs/UK_QS_TOP5_AND_G5_MAP.md",
+      "category": "docs",
+      "bytes": 6231,
+      "rows": null,
+      "sha256": "62435f3299b41eecd777f9dadf38d62d5c79ae0f7b05211614a50ce6f7958120",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/docs/UK_QS_TOP5_AND_G5_MAP.md"
+    },
+    {
+      "path": "index.html",
+      "category": "root",
+      "bytes": 100891,
+      "rows": null,
+      "sha256": "70365dc27b3373683973ce544834220cca20b0abb83a88e2ca800485aa12cf9c",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/index.html"
+    },
+    {
+      "path": "indexes/by_school/cambridge_central_foi_ids.csv",
+      "category": "indexes",
+      "bytes": 3477312,
+      "rows": 4096,
+      "sha256": "5ab8af7978a093ffa9b216b9a095d110398a0b61de0549f6402908b54f97fb10",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/indexes/by_school/cambridge_central_foi_ids.csv"
+    },
+    {
+      "path": "indexes/by_school/cambridge_colleges_foi_ids.csv",
+      "category": "indexes",
+      "bytes": 1891941,
+      "rows": 2432,
+      "sha256": "62074bf2abcbca03f3858a6e56b3255423e3ba31a4d5a36ec63d75ca4e44d44a",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/indexes/by_school/cambridge_colleges_foi_ids.csv"
+    },
+    {
+      "path": "indexes/by_school/imperial_foi_ids.csv",
+      "category": "indexes",
+      "bytes": 997460,
+      "rows": 1323,
+      "sha256": "f5b423024e5de08aaf9750eef1b8b9236dbde2a4b8d7aca1d4a123b4d07ca457",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/indexes/by_school/imperial_foi_ids.csv"
+    },
+    {
+      "path": "indexes/by_school/kcl_edinburgh_other_foi_ids.csv",
+      "category": "indexes",
+      "bytes": 468585,
+      "rows": 642,
+      "sha256": "325ebb6baefca51e4bad5368d4875b44bdd9c5d41c8144ef31f0eefcf29452d1",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/indexes/by_school/kcl_edinburgh_other_foi_ids.csv"
+    },
+    {
+      "path": "indexes/by_school/lse_foi_ids.csv",
+      "category": "indexes",
+      "bytes": 1180335,
+      "rows": 1775,
+      "sha256": "aaa90655101ef40516d53ce6e8eac9982276f5239edd4140b7f05576b9d0428d",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/indexes/by_school/lse_foi_ids.csv"
+    },
+    {
+      "path": "indexes/by_school/oxford_central_foi_ids.csv",
+      "category": "indexes",
+      "bytes": 2845546,
+      "rows": 3312,
+      "sha256": "58ef3f2a789f2106d456d134bb1fd81a7de93a29babf3b224c09baaf72425232",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/indexes/by_school/oxford_central_foi_ids.csv"
+    },
+    {
+      "path": "indexes/by_school/oxford_colleges_foi_ids.csv",
+      "category": "indexes",
+      "bytes": 861904,
+      "rows": 1510,
+      "sha256": "860062842329c3753a47af7efc5f80f9e98a5ee2e0ef181b59b0878c8f08bc0d",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/indexes/by_school/oxford_colleges_foi_ids.csv"
+    },
+    {
+      "path": "indexes/by_school/ucl_foi_ids.csv",
+      "category": "indexes",
+      "bytes": 1923152,
+      "rows": 2322,
+      "sha256": "876c257bd98856674f356791b5829db62e211523997919fe708763884ae3b13b",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/indexes/by_school/ucl_foi_ids.csv"
+    },
+    {
+      "path": "indexes/by_school/uk6_wdtk_37orgs_coverage.csv",
+      "category": "indexes",
+      "bytes": 3220,
+      "rows": 37,
+      "sha256": "78ea74bac3f46bd57435fb368cd391a5b60b3f9d2b5a5425c37e73724ad51d27",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/indexes/by_school/uk6_wdtk_37orgs_coverage.csv"
+    },
+    {
+      "path": "indexes/by_school/wdtk_kcl_edinburgh_slug_ids.csv",
+      "category": "indexes",
+      "bytes": 285345,
+      "rows": 2197,
+      "sha256": "e21e2f8006dc15bba51f336ec2ec72bf9a64fca3c7cfa4c5c35fdd7ed41d561a",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/indexes/by_school/wdtk_kcl_edinburgh_slug_ids.csv"
+    },
+    {
+      "path": "indexes/high_value_foi_quick_ids.md",
+      "category": "indexes",
+      "bytes": 61026,
+      "rows": null,
+      "sha256": "d47eb1d325fd5133b21f4b710c33eae806cf22a92acbe262e720cda9a2748c47",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/indexes/high_value_foi_quick_ids.md"
+    },
+    {
+      "path": "indexes/master_foi_index_all.csv",
+      "category": "indexes",
+      "bytes": 13644828,
+      "rows": 17412,
+      "sha256": "b134631420d04f8407e699085d8c14bab60a40d6e88abf1e07b39a24b0ca6c77",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/indexes/master_foi_index_all.csv"
+    },
+    {
+      "path": "indexes/official_foi_registries/cambridge_122_tables_catalog.csv",
+      "category": "indexes",
+      "bytes": 25919,
+      "rows": 121,
+      "sha256": "aedd6207210d1148db6de46d49f5ed7abb7e0e219fd28f75b588dfdd1935801e",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/indexes/official_foi_registries/cambridge_122_tables_catalog.csv"
+    },
+    {
+      "path": "indexes/official_foi_registries/cambridge_foi_2026_manifests.json",
+      "category": "indexes",
+      "bytes": 13302,
+      "rows": null,
+      "sha256": "bde090ac9c989d8a4f7cb4a6a624eed4d6c2a836a61253414555cf4e65345925",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/indexes/official_foi_registries/cambridge_foi_2026_manifests.json"
+    },
+    {
+      "path": "indexes/official_foi_registries/imperial_official_foi_files.csv",
+      "category": "indexes",
+      "bytes": 19784,
+      "rows": 81,
+      "sha256": "98ba57855acd65ea1080b226755bb565be7d569f5960b322fef96d2fa4abd42b",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/indexes/official_foi_registries/imperial_official_foi_files.csv"
+    },
+    {
+      "path": "indexes/official_foi_registries/imperial_studentinfo_foi_files.csv",
+      "category": "indexes",
+      "bytes": 6559,
+      "rows": 24,
+      "sha256": "5c73335b722ffa21a2e704f4219decaa5374ff4c8a08eb3a46c5b74a3d61efba",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/indexes/official_foi_registries/imperial_studentinfo_foi_files.csv"
+    },
+    {
+      "path": "indexes/official_foi_registries/interview_catalog_609.csv",
+      "category": "indexes",
+      "bytes": 140962,
+      "rows": 609,
+      "sha256": "420f5910e398804c4fdd4a911415929b49948cd324ad8fa5a7f0f833511b6b38",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/indexes/official_foi_registries/interview_catalog_609.csv"
+    },
+    {
+      "path": "indexes/official_foi_registries/kcl_foi_refusal_disclosures.csv",
+      "category": "indexes",
+      "bytes": 1171,
+      "rows": 11,
+      "sha256": "0e84923ac40d81d84ec3105ae4e170c6e1349dc7546a2c89b8f101564dd7a6b6",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/indexes/official_foi_registries/kcl_foi_refusal_disclosures.csv"
+    },
+    {
+      "path": "indexes/official_foi_registries/kcl_foi_score_lead_registry.csv",
+      "category": "indexes",
+      "bytes": 3912,
+      "rows": 12,
+      "sha256": "daa3be023125f6a556156a255b6dba62e123b1def59f4b87821df8291ae16521",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/indexes/official_foi_registries/kcl_foi_score_lead_registry.csv"
+    },
+    {
+      "path": "indexes/official_foi_registries/lse_foi_refusals_2026.csv",
+      "category": "indexes",
+      "bytes": 759,
+      "rows": 4,
+      "sha256": "a52db03226f625e185fb3add0f0cc81dfa399d9b25aae8810de7e09a4b980eb4",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/indexes/official_foi_registries/lse_foi_refusals_2026.csv"
+    },
+    {
+      "path": "indexes/official_foi_registries/spreadsheets_2730_index.csv",
+      "category": "indexes",
+      "bytes": 720402,
+      "rows": 2657,
+      "sha256": "edce36659bbac0c981f0a76212419e28e487fb6bfb61d2370688682ec3c040c3",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/indexes/official_foi_registries/spreadsheets_2730_index.csv"
+    },
+    {
+      "path": "indexes/official_foi_registries/ucl_china_foi_inventory.csv",
+      "category": "indexes",
+      "bytes": 3254,
+      "rows": 10,
+      "sha256": "0faec6804f8e9c5cf95f1cae9884c5cd930a7b054dfea1ce8341c4b60fc408b1",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/indexes/official_foi_registries/ucl_china_foi_inventory.csv"
+    },
+    {
+      "path": "prompt/ai_advisor_prompt.en.md",
+      "category": "prompt",
+      "bytes": 9020,
+      "rows": null,
+      "sha256": "791fe26c79ec3cf32cdcd4228a2e4d36fd2a158522e84a1aeadf29bc601d880c",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/prompt/ai_advisor_prompt.en.md"
+    },
+    {
+      "path": "README.md",
+      "category": "root",
+      "bytes": 11586,
+      "rows": null,
+      "sha256": "3ca4e7892754b8cda6bcffbfad89aed57232d04900332d18e1e1a6ab6b8dea9d",
+      "raw_url": "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/README.md"
+    }
+  ]
+}

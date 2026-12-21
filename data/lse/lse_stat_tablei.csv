@@ -1,0 +1,2746 @@
+﻿tuple_id,Academic Year (YYYY/YY),Domicile,Level of Study 2-way,AGG(Number of Students with Null Values)
+,2021/22,%all%,%all%,
+,2021/22,Virgin Islands (US),%all%,
+,2021/22,Virgin Islands (UK),%all%,801
+,2021/22,Vanuatu,%all%,
+,2021/22,Unknown,%all%,123
+,2021/22,Turks & Caicos Islands,%all%,
+,2021/22,Togo,%all%,
+,2021/22,Solomon Islands,%all%,172
+,2021/22,Seychelles,%all%,
+,2021/22,San Marino,%all%,172
+,2021/22,Liberia,%all%,297
+,2021/22,Guinea (& French Guinea),%all%,172
+,2021/22,Eswatini,%all%,172
+,2021/22,Dominica,%all%,
+,2021/22,Curacao,%all%,
+,2021/22,Chad,%all%,
+,2021/22,Cent. Afr. Rep.,%all%,
+,2021/22,Cape Verde Isle,%all%,
+,2021/22,Burundi,%all%,
+,2021/22,Antigua,%all%,172
+,2021/22,Zimbabwe,%all%,297
+,2021/22,Zambia,%all%,172
+,2021/22,Yemen,%all%,
+,2021/22,Vietnam,%all%,"3,257"
+,2021/22,Venezuela,%all%,188
+,2021/22,Uzbekistan,%all%,801
+,2021/22,USA,%all%,"1,300"
+,2021/22,Uruguay,%all%,172
+,2021/22,United Arab Emirates,%all%,210
+,2021/22,Ukraine,%all%,368
+,2021/22,Uganda,%all%,505
+,2021/22,Turkmenistan,%all%,172
+,2021/22,Turkey,%all%,242
+,2021/22,Tunisia,%all%,188
+,2021/22,Trinidad & Tobago,%all%,801
+,2021/22,Thailand,%all%,107
+,2021/22,Tanzania,%all%,866
+,2021/22,Tajikistan,%all%,297
+,2021/22,Taiwan,%all%,"6,284"
+,2021/22,Syria,%all%,172
+,2021/22,Switzerland,%all%,94
+,2021/22,Sweden,%all%,"2,101"
+,2021/22,Sudan,%all%,333
+,2021/22,St.Vincent and the Grenadines,%all%,
+,2021/22,St Lucia,%all%,297
+,2021/22,Sri Lanka,%all%,446
+,2021/22,Spain,%all%,677
+,2021/22,South Sudan,%all%,297
+,2021/22,South Korea,%all%,92
+,2021/22,South Africa,%all%,57
+,2021/22,Somali Republic,%all%,
+,2021/22,Slovenia,%all%,188
+,2021/22,Slovakia,%all%,302
+,2021/22,Singapore,%all%,259
+,2021/22,Sierra Leone,%all%,172
+,2021/22,Serbia,%all%,505
+,2021/22,Senegal,%all%,188
+,2021/22,Saudi Arabia,%all%,88
+,2021/22,Rwanda,%all%,
+,2021/22,Russia,%all%,404
+,2021/22,Romania,%all%,143
+,2021/22,Qatar,%all%,165
+,2021/22,Puerto Rico,%all%,172
+,2021/22,Portugal,%all%,104
+,2021/22,Poland,%all%,152
+,2021/22,Philippines,%all%,165
+,2021/22,Peru,%all%,"1,206"
+,2021/22,Paraguay,%all%,801
+,2021/22,Panama,%all%,801
+,2021/22,"Palestine (West Bank, East Jerusalem & Gaza)",%all%,188
+,2021/22,Pakistan,%all%,"9,541"
+,2021/22,Oman,%all%,297
+,2021/22,Norway,%all%,714
+,2021/22,North Korea,%all%,297
+,2021/22,Nigeria,%all%,126
+,2021/22,Niger,%all%,
+,2021/22,New Zealand,%all%,219
+,2021/22,Netherlands,%all%,168
+,2021/22,Nepal,%all%,333
+,2021/22,Namibia,%all%,297
+,2021/22,Mozambique,%all%,
+,2021/22,Morocco,%all%,236
+,2021/22,Montenegro,%all%,188
+,2021/22,Mongolia,%all%,801
+,2021/22,Monaco,%all%,297
+,2021/22,Moldova,%all%,297
+,2021/22,Mexico,%all%,275
+,2021/22,Mauritius,%all%,505
+,2021/22,Malta,%all%,866
+,2021/22,Mali,%all%,
+,2021/22,Maldive Islands,%all%,188
+,2021/22,Malaysia,%all%,303
+,2021/22,Malawi,%all%,172
+,2021/22,Madagascar,%all%,172
+,2021/22,Macau,%all%,165
+,2021/22,Luxembourg,%all%,"3,079"
+,2021/22,Lithuania,%all%,197
+,2021/22,Liechtenstein,%all%,
+,2021/22,Libya,%all%,
+,2021/22,Lebanon,%all%,"1,283"
+,2021/22,Latvia,%all%,359
+,2021/22,Lao PDR,%all%,
+,2021/22,Kyrgyzstan,%all%,188
+,2021/22,Kuwait,%all%,333
+,2021/22,Kosovo,%all%,297
+,2021/22,Kenya,%all%,465
+,2021/22,Kazakhstan,%all%,118
+,2021/22,Jordan,%all%,721
+,2021/22,Japan,%all%,"5,704"
+,2021/22,Jamaica,%all%,297
+,2021/22,Ivory Coast,%all%,297
+,2021/22,Italy,%all%,221
+,2021/22,Israel,%all%,197
+,2021/22,Ireland,%all%,714
+,2021/22,Iraq,%all%,297
+,2021/22,Iran,%all%,219
+,2021/22,Indonesia,%all%,404
+,2021/22,India,%all%,"1,997"
+,2021/22,Iceland,%all%,866
+,2021/22,Hungary,%all%,334
+,2021/22,Hong Kong,%all%,438
+,2021/22,Honduras,%all%,
+,2021/22,Guatemala,%all%,297
+,2021/22,Greece,%all%,296
+,2021/22,Gibraltar,%all%,
+,2021/22,Ghana,%all%,633
+,2021/22,Germany,%all%,284
+,2021/22,Georgia,%all%,505
+,2021/22,Gambia,%all%,172
+,2021/22,Fren. Polynesia,%all%,
+,2021/22,France,%all%,120
+,2021/22,Former Yugoslav Rep of Macedonia,%all%,188
+,2021/22,Finland,%all%,302
+,2021/22,Fiji,%all%,
+,2021/22,Falkland Islands (Malvinas),%all%,172
+,2021/22,Ethiopia,%all%,297
+,2021/22,Estonia,%all%,801
+,2021/22,El Salvador,%all%,172
+,2021/22,Egypt,%all%,266
+,2021/22,Ecuador,%all%,866
+,2021/22,Dominican Rep.,%all%,297
+,2021/22,Denmark,%all%,"2,101"
+,2021/22,Czech Republic,%all%,302
+,2021/22,Cyprus (Non-European Union),%all%,172
+,2021/22,Cyprus (European Union),%all%,362
+,2021/22,Cyprus,%all%,153
+,2021/22,Cuba,%all%,
+,2021/22,Croatia,%all%,866
+,2021/22,Costa Rica,%all%,359
+,2021/22,Congo (Democratic Republic),%all%,
+,2021/22,Colombia,%all%,124
+,2021/22,China,%all%,70
+,2021/22,Chile,%all%,134
+,2021/22,Cayman Islands,%all%,297
+,2021/22,Canada,%all%,"1,024"
+,2021/22,Cameroon,%all%,172
+,2021/22,Cambodia,%all%,866
+,2021/22,Burma (Myanmar),%all%,165
+,2021/22,Burkina Faso,%all%,
+,2021/22,Bulgaria,%all%,633
+,2021/22,Brunei,%all%,297
+,2021/22,Brazil,%all%,"8,783"
+,2021/22,Botswana,%all%,188
+,2021/22,Bosnia and Herzegovina,%all%,801
+,2021/22,Bolivia,%all%,297
+,2021/22,Bermuda,%all%,
+,2021/22,Benin,%all%,297
+,2021/22,Belize,%all%,
+,2021/22,Belgium,%all%,242
+,2021/22,Belarus,%all%,801
+,2021/22,Barbados,%all%,172
+,2021/22,Bangladesh,%all%,633
+,2021/22,Bahrain,%all%,165
+,2021/22,Bahamas,%all%,297
+,2021/22,Azerbaijan,%all%,236
+,2021/22,Austria,%all%,743
+,2021/22,Australia,%all%,224
+,2021/22,Armenia,%all%,166
+,2021/22,Argentina,%all%,633
+,2021/22,Angola,%all%,172
+,2021/22,Algeria,%all%,297
+,2021/22,Albania,%all%,866
+,2021/22,Afghanistan,%all%,188
+,2021/22,%all%,PG,238
+,2021/22,Virgin Islands (US),PG,
+,2021/22,Virgin Islands (UK),PG,801
+,2021/22,Vanuatu,PG,
+,2021/22,Unknown,PG,123
+,2021/22,Turks & Caicos Islands,PG,
+,2021/22,Togo,PG,
+,2021/22,Solomon Islands,PG,172
+,2021/22,Seychelles,PG,
+,2021/22,San Marino,PG,172
+,2021/22,Liberia,PG,297
+,2021/22,Guinea (& French Guinea),PG,172
+,2021/22,Eswatini,PG,
+,2021/22,Dominica,PG,
+,2021/22,Curacao,PG,
+,2021/22,Chad,PG,
+,2021/22,Cent. Afr. Rep.,PG,
+,2021/22,Cape Verde Isle,PG,
+,2021/22,Burundi,PG,
+,2021/22,Antigua,PG,172
+,2021/22,Zimbabwe,PG,172
+,2021/22,Zambia,PG,
+,2021/22,Yemen,PG,
+,2021/22,Vietnam,PG,359
+,2021/22,Venezuela,PG,188
+,2021/22,Uzbekistan,PG,188
+,2021/22,USA,PG,282
+,2021/22,Uruguay,PG,172
+,2021/22,United Arab Emirates,PG,362
+,2021/22,Ukraine,PG,505
+,2021/22,Uganda,PG,333
+,2021/22,Turkmenistan,PG,172
+,2021/22,Turkey,PG,"2,994"
+,2021/22,Tunisia,PG,172
+,2021/22,Trinidad & Tobago,PG,188
+,2021/22,Thailand,PG,362
+,2021/22,Tanzania,PG,801
+,2021/22,Tajikistan,PG,172
+,2021/22,Taiwan,PG,"1,422"
+,2021/22,Syria,PG,172
+,2021/22,Switzerland,PG,214
+,2021/22,Sweden,PG,"3,257"
+,2021/22,Sudan,PG,166
+,2021/22,St.Vincent and the Grenadines,PG,
+,2021/22,St Lucia,PG,297
+,2021/22,Sri Lanka,PG,801
+,2021/22,Spain,PG,134
+,2021/22,South Sudan,PG,172
+,2021/22,South Korea,PG,311
+,2021/22,South Africa,PG,105
+,2021/22,Somali Republic,PG,
+,2021/22,Slovenia,PG,297
+,2021/22,Slovakia,PG,153
+,2021/22,Singapore,PG,210
+,2021/22,Sierra Leone,PG,172
+,2021/22,Serbia,PG,333
+,2021/22,Senegal,PG,188
+,2021/22,Saudi Arabia,PG,"3,079"
+,2021/22,Rwanda,PG,
+,2021/22,Russia,PG,519
+,2021/22,Romania,PG,302
+,2021/22,Qatar,PG,236
+,2021/22,Puerto Rico,PG,172
+,2021/22,Portugal,PG,192
+,2021/22,Poland,PG,79
+,2021/22,Philippines,PG,236
+,2021/22,Peru,PG,104
+,2021/22,Paraguay,PG,188
+,2021/22,Panama,PG,801
+,2021/22,"Palestine (West Bank, East Jerusalem & Gaza)",PG,188
+,2021/22,Pakistan,PG,85
+,2021/22,Oman,PG,
+,2021/22,Norway,PG,362
+,2021/22,North Korea,PG,172
+,2021/22,Nigeria,PG,"1,422"
+,2021/22,Niger,PG,
+,2021/22,New Zealand,PG,505
+,2021/22,Netherlands,PG,63
+,2021/22,Nepal,PG,866
+,2021/22,Namibia,PG,297
+,2021/22,Mozambique,PG,
+,2021/22,Morocco,PG,166
+,2021/22,Montenegro,PG,188
+,2021/22,Mongolia,PG,188
+,2021/22,Monaco,PG,172
+,2021/22,Moldova,PG,
+,2021/22,Mexico,PG,714
+,2021/22,Mauritius,PG,866
+,2021/22,Malta,PG,188
+,2021/22,Mali,PG,
+,2021/22,Maldive Islands,PG,297
+,2021/22,Malaysia,PG,669
+,2021/22,Malawi,PG,
+,2021/22,Madagascar,PG,172
+,2021/22,Macau,PG,166
+,2021/22,Luxembourg,PG,302
+,2021/22,Lithuania,PG,153
+,2021/22,Liechtenstein,PG,
+,2021/22,Libya,PG,
+,2021/22,Lebanon,PG,"3,257"
+,2021/22,Latvia,PG,866
+,2021/22,Lao PDR,PG,
+,2021/22,Kyrgyzstan,PG,188
+,2021/22,Kuwait,PG,333
+,2021/22,Kosovo,PG,297
+,2021/22,Kenya,PG,88
+,2021/22,Kazakhstan,PG,302
+,2021/22,Jordan,PG,505
+,2021/22,Japan,PG,"5,779"
+,2021/22,Jamaica,PG,297
+,2021/22,Ivory Coast,PG,297
+,2021/22,Italy,PG,225
+,2021/22,Israel,PG,302
+,2021/22,Ireland,PG,85
+,2021/22,Iraq,PG,297
+,2021/22,Iran,PG,219
+,2021/22,Indonesia,PG,669
+,2021/22,India,PG,"2,165"
+,2021/22,Iceland,PG,866
+,2021/22,Hungary,PG,302
+,2021/22,Hong Kong,PG,376
+,2021/22,Honduras,PG,
+,2021/22,Guatemala,PG,297
+,2021/22,Greece,PG,"6,284"
+,2021/22,Gibraltar,PG,
+,2021/22,Ghana,PG,219
+,2021/22,Germany,PG,68
+,2021/22,Georgia,PG,333
+,2021/22,Gambia,PG,172
+,2021/22,Fren. Polynesia,PG,
+,2021/22,France,PG,329
+,2021/22,Former Yugoslav Rep of Macedonia,PG,188
+,2021/22,Finland,PG,302
+,2021/22,Fiji,PG,
+,2021/22,Falkland Islands (Malvinas),PG,172
+,2021/22,Ethiopia,PG,297
+,2021/22,Estonia,PG,
+,2021/22,El Salvador,PG,172
+,2021/22,Egypt,PG,633
+,2021/22,Ecuador,PG,801
+,2021/22,Dominican Rep.,PG,172
+,2021/22,Denmark,PG,685
+,2021/22,Czech Republic,PG,333
+,2021/22,Cyprus (Non-European Union),PG,172
+,2021/22,Cyprus (European Union),PG,721
+,2021/22,Cyprus,PG,
+,2021/22,Cuba,PG,
+,2021/22,Croatia,PG,801
+,2021/22,Costa Rica,PG,359
+,2021/22,Congo (Democratic Republic),PG,
+,2021/22,Colombia,PG,281
+,2021/22,China,PG,131
+,2021/22,Chile,PG,743
+,2021/22,Cayman Islands,PG,297
+,2021/22,Canada,PG,305
+,2021/22,Cameroon,PG,172
+,2021/22,Cambodia,PG,297
+,2021/22,Burma (Myanmar),PG,333
+,2021/22,Burkina Faso,PG,
+,2021/22,Bulgaria,PG,236
+,2021/22,Brunei,PG,
+,2021/22,Brazil,PG,117
+,2021/22,Botswana,PG,297
+,2021/22,Bosnia and Herzegovina,PG,801
+,2021/22,Bolivia,PG,297
+,2021/22,Bermuda,PG,
+,2021/22,Benin,PG,297
+,2021/22,Belize,PG,
+,2021/22,Belgium,PG,123
+,2021/22,Belarus,PG,188
+,2021/22,Barbados,PG,172
+,2021/22,Bangladesh,PG,197
+,2021/22,Bahrain,PG,866
+,2021/22,Bahamas,PG,297
+,2021/22,Azerbaijan,PG,505
+,2021/22,Austria,PG,123
+,2021/22,Australia,PG,"2,994"
+,2021/22,Armenia,PG,359
+,2021/22,Argentina,PG,219
+,2021/22,Angola,PG,
+,2021/22,Algeria,PG,297
+,2021/22,Albania,PG,
+,2021/22,Afghanistan,PG,188
+,2021/22,%all%,UG,129
+,2021/22,Virgin Islands (US),UG,
+,2021/22,Virgin Islands (UK),UG,
+,2021/22,Vanuatu,UG,
+,2021/22,Unknown,UG,
+,2021/22,Turks & Caicos Islands,UG,
+,2021/22,Togo,UG,
+,2021/22,Solomon Islands,UG,
+,2021/22,Seychelles,UG,
+,2021/22,San Marino,UG,
+,2021/22,Liberia,UG,
+,2021/22,Guinea (& French Guinea),UG,
+,2021/22,Eswatini,UG,172
+,2021/22,Dominica,UG,
+,2021/22,Curacao,UG,
+,2021/22,Chad,UG,
+,2021/22,Cent. Afr. Rep.,UG,
+,2021/22,Cape Verde Isle,UG,
+,2021/22,Burundi,UG,
+,2021/22,Antigua,UG,
+,2021/22,Zimbabwe,UG,172
+,2021/22,Zambia,UG,172
+,2021/22,Yemen,UG,
+,2021/22,Vietnam,UG,33
+,2021/22,Venezuela,UG,
+,2021/22,Uzbekistan,UG,172
+,2021/22,USA,UG,119
+,2021/22,Uruguay,UG,
+,2021/22,United Arab Emirates,UG,"1,283"
+,2021/22,Ukraine,UG,166
+,2021/22,Uganda,UG,297
+,2021/22,Turkmenistan,UG,
+,2021/22,Turkey,UG,721
+,2021/22,Tunisia,UG,297
+,2021/22,Trinidad & Tobago,UG,172
+,2021/22,Thailand,UG,85
+,2021/22,Tanzania,UG,172
+,2021/22,Tajikistan,UG,172
+,2021/22,Taiwan,UG,505
+,2021/22,Syria,UG,
+,2021/22,Switzerland,UG,519
+,2021/22,Sweden,UG,197
+,2021/22,Sudan,UG,172
+,2021/22,St.Vincent and the Grenadines,UG,
+,2021/22,St Lucia,UG,
+,2021/22,Sri Lanka,UG,368
+,2021/22,Spain,UG,275
+,2021/22,South Sudan,UG,172
+,2021/22,South Korea,UG,"6,284"
+,2021/22,South Africa,UG,236
+,2021/22,Somali Republic,UG,
+,2021/22,Slovenia,UG,172
+,2021/22,Slovakia,UG,359
+,2021/22,Singapore,UG,95
+,2021/22,Sierra Leone,UG,
+,2021/22,Serbia,UG,297
+,2021/22,Senegal,UG,
+,2021/22,Saudi Arabia,UG,188
+,2021/22,Rwanda,UG,
+,2021/22,Russia,UG,"3,079"
+,2021/22,Romania,UG,446
+,2021/22,Qatar,UG,297
+,2021/22,Puerto Rico,UG,
+,2021/22,Portugal,UG,84
+,2021/22,Poland,UG,224
+,2021/22,Philippines,UG,297
+,2021/22,Peru,UG,333
+,2021/22,Paraguay,UG,172
+,2021/22,Panama,UG,
+,2021/22,"Palestine (West Bank, East Jerusalem & Gaza)",UG,
+,2021/22,Pakistan,UG,"5,779"
+,2021/22,Oman,UG,297
+,2021/22,Norway,UG,801
+,2021/22,North Korea,UG,172
+,2021/22,Nigeria,UG,84
+,2021/22,Niger,UG,
+,2021/22,New Zealand,UG,333
+,2021/22,Netherlands,UG,33
+,2021/22,Nepal,UG,188
+,2021/22,Namibia,UG,
+,2021/22,Mozambique,UG,
+,2021/22,Morocco,UG,801
+,2021/22,Montenegro,UG,
+,2021/22,Mongolia,UG,172
+,2021/22,Monaco,UG,172
+,2021/22,Moldova,UG,297
+,2021/22,Mexico,UG,359
+,2021/22,Mauritius,UG,866
+,2021/22,Malta,UG,297
+,2021/22,Mali,UG,
+,2021/22,Maldive Islands,UG,172
+,2021/22,Malaysia,UG,329
+,2021/22,Malawi,UG,172
+,2021/22,Madagascar,UG,
+,2021/22,Macau,UG,359
+,2021/22,Luxembourg,UG,84
+,2021/22,Lithuania,UG,166
+,2021/22,Liechtenstein,UG,
+,2021/22,Libya,UG,
+,2021/22,Lebanon,UG,302
+,2021/22,Latvia,UG,172
+,2021/22,Lao PDR,UG,
+,2021/22,Kyrgyzstan,UG,
+,2021/22,Kuwait,UG,
+,2021/22,Kosovo,UG,
+,2021/22,Kenya,UG,505
+,2021/22,Kazakhstan,UG,333
+,2021/22,Jordan,UG,801
+,2021/22,Japan,UG,446
+,2021/22,Jamaica,UG,
+,2021/22,Ivory Coast,UG,
+,2021/22,Italy,UG,"2,101"
+,2021/22,Israel,UG,172
+,2021/22,Ireland,UG,188
+,2021/22,Iraq,UG,
+,2021/22,Iran,UG,
+,2021/22,Indonesia,UG,219
+,2021/22,India,UG,100
+,2021/22,Iceland,UG,
+,2021/22,Hungary,UG,197
+,2021/22,Hong Kong,UG,951
+,2021/22,Honduras,UG,
+,2021/22,Guatemala,UG,
+,2021/22,Greece,UG,"3,079"
+,2021/22,Gibraltar,UG,
+,2021/22,Ghana,UG,172
+,2021/22,Germany,UG,"8,773"
+,2021/22,Georgia,UG,297
+,2021/22,Gambia,UG,
+,2021/22,Fren. Polynesia,UG,
+,2021/22,France,UG,786
+,2021/22,Former Yugoslav Rep of Macedonia,UG,
+,2021/22,Finland,UG,
+,2021/22,Fiji,UG,
+,2021/22,Falkland Islands (Malvinas),UG,
+,2021/22,Ethiopia,UG,
+,2021/22,Estonia,UG,801
+,2021/22,El Salvador,UG,
+,2021/22,Egypt,UG,866
+,2021/22,Ecuador,UG,172
+,2021/22,Dominican Rep.,UG,172
+,2021/22,Denmark,UG,333
+,2021/22,Czech Republic,UG,166
+,2021/22,Cyprus (Non-European Union),UG,
+,2021/22,Cyprus (European Union),UG,105
+,2021/22,Cyprus,UG,153
+,2021/22,Cuba,UG,
+,2021/22,Croatia,UG,172
+,2021/22,Costa Rica,UG,
+,2021/22,Congo (Democratic Republic),UG,
+,2021/22,Colombia,UG,172
+,2021/22,China,UG,29
+,2021/22,Chile,UG,297
+,2021/22,Cayman Islands,UG,
+,2021/22,Canada,UG,88
+,2021/22,Cameroon,UG,
+,2021/22,Cambodia,UG,188
+,2021/22,Burma (Myanmar),UG,866
+,2021/22,Burkina Faso,UG,
+,2021/22,Bulgaria,UG,333
+,2021/22,Brunei,UG,297
+,2021/22,Brazil,UG,333
+,2021/22,Botswana,UG,172
+,2021/22,Bosnia and Herzegovina,UG,
+,2021/22,Bolivia,UG,
+,2021/22,Bermuda,UG,
+,2021/22,Benin,UG,
+,2021/22,Belize,UG,
+,2021/22,Belgium,UG,33
+,2021/22,Belarus,UG,172
+,2021/22,Barbados,UG,
+,2021/22,Bangladesh,UG,188
+,2021/22,Bahrain,UG,333
+,2021/22,Bahamas,UG,
+,2021/22,Azerbaijan,UG,172
+,2021/22,Austria,UG,721
+,2021/22,Australia,UG,84
+,2021/22,Armenia,UG,172
+,2021/22,Argentina,UG,172
+,2021/22,Angola,UG,172
+,2021/22,Algeria,UG,
+,2021/22,Albania,UG,866
+,2021/22,Afghanistan,UG,
+,2022/23,%all%,%all%,132
+,2022/23,Virgin Islands (US),%all%,
+,2022/23,Virgin Islands (UK),%all%,166
+,2022/23,Vanuatu,%all%,172
+,2022/23,Unknown,%all%,714
+,2022/23,Turks & Caicos Islands,%all%,
+,2022/23,Togo,%all%,
+,2022/23,Solomon Islands,%all%,172
+,2022/23,Seychelles,%all%,172
+,2022/23,San Marino,%all%,
+,2022/23,Liberia,%all%,297
+,2022/23,Guinea (& French Guinea),%all%,172
+,2022/23,Eswatini,%all%,
+,2022/23,Dominica,%all%,172
+,2022/23,Curacao,%all%,
+,2022/23,Chad,%all%,172
+,2022/23,Cent. Afr. Rep.,%all%,
+,2022/23,Cape Verde Isle,%all%,172
+,2022/23,Burundi,%all%,
+,2022/23,Antigua,%all%,
+,2022/23,Zimbabwe,%all%,
+,2022/23,Zambia,%all%,172
+,2022/23,Yemen,%all%,
+,2022/23,Vietnam,%all%,334
+,2022/23,Venezuela,%all%,359
+,2022/23,Uzbekistan,%all%,359
+,2022/23,USA,%all%,253
+,2022/23,Uruguay,%all%,188
+,2022/23,United Arab Emirates,%all%,"9,541"
+,2022/23,Ukraine,%all%,57
+,2022/23,Uganda,%all%,166
+,2022/23,Turkmenistan,%all%,
+,2022/23,Turkey,%all%,134
+,2022/23,Tunisia,%all%,188
+,2022/23,Trinidad & Tobago,%all%,801
+,2022/23,Thailand,%all%,210
+,2022/23,Tanzania,%all%,297
+,2022/23,Tajikistan,%all%,172
+,2022/23,Taiwan,%all%,157
+,2022/23,Syria,%all%,801
+,2022/23,Switzerland,%all%,220
+,2022/23,Sweden,%all%,669
+,2022/23,Sudan,%all%,359
+,2022/23,St.Vincent and the Grenadines,%all%,
+,2022/23,St Lucia,%all%,
+,2022/23,Sri Lanka,%all%,"3,083"
+,2022/23,Spain,%all%,48
+,2022/23,South Sudan,%all%,172
+,2022/23,South Korea,%all%,182
+,2022/23,South Africa,%all%,519
+,2022/23,Somali Republic,%all%,188
+,2022/23,Slovenia,%all%,359
+,2022/23,Slovakia,%all%,153
+,2022/23,Singapore,%all%,"1,456"
+,2022/23,Sierra Leone,%all%,
+,2022/23,Serbia,%all%,505
+,2022/23,Senegal,%all%,801
+,2022/23,Saudi Arabia,%all%,685
+,2022/23,Rwanda,%all%,801
+,2022/23,Russia,%all%,309
+,2022/23,Romania,%all%,"3,079"
+,2022/23,Qatar,%all%,153
+,2022/23,Puerto Rico,%all%,297
+,2022/23,Portugal,%all%,334
+,2022/23,Poland,%all%,574
+,2022/23,Philippines,%all%,33
+,2022/23,Peru,%all%,126
+,2022/23,Paraguay,%all%,801
+,2022/23,Panama,%all%,801
+,2022/23,"Palestine (West Bank, East Jerusalem & Gaza)",%all%,188
+,2022/23,Pakistan,%all%,198
+,2022/23,Oman,%all%,297
+,2022/23,Norway,%all%,465
+,2022/23,North Korea,%all%,172
+,2022/23,Nigeria,%all%,65
+,2022/23,Niger,%all%,
+,2022/23,New Zealand,%all%,"3,083"
+,2022/23,Netherlands,%all%,90
+,2022/23,Nepal,%all%,84
+,2022/23,Namibia,%all%,188
+,2022/23,Mozambique,%all%,
+,2022/23,Morocco,%all%,166
+,2022/23,Montenegro,%all%,
+,2022/23,Mongolia,%all%,172
+,2022/23,Monaco,%all%,801
+,2022/23,Moldova,%all%,297
+,2022/23,Mexico,%all%,669
+,2022/23,Mauritius,%all%,236
+,2022/23,Malta,%all%,188
+,2022/23,Mali,%all%,
+,2022/23,Maldive Islands,%all%,297
+,2022/23,Malaysia,%all%,74
+,2022/23,Malawi,%all%,172
+,2022/23,Madagascar,%all%,297
+,2022/23,Macau,%all%,236
+,2022/23,Luxembourg,%all%,118
+,2022/23,Lithuania,%all%,84
+,2022/23,Liechtenstein,%all%,
+,2022/23,Libya,%all%,172
+,2022/23,Lebanon,%all%,58
+,2022/23,Latvia,%all%,297
+,2022/23,Lao PDR,%all%,172
+,2022/23,Kyrgyzstan,%all%,172
+,2022/23,Kuwait,%all%,297
+,2022/23,Kosovo,%all%,172
+,2022/23,Kenya,%all%,266
+,2022/23,Kazakhstan,%all%,721
+,2022/23,Jordan,%all%,333
+,2022/23,Japan,%all%,311
+,2022/23,Jamaica,%all%,801
+,2022/23,Ivory Coast,%all%,801
+,2022/23,Italy,%all%,665
+,2022/23,Israel,%all%,219
+,2022/23,Ireland,%all%,105
+,2022/23,Iraq,%all%,
+,2022/23,Iran,%all%,197
+,2022/23,Indonesia,%all%,"5,969"
+,2022/23,India,%all%,91
+,2022/23,Iceland,%all%,359
+,2022/23,Hungary,%all%,192
+,2022/23,Hong Kong,%all%,66
+,2022/23,Honduras,%all%,297
+,2022/23,Guatemala,%all%,172
+,2022/23,Greece,%all%,574
+,2022/23,Gibraltar,%all%,172
+,2022/23,Ghana,%all%,721
+,2022/23,Germany,%all%,"2,242"
+,2022/23,Georgia,%all%,84
+,2022/23,Gambia,%all%,172
+,2022/23,Fren. Polynesia,%all%,
+,2022/23,France,%all%,340
+,2022/23,Former Yugoslav Rep of Macedonia,%all%,801
+,2022/23,Finland,%all%,721
+,2022/23,Fiji,%all%,172
+,2022/23,Falkland Islands (Malvinas),%all%,
+,2022/23,Ethiopia,%all%,172
+,2022/23,Estonia,%all%,297
+,2022/23,El Salvador,%all%,172
+,2022/23,Egypt,%all%,633
+,2022/23,Ecuador,%all%,84
+,2022/23,Dominican Rep.,%all%,172
+,2022/23,Denmark,%all%,105
+,2022/23,Czech Republic,%all%,197
+,2022/23,Cyprus (Non-European Union),%all%,801
+,2022/23,Cyprus (European Union),%all%,"5,779"
+,2022/23,Cyprus,%all%,
+,2022/23,Cuba,%all%,
+,2022/23,Croatia,%all%,188
+,2022/23,Costa Rica,%all%,866
+,2022/23,Congo (Democratic Republic),%all%,
+,2022/23,Colombia,%all%,743
+,2022/23,China,%all%,384
+,2022/23,Chile,%all%,63
+,2022/23,Cayman Islands,%all%,297
+,2022/23,Canada,%all%,"1,024"
+,2022/23,Cameroon,%all%,801
+,2022/23,Cambodia,%all%,333
+,2022/23,Burma (Myanmar),%all%,333
+,2022/23,Burkina Faso,%all%,
+,2022/23,Bulgaria,%all%,302
+,2022/23,Brunei,%all%,188
+,2022/23,Brazil,%all%,366
+,2022/23,Botswana,%all%,297
+,2022/23,Bosnia and Herzegovina,%all%,188
+,2022/23,Bolivia,%all%,188
+,2022/23,Bermuda,%all%,188
+,2022/23,Benin,%all%,172
+,2022/23,Belize,%all%,
+,2022/23,Belgium,%all%,731
+,2022/23,Belarus,%all%,172
+,2022/23,Barbados,%all%,
+,2022/23,Bangladesh,%all%,118
+,2022/23,Bahrain,%all%,721
+,2022/23,Bahamas,%all%,801
+,2022/23,Azerbaijan,%all%,153
+,2022/23,Austria,%all%,117
+,2022/23,Australia,%all%,311
+,2022/23,Armenia,%all%,188
+,2022/23,Argentina,%all%,219
+,2022/23,Angola,%all%,
+,2022/23,Algeria,%all%,172
+,2022/23,Albania,%all%,866
+,2022/23,Afghanistan,%all%,297
+,2022/23,%all%,PG,80
+,2022/23,Virgin Islands (US),PG,
+,2022/23,Virgin Islands (UK),PG,801
+,2022/23,Vanuatu,PG,172
+,2022/23,Unknown,PG,714
+,2022/23,Turks & Caicos Islands,PG,
+,2022/23,Togo,PG,
+,2022/23,Solomon Islands,PG,172
+,2022/23,Seychelles,PG,172
+,2022/23,San Marino,PG,
+,2022/23,Liberia,PG,297
+,2022/23,Guinea (& French Guinea),PG,172
+,2022/23,Eswatini,PG,
+,2022/23,Dominica,PG,172
+,2022/23,Curacao,PG,
+,2022/23,Chad,PG,172
+,2022/23,Cent. Afr. Rep.,PG,
+,2022/23,Cape Verde Isle,PG,172
+,2022/23,Burundi,PG,
+,2022/23,Antigua,PG,
+,2022/23,Zimbabwe,PG,
+,2022/23,Zambia,PG,
+,2022/23,Yemen,PG,
+,2022/23,Vietnam,PG,505
+,2022/23,Venezuela,PG,866
+,2022/23,Uzbekistan,PG,866
+,2022/23,USA,PG,245
+,2022/23,Uruguay,PG,188
+,2022/23,United Arab Emirates,PG,714
+,2022/23,Ukraine,PG,88
+,2022/23,Uganda,PG,866
+,2022/23,Turkmenistan,PG,
+,2022/23,Turkey,PG,"5,779"
+,2022/23,Tunisia,PG,
+,2022/23,Trinidad & Tobago,PG,188
+,2022/23,Thailand,PG,79
+,2022/23,Tanzania,PG,172
+,2022/23,Tajikistan,PG,
+,2022/23,Taiwan,PG,28
+,2022/23,Syria,PG,801
+,2022/23,Switzerland,PG,168
+,2022/23,Sweden,PG,88
+,2022/23,Sudan,PG,866
+,2022/23,St.Vincent and the Grenadines,PG,
+,2022/23,St Lucia,PG,
+,2022/23,Sri Lanka,PG,359
+,2022/23,Spain,PG,"5,969"
+,2022/23,South Sudan,PG,172
+,2022/23,South Korea,PG,287
+,2022/23,South Africa,PG,"3,257"
+,2022/23,Somali Republic,PG,188
+,2022/23,Slovenia,PG,866
+,2022/23,Slovakia,PG,866
+,2022/23,Singapore,PG,157
+,2022/23,Sierra Leone,PG,
+,2022/23,Serbia,PG,866
+,2022/23,Senegal,PG,172
+,2022/23,Saudi Arabia,PG,"3,079"
+,2022/23,Rwanda,PG,801
+,2022/23,Russia,PG,"3,079"
+,2022/23,Romania,PG,505
+,2022/23,Qatar,PG,359
+,2022/23,Puerto Rico,PG,297
+,2022/23,Portugal,PG,446
+,2022/23,Poland,PG,"3,079"
+,2022/23,Philippines,PG,368
+,2022/23,Peru,PG,362
+,2022/23,Paraguay,PG,801
+,2022/23,Panama,PG,801
+,2022/23,"Palestine (West Bank, East Jerusalem & Gaza)",PG,188
+,2022/23,Pakistan,PG,309
+,2022/23,Oman,PG,172
+,2022/23,Norway,PG,105
+,2022/23,North Korea,PG,
+,2022/23,Nigeria,PG,465
+,2022/23,Niger,PG,
+,2022/23,New Zealand,PG,197
+,2022/23,Netherlands,PG,106
+,2022/23,Nepal,PG,236
+,2022/23,Namibia,PG,188
+,2022/23,Mozambique,PG,
+,2022/23,Morocco,PG,188
+,2022/23,Montenegro,PG,
+,2022/23,Mongolia,PG,172
+,2022/23,Monaco,PG,188
+,2022/23,Moldova,PG,172
+,2022/23,Mexico,PG,"2,101"
+,2022/23,Mauritius,PG,801
+,2022/23,Malta,PG,297
+,2022/23,Mali,PG,
+,2022/23,Maldive Islands,PG,
+,2022/23,Malaysia,PG,"2,101"
+,2022/23,Malawi,PG,172
+,2022/23,Madagascar,PG,297
+,2022/23,Macau,PG,801
+,2022/23,Luxembourg,PG,84
+,2022/23,Lithuania,PG,359
+,2022/23,Liechtenstein,PG,
+,2022/23,Libya,PG,172
+,2022/23,Lebanon,PG,219
+,2022/23,Latvia,PG,172
+,2022/23,Lao PDR,PG,172
+,2022/23,Kyrgyzstan,PG,172
+,2022/23,Kuwait,PG,297
+,2022/23,Kosovo,PG,172
+,2022/23,Kenya,PG,219
+,2022/23,Kazakhstan,PG,166
+,2022/23,Jordan,PG,359
+,2022/23,Japan,PG,52
+,2022/23,Jamaica,PG,801
+,2022/23,Ivory Coast,PG,801
+,2022/23,Italy,PG,103
+,2022/23,Israel,PG,368
+,2022/23,Ireland,PG,58
+,2022/23,Iraq,PG,
+,2022/23,Iran,PG,302
+,2022/23,Indonesia,PG,117
+,2022/23,India,PG,81
+,2022/23,Iceland,PG,359
+,2022/23,Hungary,PG,236
+,2022/23,Hong Kong,PG,376
+,2022/23,Honduras,PG,297
+,2022/23,Guatemala,PG,172
+,2022/23,Greece,PG,"6,284"
+,2022/23,Gibraltar,PG,172
+,2022/23,Ghana,PG,165
+,2022/23,Germany,PG,55
+,2022/23,Georgia,PG,505
+,2022/23,Gambia,PG,172
+,2022/23,Fren. Polynesia,PG,
+,2022/23,France,PG,"1,024"
+,2022/23,Former Yugoslav Rep of Macedonia,PG,801
+,2022/23,Finland,PG,236
+,2022/23,Fiji,PG,172
+,2022/23,Falkland Islands (Malvinas),PG,
+,2022/23,Ethiopia,PG,172
+,2022/23,Estonia,PG,
+,2022/23,El Salvador,PG,172
+,2022/23,Egypt,PG,302
+,2022/23,Ecuador,PG,505
+,2022/23,Dominican Rep.,PG,172
+,2022/23,Denmark,PG,266
+,2022/23,Czech Republic,PG,236
+,2022/23,Cyprus (Non-European Union),PG,188
+,2022/23,Cyprus (European Union),PG,192
+,2022/23,Cyprus,PG,
+,2022/23,Cuba,PG,
+,2022/23,Croatia,PG,297
+,2022/23,Costa Rica,PG,866
+,2022/23,Congo (Democratic Republic),PG,
+,2022/23,Colombia,PG,743
+,2022/23,China,PG,317
+,2022/23,Chile,PG,63
+,2022/23,Cayman Islands,PG,297
+,2022/23,Canada,PG,121
+,2022/23,Cameroon,PG,801
+,2022/23,Cambodia,PG,866
+,2022/23,Burma (Myanmar),PG,801
+,2022/23,Burkina Faso,PG,
+,2022/23,Bulgaria,PG,333
+,2022/23,Brunei,PG,172
+,2022/23,Brazil,PG,124
+,2022/23,Botswana,PG,172
+,2022/23,Bosnia and Herzegovina,PG,188
+,2022/23,Bolivia,PG,188
+,2022/23,Bermuda,PG,172
+,2022/23,Benin,PG,172
+,2022/23,Belize,PG,
+,2022/23,Belgium,PG,"8,783"
+,2022/23,Belarus,PG,
+,2022/23,Barbados,PG,
+,2022/23,Bangladesh,PG,197
+,2022/23,Bahrain,PG,359
+,2022/23,Bahamas,PG,188
+,2022/23,Azerbaijan,PG,166
+,2022/23,Austria,PG,140
+,2022/23,Australia,PG,287
+,2022/23,Armenia,PG,297
+,2022/23,Argentina,PG,368
+,2022/23,Angola,PG,
+,2022/23,Algeria,PG,172
+,2022/23,Albania,PG,297
+,2022/23,Afghanistan,PG,297
+,2022/23,%all%,UG,22
+,2022/23,Virgin Islands (US),UG,
+,2022/23,Virgin Islands (UK),UG,188
+,2022/23,Vanuatu,UG,
+,2022/23,Unknown,UG,
+,2022/23,Turks & Caicos Islands,UG,
+,2022/23,Togo,UG,
+,2022/23,Solomon Islands,UG,
+,2022/23,Seychelles,UG,
+,2022/23,San Marino,UG,
+,2022/23,Liberia,UG,
+,2022/23,Guinea (& French Guinea),UG,
+,2022/23,Eswatini,UG,
+,2022/23,Dominica,UG,
+,2022/23,Curacao,UG,
+,2022/23,Chad,UG,
+,2022/23,Cent. Afr. Rep.,UG,
+,2022/23,Cape Verde Isle,UG,
+,2022/23,Burundi,UG,
+,2022/23,Antigua,UG,
+,2022/23,Zimbabwe,UG,
+,2022/23,Zambia,UG,172
+,2022/23,Yemen,UG,
+,2022/23,Vietnam,UG,446
+,2022/23,Venezuela,UG,172
+,2022/23,Uzbekistan,UG,172
+,2022/23,USA,UG,128
+,2022/23,Uruguay,UG,
+,2022/23,United Arab Emirates,UG,126
+,2022/23,Ukraine,UG,165
+,2022/23,Uganda,UG,297
+,2022/23,Turkmenistan,UG,
+,2022/23,Turkey,UG,302
+,2022/23,Tunisia,UG,188
+,2022/23,Trinidad & Tobago,UG,172
+,2022/23,Thailand,UG,"6,284"
+,2022/23,Tanzania,UG,172
+,2022/23,Tajikistan,UG,172
+,2022/23,Taiwan,UG,633
+,2022/23,Syria,UG,
+,2022/23,Switzerland,UG,88
+,2022/23,Sweden,UG,721
+,2022/23,Sudan,UG,172
+,2022/23,St.Vincent and the Grenadines,UG,
+,2022/23,St Lucia,UG,
+,2022/23,Sri Lanka,UG,197
+,2022/23,Spain,UG,281
+,2022/23,South Sudan,UG,
+,2022/23,South Korea,UG,85
+,2022/23,South Africa,UG,153
+,2022/23,Somali Republic,UG,
+,2022/23,Slovenia,UG,172
+,2022/23,Slovakia,UG,801
+,2022/23,Singapore,UG,95
+,2022/23,Sierra Leone,UG,
+,2022/23,Serbia,UG,866
+,2022/23,Senegal,UG,188
+,2022/23,Saudi Arabia,UG,166
+,2022/23,Rwanda,UG,
+,2022/23,Russia,UG,58
+,2022/23,Romania,UG,368
+,2022/23,Qatar,UG,188
+,2022/23,Puerto Rico,UG,
+,2022/23,Portugal,UG,505
+,2022/23,Poland,UG,"5,779"
+,2022/23,Philippines,UG,188
+,2022/23,Peru,UG,866
+,2022/23,Paraguay,UG,
+,2022/23,Panama,UG,
+,2022/23,"Palestine (West Bank, East Jerusalem & Gaza)",UG,
+,2022/23,Pakistan,UG,140
+,2022/23,Oman,UG,172
+,2022/23,Norway,UG,333
+,2022/23,North Korea,UG,172
+,2022/23,Nigeria,UG,84
+,2022/23,Niger,UG,
+,2022/23,New Zealand,UG,359
+,2022/23,Netherlands,UG,197
+,2022/23,Nepal,UG,172
+,2022/23,Namibia,UG,
+,2022/23,Mozambique,UG,
+,2022/23,Morocco,UG,801
+,2022/23,Montenegro,UG,
+,2022/23,Mongolia,UG,
+,2022/23,Monaco,UG,172
+,2022/23,Moldova,UG,172
+,2022/23,Mexico,UG,297
+,2022/23,Mauritius,UG,166
+,2022/23,Malta,UG,172
+,2022/23,Mali,UG,
+,2022/23,Maldive Islands,UG,297
+,2022/23,Malaysia,UG,665
+,2022/23,Malawi,UG,
+,2022/23,Madagascar,UG,
+,2022/23,Macau,UG,166
+,2022/23,Luxembourg,UG,236
+,2022/23,Lithuania,UG,359
+,2022/23,Liechtenstein,UG,
+,2022/23,Libya,UG,
+,2022/23,Lebanon,UG,505
+,2022/23,Latvia,UG,172
+,2022/23,Lao PDR,UG,
+,2022/23,Kyrgyzstan,UG,
+,2022/23,Kuwait,UG,
+,2022/23,Kosovo,UG,
+,2022/23,Kenya,UG,359
+,2022/23,Kazakhstan,UG,166
+,2022/23,Jordan,UG,297
+,2022/23,Japan,UG,446
+,2022/23,Jamaica,UG,
+,2022/23,Ivory Coast,UG,
+,2022/23,Italy,UG,85
+,2022/23,Israel,UG,172
+,2022/23,Ireland,UG,801
+,2022/23,Iraq,UG,
+,2022/23,Iran,UG,172
+,2022/23,Indonesia,UG,197
+,2022/23,India,UG,77
+,2022/23,Iceland,UG,
+,2022/23,Hungary,UG,721
+,2022/23,Hong Kong,UG,885
+,2022/23,Honduras,UG,
+,2022/23,Guatemala,UG,
+,2022/23,Greece,UG,105
+,2022/23,Gibraltar,UG,
+,2022/23,Ghana,UG,172
+,2022/23,Germany,UG,"5,704"
+,2022/23,Georgia,UG,297
+,2022/23,Gambia,UG,
+,2022/23,Fren. Polynesia,UG,
+,2022/23,France,UG,"9,052"
+,2022/23,Former Yugoslav Rep of Macedonia,UG,
+,2022/23,Finland,UG,188
+,2022/23,Fiji,UG,
+,2022/23,Falkland Islands (Malvinas),UG,
+,2022/23,Ethiopia,UG,
+,2022/23,Estonia,UG,297
+,2022/23,El Salvador,UG,
+,2022/23,Egypt,UG,801
+,2022/23,Ecuador,UG,297
+,2022/23,Dominican Rep.,UG,
+,2022/23,Denmark,UG,333
+,2022/23,Czech Republic,UG,866
+,2022/23,Cyprus (Non-European Union),UG,172
+,2022/23,Cyprus (European Union),UG,717
+,2022/23,Cyprus,UG,
+,2022/23,Cuba,UG,
+,2022/23,Croatia,UG,172
+,2022/23,Costa Rica,UG,
+,2022/23,Congo (Democratic Republic),UG,
+,2022/23,Colombia,UG,
+,2022/23,China,UG,147
+,2022/23,Chile,UG,
+,2022/23,Cayman Islands,UG,
+,2022/23,Canada,UG,"3,257"
+,2022/23,Cameroon,UG,
+,2022/23,Cambodia,UG,188
+,2022/23,Burma (Myanmar),UG,801
+,2022/23,Burkina Faso,UG,
+,2022/23,Bulgaria,UG,166
+,2022/23,Brunei,UG,297
+,2022/23,Brazil,UG,866
+,2022/23,Botswana,UG,172
+,2022/23,Bosnia and Herzegovina,UG,
+,2022/23,Bolivia,UG,
+,2022/23,Bermuda,UG,297
+,2022/23,Benin,UG,
+,2022/23,Belize,UG,
+,2022/23,Belgium,UG,633
+,2022/23,Belarus,UG,172
+,2022/23,Barbados,UG,
+,2022/23,Bangladesh,UG,166
+,2022/23,Bahrain,UG,333
+,2022/23,Bahamas,UG,172
+,2022/23,Azerbaijan,UG,297
+,2022/23,Austria,UG,197
+,2022/23,Australia,UG,84
+,2022/23,Armenia,UG,172
+,2022/23,Argentina,UG,172
+,2022/23,Angola,UG,
+,2022/23,Algeria,UG,
+,2022/23,Albania,UG,188
+,2022/23,Afghanistan,UG,
+,2023/24,%all%,%all%,83
+,2023/24,Virgin Islands (US),%all%,
+,2023/24,Virgin Islands (UK),%all%,359
+,2023/24,Vanuatu,%all%,
+,2023/24,Unknown,%all%,143
+,2023/24,Turks & Caicos Islands,%all%,172
+,2023/24,Togo,%all%,
+,2023/24,Solomon Islands,%all%,
+,2023/24,Seychelles,%all%,172
+,2023/24,San Marino,%all%,
+,2023/24,Liberia,%all%,
+,2023/24,Guinea (& French Guinea),%all%,
+,2023/24,Eswatini,%all%,
+,2023/24,Dominica,%all%,
+,2023/24,Curacao,%all%,172
+,2023/24,Chad,%all%,
+,2023/24,Cent. Afr. Rep.,%all%,172
+,2023/24,Cape Verde Isle,%all%,
+,2023/24,Burundi,%all%,172
+,2023/24,Antigua,%all%,
+,2023/24,Zimbabwe,%all%,801
+,2023/24,Zambia,%all%,188
+,2023/24,Yemen,%all%,172
+,2023/24,Vietnam,%all%,717
+,2023/24,Venezuela,%all%,801
+,2023/24,Uzbekistan,%all%,359
+,2023/24,USA,%all%,234
+,2023/24,Uruguay,%all%,297
+,2023/24,United Arab Emirates,%all%,122
+,2023/24,Ukraine,%all%,685
+,2023/24,Uganda,%all%,188
+,2023/24,Turkmenistan,%all%,
+,2023/24,Turkey,%all%,12
+,2023/24,Tunisia,%all%,866
+,2023/24,Trinidad & Tobago,%all%,297
+,2023/24,Thailand,%all%,240
+,2023/24,Tanzania,%all%,188
+,2023/24,Tajikistan,%all%,297
+,2023/24,Taiwan,%all%,224
+,2023/24,Syria,%all%,
+,2023/24,Switzerland,%all%,207
+,2023/24,Sweden,%all%,20
+,2023/24,Sudan,%all%,359
+,2023/24,St.Vincent and the Grenadines,%all%,172
+,2023/24,St Lucia,%all%,
+,2023/24,Sri Lanka,%all%,368
+,2023/24,Spain,%all%,"3,027"
+,2023/24,South Sudan,%all%,172
+,2023/24,South Korea,%all%,64
+,2023/24,South Africa,%all%,143
+,2023/24,Somali Republic,%all%,172
+,2023/24,Slovenia,%all%,801
+,2023/24,Slovakia,%all%,153
+,2023/24,Singapore,%all%,178
+,2023/24,Sierra Leone,%all%,172
+,2023/24,Serbia,%all%,153
+,2023/24,Senegal,%all%,866
+,2023/24,Saudi Arabia,%all%,143
+,2023/24,Rwanda,%all%,172
+,2023/24,Russia,%all%,"2,101"
+,2023/24,Romania,%all%,446
+,2023/24,Qatar,%all%,236
+,2023/24,Puerto Rico,%all%,172
+,2023/24,Portugal,%all%,334
+,2023/24,Poland,%all%,366
+,2023/24,Philippines,%all%,118
+,2023/24,Peru,%all%,362
+,2023/24,Paraguay,%all%,801
+,2023/24,Panama,%all%,188
+,2023/24,"Palestine (West Bank, East Jerusalem & Gaza)",%all%,172
+,2023/24,Pakistan,%all%,63
+,2023/24,Oman,%all%,801
+,2023/24,Norway,%all%,"6,284"
+,2023/24,North Korea,%all%,172
+,2023/24,Nigeria,%all%,79
+,2023/24,Niger,%all%,172
+,2023/24,New Zealand,%all%,197
+,2023/24,Netherlands,%all%,"1,287"
+,2023/24,Nepal,%all%,721
+,2023/24,Namibia,%all%,188
+,2023/24,Mozambique,%all%,172
+,2023/24,Morocco,%all%,801
+,2023/24,Montenegro,%all%,297
+,2023/24,Mongolia,%all%,188
+,2023/24,Monaco,%all%,297
+,2023/24,Moldova,%all%,297
+,2023/24,Mexico,%all%,65
+,2023/24,Mauritius,%all%,165
+,2023/24,Malta,%all%,188
+,2023/24,Mali,%all%,
+,2023/24,Maldive Islands,%all%,866
+,2023/24,Malaysia,%all%,60
+,2023/24,Malawi,%all%,
+,2023/24,Madagascar,%all%,297
+,2023/24,Macau,%all%,236
+,2023/24,Luxembourg,%all%,105
+,2023/24,Lithuania,%all%,505
+,2023/24,Liechtenstein,%all%,297
+,2023/24,Libya,%all%,
+,2023/24,Lebanon,%all%,33
+,2023/24,Latvia,%all%,297
+,2023/24,Lao PDR,%all%,172
+,2023/24,Kyrgyzstan,%all%,172
+,2023/24,Kuwait,%all%,359
+,2023/24,Kosovo,%all%,
+,2023/24,Kenya,%all%,192
+,2023/24,Kazakhstan,%all%,165
+,2023/24,Jordan,%all%,359
+,2023/24,Japan,%all%,240
+,2023/24,Jamaica,%all%,188
+,2023/24,Ivory Coast,%all%,
+,2023/24,Italy,%all%,95
+,2023/24,Israel,%all%,219
+,2023/24,Ireland,%all%,465
+,2023/24,Iraq,%all%,172
+,2023/24,Iran,%all%,368
+,2023/24,Indonesia,%all%,134
+,2023/24,India,%all%,34
+,2023/24,Iceland,%all%,801
+,2023/24,Hungary,%all%,"3,257"
+,2023/24,Hong Kong,%all%,269
+,2023/24,Honduras,%all%,172
+,2023/24,Guatemala,%all%,359
+,2023/24,Greece,%all%,346
+,2023/24,Gibraltar,%all%,297
+,2023/24,Ghana,%all%,505
+,2023/24,Germany,%all%,113
+,2023/24,Georgia,%all%,84
+,2023/24,Gambia,%all%,172
+,2023/24,Fren. Polynesia,%all%,
+,2023/24,France,%all%,259
+,2023/24,Former Yugoslav Rep of Macedonia,%all%,172
+,2023/24,Finland,%all%,302
+,2023/24,Fiji,%all%,
+,2023/24,Falkland Islands (Malvinas),%all%,
+,2023/24,Ethiopia,%all%,188
+,2023/24,Estonia,%all%,297
+,2023/24,El Salvador,%all%,297
+,2023/24,Egypt,%all%,633
+,2023/24,Ecuador,%all%,359
+,2023/24,Dominican Rep.,%all%,172
+,2023/24,Denmark,%all%,143
+,2023/24,Czech Republic,%all%,302
+,2023/24,Cyprus (Non-European Union),%all%,172
+,2023/24,Cyprus (European Union),%all%,104
+,2023/24,Cyprus,%all%,
+,2023/24,Cuba,%all%,
+,2023/24,Croatia,%all%,801
+,2023/24,Costa Rica,%all%,236
+,2023/24,Congo (Democratic Republic),%all%,172
+,2023/24,Colombia,%all%,287
+,2023/24,China,%all%,408
+,2023/24,Chile,%all%,366
+,2023/24,Cayman Islands,%all%,
+,2023/24,Canada,%all%,191
+,2023/24,Cameroon,%all%,172
+,2023/24,Cambodia,%all%,801
+,2023/24,Burma (Myanmar),%all%,166
+,2023/24,Burkina Faso,%all%,172
+,2023/24,Bulgaria,%all%,153
+,2023/24,Brunei,%all%,359
+,2023/24,Brazil,%all%,346
+,2023/24,Botswana,%all%,188
+,2023/24,Bosnia and Herzegovina,%all%,188
+,2023/24,Bolivia,%all%,801
+,2023/24,Bermuda,%all%,297
+,2023/24,Benin,%all%,172
+,2023/24,Belize,%all%,297
+,2023/24,Belgium,%all%,134
+,2023/24,Belarus,%all%,188
+,2023/24,Barbados,%all%,172
+,2023/24,Bangladesh,%all%,197
+,2023/24,Bahrain,%all%,165
+,2023/24,Bahamas,%all%,297
+,2023/24,Azerbaijan,%all%,633
+,2023/24,Austria,%all%,126
+,2023/24,Australia,%all%,12
+,2023/24,Armenia,%all%,801
+,2023/24,Argentina,%all%,302
+,2023/24,Angola,%all%,
+,2023/24,Algeria,%all%,188
+,2023/24,Albania,%all%,333
+,2023/24,Afghanistan,%all%,172
+,2023/24,%all%,PG,54
+,2023/24,Virgin Islands (US),PG,
+,2023/24,Virgin Islands (UK),PG,866
+,2023/24,Vanuatu,PG,
+,2023/24,Unknown,PG,143
+,2023/24,Turks & Caicos Islands,PG,172
+,2023/24,Togo,PG,
+,2023/24,Solomon Islands,PG,
+,2023/24,Seychelles,PG,
+,2023/24,San Marino,PG,
+,2023/24,Liberia,PG,
+,2023/24,Guinea (& French Guinea),PG,
+,2023/24,Eswatini,PG,
+,2023/24,Dominica,PG,
+,2023/24,Curacao,PG,172
+,2023/24,Chad,PG,
+,2023/24,Cent. Afr. Rep.,PG,172
+,2023/24,Cape Verde Isle,PG,
+,2023/24,Burundi,PG,172
+,2023/24,Antigua,PG,
+,2023/24,Zimbabwe,PG,297
+,2023/24,Zambia,PG,297
+,2023/24,Yemen,PG,172
+,2023/24,Vietnam,PG,166
+,2023/24,Venezuela,PG,188
+,2023/24,Uzbekistan,PG,866
+,2023/24,USA,PG,44
+,2023/24,Uruguay,PG,297
+,2023/24,United Arab Emirates,PG,362
+,2023/24,Ukraine,PG,266
+,2023/24,Uganda,PG,172
+,2023/24,Turkmenistan,PG,
+,2023/24,Turkey,PG,78
+,2023/24,Tunisia,PG,172
+,2023/24,Trinidad & Tobago,PG,172
+,2023/24,Thailand,PG,362
+,2023/24,Tanzania,PG,172
+,2023/24,Tajikistan,PG,172
+,2023/24,Taiwan,PG,281
+,2023/24,Syria,PG,
+,2023/24,Switzerland,PG,47
+,2023/24,Sweden,PG,"3,257"
+,2023/24,Sudan,PG,866
+,2023/24,St.Vincent and the Grenadines,PG,172
+,2023/24,St Lucia,PG,
+,2023/24,Sri Lanka,PG,188
+,2023/24,Spain,PG,296
+,2023/24,South Sudan,PG,172
+,2023/24,South Korea,PG,38
+,2023/24,South Africa,PG,"3,079"
+,2023/24,Somali Republic,PG,172
+,2023/24,Slovenia,PG,801
+,2023/24,Slovakia,PG,166
+,2023/24,Singapore,PG,743
+,2023/24,Sierra Leone,PG,172
+,2023/24,Serbia,PG,866
+,2023/24,Senegal,PG,188
+,2023/24,Saudi Arabia,PG,717
+,2023/24,Rwanda,PG,172
+,2023/24,Russia,PG,"3,083"
+,2023/24,Romania,PG,359
+,2023/24,Qatar,PG,866
+,2023/24,Puerto Rico,PG,172
+,2023/24,Portugal,PG,"3,083"
+,2023/24,Poland,PG,633
+,2023/24,Philippines,PG,633
+,2023/24,Peru,PG,669
+,2023/24,Paraguay,PG,801
+,2023/24,Panama,PG,188
+,2023/24,"Palestine (West Bank, East Jerusalem & Gaza)",PG,172
+,2023/24,Pakistan,PG,57
+,2023/24,Oman,PG,297
+,2023/24,Norway,PG,465
+,2023/24,North Korea,PG,
+,2023/24,Nigeria,PG,88
+,2023/24,Niger,PG,172
+,2023/24,New Zealand,PG,333
+,2023/24,Netherlands,PG,214
+,2023/24,Nepal,PG,505
+,2023/24,Namibia,PG,188
+,2023/24,Mozambique,PG,172
+,2023/24,Morocco,PG,801
+,2023/24,Montenegro,PG,172
+,2023/24,Mongolia,PG,188
+,2023/24,Monaco,PG,172
+,2023/24,Moldova,PG,172
+,2023/24,Mexico,PG,140
+,2023/24,Mauritius,PG,801
+,2023/24,Malta,PG,172
+,2023/24,Mali,PG,
+,2023/24,Maldive Islands,PG,188
+,2023/24,Malaysia,PG,143
+,2023/24,Malawi,PG,
+,2023/24,Madagascar,PG,297
+,2023/24,Macau,PG,166
+,2023/24,Luxembourg,PG,"3,257"
+,2023/24,Lithuania,PG,866
+,2023/24,Liechtenstein,PG,297
+,2023/24,Libya,PG,
+,2023/24,Lebanon,PG,236
+,2023/24,Latvia,PG,297
+,2023/24,Lao PDR,PG,172
+,2023/24,Kyrgyzstan,PG,172
+,2023/24,Kuwait,PG,359
+,2023/24,Kosovo,PG,
+,2023/24,Kenya,PG,446
+,2023/24,Kazakhstan,PG,359
+,2023/24,Jordan,PG,801
+,2023/24,Japan,PG,366
+,2023/24,Jamaica,PG,188
+,2023/24,Ivory Coast,PG,
+,2023/24,Italy,PG,25
+,2023/24,Israel,PG,219
+,2023/24,Ireland,PG,685
+,2023/24,Iraq,PG,172
+,2023/24,Iran,PG,302
+,2023/24,Indonesia,PG,309
+,2023/24,India,PG,35
+,2023/24,Iceland,PG,801
+,2023/24,Hungary,PG,84
+,2023/24,Hong Kong,PG,32
+,2023/24,Honduras,PG,172
+,2023/24,Guatemala,PG,866
+,2023/24,Greece,PG,79
+,2023/24,Gibraltar,PG,297
+,2023/24,Ghana,PG,505
+,2023/24,Germany,PG,86
+,2023/24,Georgia,PG,359
+,2023/24,Gambia,PG,172
+,2023/24,Fren. Polynesia,PG,
+,2023/24,France,PG,116
+,2023/24,Former Yugoslav Rep of Macedonia,PG,172
+,2023/24,Finland,PG,84
+,2023/24,Fiji,PG,
+,2023/24,Falkland Islands (Malvinas),PG,
+,2023/24,Ethiopia,PG,297
+,2023/24,Estonia,PG,
+,2023/24,El Salvador,PG,297
+,2023/24,Egypt,PG,197
+,2023/24,Ecuador,PG,866
+,2023/24,Dominican Rep.,PG,172
+,2023/24,Denmark,PG,334
+,2023/24,Czech Republic,PG,153
+,2023/24,Cyprus (Non-European Union),PG,
+,2023/24,Cyprus (European Union),PG,153
+,2023/24,Cyprus,PG,
+,2023/24,Cuba,PG,
+,2023/24,Croatia,PG,801
+,2023/24,Costa Rica,PG,236
+,2023/24,Congo (Democratic Republic),PG,172
+,2023/24,Colombia,PG,134
+,2023/24,China,PG,39
+,2023/24,Chile,PG,366
+,2023/24,Cayman Islands,PG,
+,2023/24,Canada,PG,103
+,2023/24,Cameroon,PG,172
+,2023/24,Cambodia,PG,188
+,2023/24,Burma (Myanmar),PG,359
+,2023/24,Burkina Faso,PG,172
+,2023/24,Bulgaria,PG,297
+,2023/24,Brunei,PG,172
+,2023/24,Brazil,PG,281
+,2023/24,Botswana,PG,188
+,2023/24,Bosnia and Herzegovina,PG,188
+,2023/24,Bolivia,PG,801
+,2023/24,Bermuda,PG,
+,2023/24,Benin,PG,172
+,2023/24,Belize,PG,297
+,2023/24,Belgium,PG,275
+,2023/24,Belarus,PG,297
+,2023/24,Barbados,PG,172
+,2023/24,Bangladesh,PG,505
+,2023/24,Bahrain,PG,866
+,2023/24,Bahamas,PG,172
+,2023/24,Azerbaijan,PG,219
+,2023/24,Austria,PG,"1,422"
+,2023/24,Australia,PG,366
+,2023/24,Armenia,PG,188
+,2023/24,Argentina,PG,721
+,2023/24,Angola,PG,
+,2023/24,Algeria,PG,297
+,2023/24,Albania,PG,359
+,2023/24,Afghanistan,PG,172
+,2023/24,%all%,UG,59
+,2023/24,Virgin Islands (US),UG,
+,2023/24,Virgin Islands (UK),UG,172
+,2023/24,Vanuatu,UG,
+,2023/24,Unknown,UG,
+,2023/24,Turks & Caicos Islands,UG,
+,2023/24,Togo,UG,
+,2023/24,Solomon Islands,UG,
+,2023/24,Seychelles,UG,172
+,2023/24,San Marino,UG,
+,2023/24,Liberia,UG,
+,2023/24,Guinea (& French Guinea),UG,
+,2023/24,Eswatini,UG,
+,2023/24,Dominica,UG,
+,2023/24,Curacao,UG,
+,2023/24,Chad,UG,
+,2023/24,Cent. Afr. Rep.,UG,
+,2023/24,Cape Verde Isle,UG,
+,2023/24,Burundi,UG,
+,2023/24,Antigua,UG,
+,2023/24,Zimbabwe,UG,297
+,2023/24,Zambia,UG,172
+,2023/24,Yemen,UG,
+,2023/24,Vietnam,UG,"3,083"
+,2023/24,Venezuela,UG,172
+,2023/24,Uzbekistan,UG,172
+,2023/24,USA,UG,757
+,2023/24,Uruguay,UG,
+,2023/24,United Arab Emirates,UG,"5,779"
+,2023/24,Ukraine,UG,505
+,2023/24,Uganda,UG,297
+,2023/24,Turkmenistan,UG,
+,2023/24,Turkey,UG,446
+,2023/24,Tunisia,UG,801
+,2023/24,Trinidad & Tobago,UG,172
+,2023/24,Thailand,UG,"6,284"
+,2023/24,Tanzania,UG,297
+,2023/24,Tajikistan,UG,172
+,2023/24,Taiwan,UG,236
+,2023/24,Syria,UG,
+,2023/24,Switzerland,UG,685
+,2023/24,Sweden,UG,166
+,2023/24,Sudan,UG,172
+,2023/24,St.Vincent and the Grenadines,UG,
+,2023/24,St Lucia,UG,
+,2023/24,Sri Lanka,UG,721
+,2023/24,Spain,UG,123
+,2023/24,South Sudan,UG,
+,2023/24,South Korea,UG,79
+,2023/24,South Africa,UG,153
+,2023/24,Somali Republic,UG,
+,2023/24,Slovenia,UG,
+,2023/24,Slovakia,UG,297
+,2023/24,Singapore,UG,"5,836"
+,2023/24,Sierra Leone,UG,
+,2023/24,Serbia,UG,801
+,2023/24,Senegal,UG,297
+,2023/24,Saudi Arabia,UG,166
+,2023/24,Rwanda,UG,
+,2023/24,Russia,UG,33
+,2023/24,Romania,UG,302
+,2023/24,Qatar,UG,359
+,2023/24,Puerto Rico,UG,
+,2023/24,Portugal,UG,153
+,2023/24,Poland,UG,85
+,2023/24,Philippines,UG,801
+,2023/24,Peru,UG,297
+,2023/24,Paraguay,UG,
+,2023/24,Panama,UG,
+,2023/24,"Palestine (West Bank, East Jerusalem & Gaza)",UG,
+,2023/24,Pakistan,UG,519
+,2023/24,Oman,UG,297
+,2023/24,Norway,UG,153
+,2023/24,North Korea,UG,172
+,2023/24,Nigeria,UG,333
+,2023/24,Niger,UG,
+,2023/24,New Zealand,UG,333
+,2023/24,Netherlands,UG,302
+,2023/24,Nepal,UG,801
+,2023/24,Namibia,UG,
+,2023/24,Mozambique,UG,
+,2023/24,Morocco,UG,
+,2023/24,Montenegro,UG,172
+,2023/24,Mongolia,UG,
+,2023/24,Monaco,UG,172
+,2023/24,Moldova,UG,172
+,2023/24,Mexico,UG,801
+,2023/24,Mauritius,UG,153
+,2023/24,Malta,UG,297
+,2023/24,Mali,UG,
+,2023/24,Maldive Islands,UG,297
+,2023/24,Malaysia,UG,665
+,2023/24,Malawi,UG,
+,2023/24,Madagascar,UG,
+,2023/24,Macau,UG,801
+,2023/24,Luxembourg,UG,359
+,2023/24,Lithuania,UG,866
+,2023/24,Liechtenstein,UG,
+,2023/24,Libya,UG,
+,2023/24,Lebanon,UG,153
+,2023/24,Latvia,UG,
+,2023/24,Lao PDR,UG,
+,2023/24,Kyrgyzstan,UG,
+,2023/24,Kuwait,UG,
+,2023/24,Kosovo,UG,
+,2023/24,Kenya,UG,801
+,2023/24,Kazakhstan,UG,166
+,2023/24,Jordan,UG,297
+,2023/24,Japan,UG,717
+,2023/24,Jamaica,UG,
+,2023/24,Ivory Coast,UG,
+,2023/24,Italy,UG,140
+,2023/24,Israel,UG,
+,2023/24,Ireland,UG,359
+,2023/24,Iraq,UG,
+,2023/24,Iran,UG,297
+,2023/24,Indonesia,UG,721
+,2023/24,India,UG,7
+,2023/24,Iceland,UG,
+,2023/24,Hungary,UG,721
+,2023/24,Hong Kong,UG,71
+,2023/24,Honduras,UG,
+,2023/24,Guatemala,UG,172
+,2023/24,Greece,UG,88
+,2023/24,Gibraltar,UG,
+,2023/24,Ghana,UG,
+,2023/24,Germany,UG,52
+,2023/24,Georgia,UG,359
+,2023/24,Gambia,UG,
+,2023/24,Fren. Polynesia,UG,
+,2023/24,France,UG,376
+,2023/24,Former Yugoslav Rep of Macedonia,UG,
+,2023/24,Finland,UG,188
+,2023/24,Fiji,UG,
+,2023/24,Falkland Islands (Malvinas),UG,
+,2023/24,Ethiopia,UG,172
+,2023/24,Estonia,UG,297
+,2023/24,El Salvador,UG,
+,2023/24,Egypt,UG,188
+,2023/24,Ecuador,UG,172
+,2023/24,Dominican Rep.,UG,
+,2023/24,Denmark,UG,866
+,2023/24,Czech Republic,UG,359
+,2023/24,Cyprus (Non-European Union),UG,172
+,2023/24,Cyprus (European Union),UG,58
+,2023/24,Cyprus,UG,
+,2023/24,Cuba,UG,
+,2023/24,Croatia,UG,
+,2023/24,Costa Rica,UG,
+,2023/24,Congo (Democratic Republic),UG,
+,2023/24,Colombia,UG,866
+,2023/24,China,UG,67
+,2023/24,Chile,UG,
+,2023/24,Cayman Islands,UG,
+,2023/24,Canada,UG,"3,079"
+,2023/24,Cameroon,UG,
+,2023/24,Cambodia,UG,172
+,2023/24,Burma (Myanmar),UG,172
+,2023/24,Burkina Faso,UG,
+,2023/24,Bulgaria,UG,166
+,2023/24,Brunei,UG,866
+,2023/24,Brazil,UG,333
+,2023/24,Botswana,UG,
+,2023/24,Bosnia and Herzegovina,UG,
+,2023/24,Bolivia,UG,
+,2023/24,Bermuda,UG,297
+,2023/24,Benin,UG,
+,2023/24,Belize,UG,
+,2023/24,Belgium,UG,165
+,2023/24,Belarus,UG,172
+,2023/24,Barbados,UG,
+,2023/24,Bangladesh,UG,359
+,2023/24,Bahrain,UG,333
+,2023/24,Bahamas,UG,172
+,2023/24,Azerbaijan,UG,172
+,2023/24,Austria,UG,84
+,2023/24,Australia,UG,219
+,2023/24,Armenia,UG,172
+,2023/24,Argentina,UG,172
+,2023/24,Angola,UG,
+,2023/24,Algeria,UG,172
+,2023/24,Albania,UG,297
+,2023/24,Afghanistan,UG,
+,2024/25,%all%,%all%,72
+,2024/25,Virgin Islands (US),%all%,
+,2024/25,Virgin Islands (UK),%all%,359
+,2024/25,Vanuatu,%all%,
+,2024/25,Unknown,%all%,334
+,2024/25,Turks & Caicos Islands,%all%,
+,2024/25,Togo,%all%,
+,2024/25,Solomon Islands,%all%,
+,2024/25,Seychelles,%all%,188
+,2024/25,San Marino,%all%,
+,2024/25,Liberia,%all%,
+,2024/25,Guinea (& French Guinea),%all%,
+,2024/25,Eswatini,%all%,
+,2024/25,Dominica,%all%,172
+,2024/25,Curacao,%all%,
+,2024/25,Chad,%all%,
+,2024/25,Cent. Afr. Rep.,%all%,
+,2024/25,Cape Verde Isle,%all%,
+,2024/25,Burundi,%all%,
+,2024/25,Antigua,%all%,172
+,2024/25,Zimbabwe,%all%,866
+,2024/25,Zambia,%all%,
+,2024/25,Yemen,%all%,
+,2024/25,Vietnam,%all%,685
+,2024/25,Venezuela,%all%,188
+,2024/25,Uzbekistan,%all%,866
+,2024/25,USA,%all%,208
+,2024/25,Uruguay,%all%,866
+,2024/25,United Arab Emirates,%all%,69
+,2024/25,Ukraine,%all%,266
+,2024/25,Uganda,%all%,333
+,2024/25,Turkmenistan,%all%,
+,2024/25,Turkey,%all%,"2,004"
+,2024/25,Tunisia,%all%,801
+,2024/25,Trinidad & Tobago,%all%,188
+,2024/25,Thailand,%all%,311
+,2024/25,Tanzania,%all%,801
+,2024/25,Tajikistan,%all%,
+,2024/25,Taiwan,%all%,743
+,2024/25,Syria,%all%,188
+,2024/25,Switzerland,%all%,61
+,2024/25,Sweden,%all%,334
+,2024/25,Sudan,%all%,188
+,2024/25,St.Vincent and the Grenadines,%all%,
+,2024/25,St Lucia,%all%,297
+,2024/25,Sri Lanka,%all%,33
+,2024/25,Spain,%all%,9
+,2024/25,South Sudan,%all%,
+,2024/25,South Korea,%all%,376
+,2024/25,South Africa,%all%,143
+,2024/25,Somali Republic,%all%,188
+,2024/25,Slovenia,%all%,188
+,2024/25,Slovakia,%all%,166
+,2024/25,Singapore,%all%,46
+,2024/25,Sierra Leone,%all%,297
+,2024/25,Serbia,%all%,236
+,2024/25,Senegal,%all%,801
+,2024/25,Saudi Arabia,%all%,104
+,2024/25,Rwanda,%all%,
+,2024/25,Russia,%all%,"1,283"
+,2024/25,Romania,%all%,334
+,2024/25,Qatar,%all%,302
+,2024/25,Puerto Rico,%all%,297
+,2024/25,Portugal,%all%,88
+,2024/25,Poland,%all%,309
+,2024/25,Philippines,%all%,633
+,2024/25,Peru,%all%,714
+,2024/25,Paraguay,%all%,866
+,2024/25,Panama,%all%,188
+,2024/25,"Palestine (West Bank, East Jerusalem & Gaza)",%all%,188
+,2024/25,Pakistan,%all%,242
+,2024/25,Oman,%all%,801
+,2024/25,Norway,%all%,362
+,2024/25,North Korea,%all%,172
+,2024/25,Nigeria,%all%,58
+,2024/25,Niger,%all%,
+,2024/25,New Zealand,%all%,"3,083"
+,2024/25,Netherlands,%all%,"9,052"
+,2024/25,Nepal,%all%,721
+,2024/25,Namibia,%all%,172
+,2024/25,Mozambique,%all%,
+,2024/25,Morocco,%all%,359
+,2024/25,Montenegro,%all%,866
+,2024/25,Mongolia,%all%,
+,2024/25,Monaco,%all%,297
+,2024/25,Moldova,%all%,
+,2024/25,Mexico,%all%,123
+,2024/25,Mauritius,%all%,302
+,2024/25,Malta,%all%,801
+,2024/25,Mali,%all%,
+,2024/25,Maldive Islands,%all%,188
+,2024/25,Malaysia,%all%,24
+,2024/25,Malawi,%all%,172
+,2024/25,Madagascar,%all%,
+,2024/25,Macau,%all%,153
+,2024/25,Luxembourg,%all%,219
+,2024/25,Lithuania,%all%,866
+,2024/25,Liechtenstein,%all%,
+,2024/25,Libya,%all%,
+,2024/25,Lebanon,%all%,266
+,2024/25,Latvia,%all%,801
+,2024/25,Lao PDR,%all%,172
+,2024/25,Kyrgyzstan,%all%,297
+,2024/25,Kuwait,%all%,153
+,2024/25,Kosovo,%all%,297
+,2024/25,Kenya,%all%,266
+,2024/25,Kazakhstan,%all%,302
+,2024/25,Jordan,%all%,333
+,2024/25,Japan,%all%,416
+,2024/25,Jamaica,%all%,801
+,2024/25,Ivory Coast,%all%,172
+,2024/25,Italy,%all%,429
+,2024/25,Israel,%all%,633
+,2024/25,Ireland,%all%,"1,422"
+,2024/25,Iraq,%all%,172
+,2024/25,Iran,%all%,505
+,2024/25,Indonesia,%all%,210
+,2024/25,India,%all%,19
+,2024/25,Iceland,%all%,172
+,2024/25,Hungary,%all%,266
+,2024/25,Hong Kong,%all%,76
+,2024/25,Honduras,%all%,188
+,2024/25,Guatemala,%all%,172
+,2024/25,Greece,%all%,224
+,2024/25,Gibraltar,%all%,
+,2024/25,Ghana,%all%,84
+,2024/25,Germany,%all%,347
+,2024/25,Georgia,%all%,333
+,2024/25,Gambia,%all%,
+,2024/25,Fren. Polynesia,%all%,
+,2024/25,France,%all%,31
+,2024/25,Former Yugoslav Rep of Macedonia,%all%,297
+,2024/25,Finland,%all%,236
+,2024/25,Fiji,%all%,172
+,2024/25,Falkland Islands (Malvinas),%all%,
+,2024/25,Ethiopia,%all%,188
+,2024/25,Estonia,%all%,
+,2024/25,El Salvador,%all%,172
+,2024/25,Egypt,%all%,165
+,2024/25,Ecuador,%all%,359
+,2024/25,Dominican Rep.,%all%,801
+,2024/25,Denmark,%all%,104
+,2024/25,Czech Republic,%all%,302
+,2024/25,Cyprus (Non-European Union),%all%,172
+,2024/25,Cyprus (European Union),%all%,519
+,2024/25,Cyprus,%all%,
+,2024/25,Cuba,%all%,
+,2024/25,Croatia,%all%,866
+,2024/25,Costa Rica,%all%,505
+,2024/25,Congo (Democratic Republic),%all%,
+,2024/25,Colombia,%all%,287
+,2024/25,China,%all%,530
+,2024/25,Chile,%all%,63
+,2024/25,Cayman Islands,%all%,172
+,2024/25,Canada,%all%,233
+,2024/25,Cameroon,%all%,172
+,2024/25,Cambodia,%all%,866
+,2024/25,Burma (Myanmar),%all%,333
+,2024/25,Burkina Faso,%all%,172
+,2024/25,Bulgaria,%all%,866
+,2024/25,Brunei,%all%,166
+,2024/25,Brazil,%all%,224
+,2024/25,Botswana,%all%,297
+,2024/25,Bosnia and Herzegovina,%all%,172
+,2024/25,Bolivia,%all%,297
+,2024/25,Bermuda,%all%,297
+,2024/25,Benin,%all%,
+,2024/25,Belize,%all%,
+,2024/25,Belgium,%all%,"5,704"
+,2024/25,Belarus,%all%,
+,2024/25,Barbados,%all%,172
+,2024/25,Bangladesh,%all%,197
+,2024/25,Bahrain,%all%,505
+,2024/25,Bahamas,%all%,297
+,2024/25,Azerbaijan,%all%,266
+,2024/25,Austria,%all%,404
+,2024/25,Australia,%all%,"2,004"
+,2024/25,Armenia,%all%,333
+,2024/25,Argentina,%all%,633
+,2024/25,Angola,%all%,
+,2024/25,Algeria,%all%,297
+,2024/25,Albania,%all%,866
+,2024/25,Afghanistan,%all%,
+,2024/25,%all%,PG,75
+,2024/25,Virgin Islands (US),PG,
+,2024/25,Virgin Islands (UK),PG,359
+,2024/25,Vanuatu,PG,
+,2024/25,Unknown,PG,334
+,2024/25,Turks & Caicos Islands,PG,
+,2024/25,Togo,PG,
+,2024/25,Solomon Islands,PG,
+,2024/25,Seychelles,PG,172
+,2024/25,San Marino,PG,
+,2024/25,Liberia,PG,
+,2024/25,Guinea (& French Guinea),PG,
+,2024/25,Eswatini,PG,
+,2024/25,Dominica,PG,172
+,2024/25,Curacao,PG,
+,2024/25,Chad,PG,
+,2024/25,Cent. Afr. Rep.,PG,
+,2024/25,Cape Verde Isle,PG,
+,2024/25,Burundi,PG,
+,2024/25,Antigua,PG,172
+,2024/25,Zimbabwe,PG,297
+,2024/25,Zambia,PG,
+,2024/25,Yemen,PG,
+,2024/25,Vietnam,PG,302
+,2024/25,Venezuela,PG,188
+,2024/25,Uzbekistan,PG,866
+,2024/25,USA,PG,14
+,2024/25,Uruguay,PG,866
+,2024/25,United Arab Emirates,PG,124
+,2024/25,Ukraine,PG,33
+,2024/25,Uganda,PG,166
+,2024/25,Turkmenistan,PG,
+,2024/25,Turkey,PG,"1,206"
+,2024/25,Tunisia,PG,188
+,2024/25,Trinidad & Tobago,PG,297
+,2024/25,Thailand,PG,685
+,2024/25,Tanzania,PG,297
+,2024/25,Tajikistan,PG,
+,2024/25,Taiwan,PG,309
+,2024/25,Syria,PG,188
+,2024/25,Switzerland,PG,12
+,2024/25,Sweden,PG,446
+,2024/25,Sudan,PG,188
+,2024/25,St.Vincent and the Grenadines,PG,
+,2024/25,St Lucia,PG,297
+,2024/25,Sri Lanka,PG,166
+,2024/25,Spain,PG,"5,969"
+,2024/25,South Sudan,PG,
+,2024/25,South Korea,PG,38
+,2024/25,South Africa,PG,58
+,2024/25,Somali Republic,PG,188
+,2024/25,Slovenia,PG,188
+,2024/25,Slovakia,PG,359
+,2024/25,Singapore,PG,210
+,2024/25,Sierra Leone,PG,297
+,2024/25,Serbia,PG,333
+,2024/25,Senegal,PG,297
+,2024/25,Saudi Arabia,PG,20
+,2024/25,Rwanda,PG,
+,2024/25,Russia,PG,118
+,2024/25,Romania,PG,359
+,2024/25,Qatar,PG,333
+,2024/25,Puerto Rico,PG,172
+,2024/25,Portugal,PG,"3,083"
+,2024/25,Poland,PG,446
+,2024/25,Philippines,PG,302
+,2024/25,Peru,PG,"6,284"
+,2024/25,Paraguay,PG,866
+,2024/25,Panama,PG,188
+,2024/25,"Palestine (West Bank, East Jerusalem & Gaza)",PG,188
+,2024/25,Pakistan,PG,"2,101"
+,2024/25,Oman,PG,172
+,2024/25,Norway,PG,20
+,2024/25,North Korea,PG,
+,2024/25,Nigeria,PG,118
+,2024/25,Niger,PG,
+,2024/25,New Zealand,PG,153
+,2024/25,Netherlands,PG,23
+,2024/25,Nepal,PG,333
+,2024/25,Namibia,PG,172
+,2024/25,Mozambique,PG,
+,2024/25,Morocco,PG,866
+,2024/25,Montenegro,PG,801
+,2024/25,Mongolia,PG,
+,2024/25,Monaco,PG,172
+,2024/25,Moldova,PG,
+,2024/25,Mexico,PG,126
+,2024/25,Mauritius,PG,188
+,2024/25,Malta,PG,297
+,2024/25,Mali,PG,
+,2024/25,Maldive Islands,PG,172
+,2024/25,Malaysia,PG,88
+,2024/25,Malawi,PG,172
+,2024/25,Madagascar,PG,
+,2024/25,Macau,PG,166
+,2024/25,Luxembourg,PG,721
+,2024/25,Lithuania,PG,188
+,2024/25,Liechtenstein,PG,
+,2024/25,Libya,PG,
+,2024/25,Lebanon,PG,368
+,2024/25,Latvia,PG,172
+,2024/25,Lao PDR,PG,172
+,2024/25,Kyrgyzstan,PG,172
+,2024/25,Kuwait,PG,333
+,2024/25,Kosovo,PG,297
+,2024/25,Kenya,PG,633
+,2024/25,Kazakhstan,PG,166
+,2024/25,Jordan,PG,333
+,2024/25,Japan,PG,"5,969"
+,2024/25,Jamaica,PG,801
+,2024/25,Ivory Coast,PG,172
+,2024/25,Italy,PG,233
+,2024/25,Israel,PG,633
+,2024/25,Ireland,PG,334
+,2024/25,Iraq,PG,172
+,2024/25,Iran,PG,505
+,2024/25,Indonesia,PG,366
+,2024/25,India,PG,40
+,2024/25,Iceland,PG,172
+,2024/25,Hungary,PG,84
+,2024/25,Hong Kong,PG,157
+,2024/25,Honduras,PG,188
+,2024/25,Guatemala,PG,172
+,2024/25,Greece,PG,140
+,2024/25,Gibraltar,PG,
+,2024/25,Ghana,PG,84
+,2024/25,Germany,PG,6
+,2024/25,Georgia,PG,801
+,2024/25,Gambia,PG,
+,2024/25,Fren. Polynesia,PG,
+,2024/25,France,PG,"1,024"
+,2024/25,Former Yugoslav Rep of Macedonia,PG,297
+,2024/25,Finland,PG,333
+,2024/25,Fiji,PG,172
+,2024/25,Falkland Islands (Malvinas),PG,
+,2024/25,Ethiopia,PG,188
+,2024/25,Estonia,PG,
+,2024/25,El Salvador,PG,172
+,2024/25,Egypt,PG,84
+,2024/25,Ecuador,PG,359
+,2024/25,Dominican Rep.,PG,801
+,2024/25,Denmark,PG,334
+,2024/25,Czech Republic,PG,359
+,2024/25,Cyprus (Non-European Union),PG,
+,2024/25,Cyprus (European Union),PG,333
+,2024/25,Cyprus,PG,
+,2024/25,Cuba,PG,
+,2024/25,Croatia,PG,866
+,2024/25,Costa Rica,PG,153
+,2024/25,Congo (Democratic Republic),PG,
+,2024/25,Colombia,PG,242
+,2024/25,China,PG,41
+,2024/25,Chile,PG,"5,704"
+,2024/25,Cayman Islands,PG,172
+,2024/25,Canada,PG,16
+,2024/25,Cameroon,PG,172
+,2024/25,Cambodia,PG,801
+,2024/25,Burma (Myanmar),PG,359
+,2024/25,Burkina Faso,PG,172
+,2024/25,Bulgaria,PG,
+,2024/25,Brunei,PG,172
+,2024/25,Brazil,PG,124
+,2024/25,Botswana,PG,297
+,2024/25,Bosnia and Herzegovina,PG,172
+,2024/25,Bolivia,PG,297
+,2024/25,Bermuda,PG,
+,2024/25,Benin,PG,
+,2024/25,Belize,PG,
+,2024/25,Belgium,PG,78
+,2024/25,Belarus,PG,
+,2024/25,Barbados,PG,172
+,2024/25,Bangladesh,PG,153
+,2024/25,Bahrain,PG,801
+,2024/25,Bahamas,PG,
+,2024/25,Azerbaijan,PG,266
+,2024/25,Austria,PG,714
+,2024/25,Australia,PG,140
+,2024/25,Armenia,PG,359
+,2024/25,Argentina,PG,633
+,2024/25,Angola,PG,
+,2024/25,Algeria,PG,172
+,2024/25,Albania,PG,801
+,2024/25,Afghanistan,PG,
+,2024/25,%all%,UG,27
+,2024/25,Virgin Islands (US),UG,
+,2024/25,Virgin Islands (UK),UG,
+,2024/25,Vanuatu,UG,
+,2024/25,Unknown,UG,
+,2024/25,Turks & Caicos Islands,UG,
+,2024/25,Togo,UG,
+,2024/25,Solomon Islands,UG,
+,2024/25,Seychelles,UG,297
+,2024/25,San Marino,UG,
+,2024/25,Liberia,UG,
+,2024/25,Guinea (& French Guinea),UG,
+,2024/25,Eswatini,UG,
+,2024/25,Dominica,UG,
+,2024/25,Curacao,UG,
+,2024/25,Chad,UG,
+,2024/25,Cent. Afr. Rep.,UG,
+,2024/25,Cape Verde Isle,UG,
+,2024/25,Burundi,UG,
+,2024/25,Antigua,UG,
+,2024/25,Zimbabwe,UG,188
+,2024/25,Zambia,UG,
+,2024/25,Yemen,UG,
+,2024/25,Vietnam,UG,633
+,2024/25,Venezuela,UG,
+,2024/25,Uzbekistan,UG,
+,2024/25,USA,UG,313
+,2024/25,Uruguay,UG,
+,2024/25,United Arab Emirates,UG,242
+,2024/25,Ukraine,UG,801
+,2024/25,Uganda,UG,172
+,2024/25,Turkmenistan,UG,
+,2024/25,Turkey,UG,192
+,2024/25,Tunisia,UG,172
+,2024/25,Trinidad & Tobago,UG,172
+,2024/25,Thailand,UG,65
+,2024/25,Tanzania,UG,297
+,2024/25,Tajikistan,UG,
+,2024/25,Taiwan,UG,84
+,2024/25,Syria,UG,
+,2024/25,Switzerland,UG,465
+,2024/25,Sweden,UG,505
+,2024/25,Sudan,UG,
+,2024/25,St.Vincent and the Grenadines,UG,
+,2024/25,St Lucia,UG,
+,2024/25,Sri Lanka,UG,165
+,2024/25,Spain,UG,242
+,2024/25,South Sudan,UG,
+,2024/25,South Korea,UG,685
+,2024/25,South Africa,UG,333
+,2024/25,Somali Republic,UG,
+,2024/25,Slovenia,UG,
+,2024/25,Slovakia,UG,172
+,2024/25,Singapore,UG,56
+,2024/25,Sierra Leone,UG,
+,2024/25,Serbia,UG,188
+,2024/25,Senegal,UG,297
+,2024/25,Saudi Arabia,UG,801
+,2024/25,Rwanda,UG,
+,2024/25,Russia,UG,219
+,2024/25,Romania,UG,192
+,2024/25,Qatar,UG,166
+,2024/25,Puerto Rico,UG,172
+,2024/25,Portugal,UG,333
+,2024/25,Poland,UG,685
+,2024/25,Philippines,UG,801
+,2024/25,Peru,UG,172
+,2024/25,Paraguay,UG,
+,2024/25,Panama,UG,
+,2024/25,"Palestine (West Bank, East Jerusalem & Gaza)",UG,
+,2024/25,Pakistan,UG,334
+,2024/25,Oman,UG,188
+,2024/25,Norway,UG,165
+,2024/25,North Korea,UG,172
+,2024/25,Nigeria,UG,866
+,2024/25,Niger,UG,
+,2024/25,New Zealand,UG,165
+,2024/25,Netherlands,UG,721
+,2024/25,Nepal,UG,359
+,2024/25,Namibia,UG,
+,2024/25,Mozambique,UG,
+,2024/25,Morocco,UG,172
+,2024/25,Montenegro,UG,172
+,2024/25,Mongolia,UG,
+,2024/25,Monaco,UG,172
+,2024/25,Moldova,UG,
+,2024/25,Mexico,UG,297
+,2024/25,Mauritius,UG,84
+,2024/25,Malta,UG,297
+,2024/25,Mali,UG,
+,2024/25,Maldive Islands,UG,297
+,2024/25,Malaysia,UG,11
+,2024/25,Malawi,UG,
+,2024/25,Madagascar,UG,
+,2024/25,Macau,UG,297
+,2024/25,Luxembourg,UG,801
+,2024/25,Lithuania,UG,297
+,2024/25,Liechtenstein,UG,
+,2024/25,Libya,UG,
+,2024/25,Lebanon,UG,166
+,2024/25,Latvia,UG,188
+,2024/25,Lao PDR,UG,
+,2024/25,Kyrgyzstan,UG,172
+,2024/25,Kuwait,UG,172
+,2024/25,Kosovo,UG,
+,2024/25,Kenya,UG,866
+,2024/25,Kazakhstan,UG,333
+,2024/25,Jordan,UG,
+,2024/25,Japan,UG,465
+,2024/25,Jamaica,UG,
+,2024/25,Ivory Coast,UG,
+,2024/25,Italy,UG,78
+,2024/25,Israel,UG,
+,2024/25,Ireland,UG,333
+,2024/25,Iraq,UG,
+,2024/25,Iran,UG,
+,2024/25,Indonesia,UG,446
+,2024/25,India,UG,98
+,2024/25,Iceland,UG,
+,2024/25,Hungary,UG,84
+,2024/25,Hong Kong,UG,18
+,2024/25,Honduras,UG,
+,2024/25,Guatemala,UG,
+,2024/25,Greece,UG,118
+,2024/25,Gibraltar,UG,
+,2024/25,Ghana,UG,
+,2024/25,Germany,UG,38
+,2024/25,Georgia,UG,801
+,2024/25,Gambia,UG,
+,2024/25,Fren. Polynesia,UG,
+,2024/25,France,UG,51
+,2024/25,Former Yugoslav Rep of Macedonia,UG,
+,2024/25,Finland,UG,188
+,2024/25,Fiji,UG,
+,2024/25,Falkland Islands (Malvinas),UG,
+,2024/25,Ethiopia,UG,
+,2024/25,Estonia,UG,
+,2024/25,El Salvador,UG,
+,2024/25,Egypt,UG,172
+,2024/25,Ecuador,UG,
+,2024/25,Dominican Rep.,UG,
+,2024/25,Denmark,UG,359
+,2024/25,Czech Republic,UG,153
+,2024/25,Cyprus (Non-European Union),UG,172
+,2024/25,Cyprus (European Union),UG,"3,079"
+,2024/25,Cyprus,UG,
+,2024/25,Cuba,UG,
+,2024/25,Croatia,UG,
+,2024/25,Costa Rica,UG,172
+,2024/25,Congo (Democratic Republic),UG,
+,2024/25,Colombia,UG,172
+,2024/25,China,UG,50
+,2024/25,Chile,UG,188
+,2024/25,Cayman Islands,UG,
+,2024/25,Canada,UG,266
+,2024/25,Cameroon,UG,
+,2024/25,Cambodia,UG,172
+,2024/25,Burma (Myanmar),UG,297
+,2024/25,Burkina Faso,UG,
+,2024/25,Bulgaria,UG,866
+,2024/25,Brunei,UG,359
+,2024/25,Brazil,UG,505
+,2024/25,Botswana,UG,
+,2024/25,Bosnia and Herzegovina,UG,
+,2024/25,Bolivia,UG,
+,2024/25,Bermuda,UG,297
+,2024/25,Benin,UG,
+,2024/25,Belize,UG,
+,2024/25,Belgium,UG,84
+,2024/25,Belarus,UG,
+,2024/25,Barbados,UG,
+,2024/25,Bangladesh,UG,166
+,2024/25,Bahrain,UG,359
+,2024/25,Bahamas,UG,297
+,2024/25,Azerbaijan,UG,
+,2024/25,Austria,UG,84
+,2024/25,Australia,UG,"3,083"
+,2024/25,Armenia,UG,297
+,2024/25,Argentina,UG,
+,2024/25,Angola,UG,
+,2024/25,Algeria,UG,172
+,2024/25,Albania,UG,172
+,2024/25,Afghanistan,UG,
+,2025/26,%all%,%all%,101
+,2025/26,Virgin Islands (US),%all%,172
+,2025/26,Virgin Islands (UK),%all%,172
+,2025/26,Vanuatu,%all%,
+,2025/26,Unknown,%all%,"2,101"
+,2025/26,Turks & Caicos Islands,%all%,172
+,2025/26,Togo,%all%,172
+,2025/26,Solomon Islands,%all%,
+,2025/26,Seychelles,%all%,297
+,2025/26,San Marino,%all%,
+,2025/26,Liberia,%all%,172
+,2025/26,Guinea (& French Guinea),%all%,172
+,2025/26,Eswatini,%all%,
+,2025/26,Dominica,%all%,
+,2025/26,Curacao,%all%,
+,2025/26,Chad,%all%,
+,2025/26,Cent. Afr. Rep.,%all%,
+,2025/26,Cape Verde Isle,%all%,
+,2025/26,Burundi,%all%,
+,2025/26,Antigua,%all%,
+,2025/26,Zimbabwe,%all%,801
+,2025/26,Zambia,%all%,297
+,2025/26,Yemen,%all%,
+,2025/26,Vietnam,%all%,669
+,2025/26,Venezuela,%all%,801
+,2025/26,Uzbekistan,%all%,801
+,2025/26,USA,%all%,45
+,2025/26,Uruguay,%all%,188
+,2025/26,United Arab Emirates,%all%,109
+,2025/26,Ukraine,%all%,58
+,2025/26,Uganda,%all%,333
+,2025/26,Turkmenistan,%all%,
+,2025/26,Turkey,%all%,37
+,2025/26,Tunisia,%all%,188
+,2025/26,Trinidad & Tobago,%all%,188
+,2025/26,Thailand,%all%,731
+,2025/26,Tanzania,%all%,801
+,2025/26,Tajikistan,%all%,172
+,2025/26,Taiwan,%all%,210
+,2025/26,Syria,%all%,297
+,2025/26,Switzerland,%all%,677
+,2025/26,Sweden,%all%,685
+,2025/26,Sudan,%all%,188
+,2025/26,St.Vincent and the Grenadines,%all%,
+,2025/26,St Lucia,%all%,
+,2025/26,Sri Lanka,%all%,197
+,2025/26,Spain,%all%,13
+,2025/26,South Sudan,%all%,
+,2025/26,South Korea,%all%,36
+,2025/26,South Africa,%all%,143
+,2025/26,Somali Republic,%all%,172
+,2025/26,Slovenia,%all%,166
+,2025/26,Slovakia,%all%,153
+,2025/26,Singapore,%all%,62
+,2025/26,Sierra Leone,%all%,297
+,2025/26,Serbia,%all%,153
+,2025/26,Senegal,%all%,
+,2025/26,Saudi Arabia,%all%,85
+,2025/26,Rwanda,%all%,297
+,2025/26,Russia,%all%,717
+,2025/26,Romania,%all%,519
+,2025/26,Qatar,%all%,368
+,2025/26,Puerto Rico,%all%,
+,2025/26,Portugal,%all%,"1,206"
+,2025/26,Poland,%all%,309
+,2025/26,Philippines,%all%,"3,079"
+,2025/26,Peru,%all%,123
+,2025/26,Paraguay,%all%,188
+,2025/26,Panama,%all%,866
+,2025/26,"Palestine (West Bank, East Jerusalem & Gaza)",%all%,359
+,2025/26,Pakistan,%all%,30
+,2025/26,Oman,%all%,166
+,2025/26,Norway,%all%,79
+,2025/26,North Korea,%all%,
+,2025/26,Nigeria,%all%,105
+,2025/26,Niger,%all%,
+,2025/26,New Zealand,%all%,717
+,2025/26,Netherlands,%all%,"1,287"
+,2025/26,Nepal,%all%,165
+,2025/26,Namibia,%all%,172
+,2025/26,Mozambique,%all%,297
+,2025/26,Morocco,%all%,333
+,2025/26,Montenegro,%all%,801
+,2025/26,Mongolia,%all%,166
+,2025/26,Monaco,%all%,866
+,2025/26,Moldova,%all%,188
+,2025/26,Mexico,%all%,743
+,2025/26,Mauritius,%all%,633
+,2025/26,Malta,%all%,188
+,2025/26,Mali,%all%,172
+,2025/26,Maldive Islands,%all%,297
+,2025/26,Malaysia,%all%,327
+,2025/26,Malawi,%all%,801
+,2025/26,Madagascar,%all%,172
+,2025/26,Macau,%all%,166
+,2025/26,Luxembourg,%all%,192
+,2025/26,Lithuania,%all%,866
+,2025/26,Liechtenstein,%all%,
+,2025/26,Libya,%all%,
+,2025/26,Lebanon,%all%,118
+,2025/26,Latvia,%all%,188
+,2025/26,Lao PDR,%all%,172
+,2025/26,Kyrgyzstan,%all%,297
+,2025/26,Kuwait,%all%,505
+,2025/26,Kosovo,%all%,359
+,2025/26,Kenya,%all%,446
+,2025/26,Kazakhstan,%all%,"3,083"
+,2025/26,Jordan,%all%,333
+,2025/26,Japan,%all%,"3,027"
+,2025/26,Jamaica,%all%,866
+,2025/26,Ivory Coast,%all%,866
+,2025/26,Italy,%all%,15
+,2025/26,Israel,%all%,197
+,2025/26,Ireland,%all%,43
+,2025/26,Iraq,%all%,297
+,2025/26,Iran,%all%,505
+,2025/26,Indonesia,%all%,135
+,2025/26,India,%all%,125
+,2025/26,Iceland,%all%,866
+,2025/26,Hungary,%all%,"3,257"
+,2025/26,Hong Kong,%all%,86
+,2025/26,Honduras,%all%,297
+,2025/26,Guatemala,%all%,188
+,2025/26,Greece,%all%,296
+,2025/26,Gibraltar,%all%,
+,2025/26,Ghana,%all%,368
+,2025/26,Germany,%all%,21
+,2025/26,Georgia,%all%,721
+,2025/26,Gambia,%all%,
+,2025/26,Fren. Polynesia,%all%,172
+,2025/26,France,%all%,8
+,2025/26,Former Yugoslav Rep of Macedonia,%all%,
+,2025/26,Finland,%all%,84
+,2025/26,Fiji,%all%,172
+,2025/26,Falkland Islands (Malvinas),%all%,
+,2025/26,Ethiopia,%all%,
+,2025/26,Estonia,%all%,188
+,2025/26,El Salvador,%all%,
+,2025/26,Egypt,%all%,219
+,2025/26,Ecuador,%all%,166
+,2025/26,Dominican Rep.,%all%,801
+,2025/26,Denmark,%all%,104
+,2025/26,Czech Republic,%all%,717
+,2025/26,Cyprus (Non-European Union),%all%,297
+,2025/26,Cyprus (European Union),%all%,79
+,2025/26,Cyprus,%all%,
+,2025/26,Cuba,%all%,172
+,2025/26,Croatia,%all%,801
+,2025/26,Costa Rica,%all%,153
+,2025/26,Congo (Democratic Republic),%all%,172
+,2025/26,Colombia,%all%,38
+,2025/26,China,%all%,42
+,2025/26,Chile,%all%,134
+,2025/26,Cayman Islands,%all%,188
+,2025/26,Canada,%all%,116
+,2025/26,Cameroon,%all%,172
+,2025/26,Cambodia,%all%,188
+,2025/26,Burma (Myanmar),%all%,153
+,2025/26,Burkina Faso,%all%,
+,2025/26,Bulgaria,%all%,721
+,2025/26,Brunei,%all%,866
+,2025/26,Brazil,%all%,311
+,2025/26,Botswana,%all%,172
+,2025/26,Bosnia and Herzegovina,%all%,
+,2025/26,Bolivia,%all%,297
+,2025/26,Bermuda,%all%,297
+,2025/26,Benin,%all%,
+,2025/26,Belize,%all%,297
+,2025/26,Belgium,%all%,63
+,2025/26,Belarus,%all%,297
+,2025/26,Barbados,%all%,
+,2025/26,Bangladesh,%all%,721
+,2025/26,Bahrain,%all%,236
+,2025/26,Bahamas,%all%,172
+,2025/26,Azerbaijan,%all%,266
+,2025/26,Austria,%all%,28
+,2025/26,Australia,%all%,151
+,2025/26,Armenia,%all%,801
+,2025/26,Argentina,%all%,266
+,2025/26,Angola,%all%,
+,2025/26,Algeria,%all%,188
+,2025/26,Albania,%all%,166
+,2025/26,Afghanistan,%all%,
+,2025/26,%all%,PG,49
+,2025/26,Virgin Islands (US),PG,172
+,2025/26,Virgin Islands (UK),PG,172
+,2025/26,Vanuatu,PG,
+,2025/26,Unknown,PG,"2,101"
+,2025/26,Turks & Caicos Islands,PG,172
+,2025/26,Togo,PG,172
+,2025/26,Solomon Islands,PG,
+,2025/26,Seychelles,PG,
+,2025/26,San Marino,PG,
+,2025/26,Liberia,PG,172
+,2025/26,Guinea (& French Guinea),PG,172
+,2025/26,Eswatini,PG,
+,2025/26,Dominica,PG,
+,2025/26,Curacao,PG,
+,2025/26,Chad,PG,
+,2025/26,Cent. Afr. Rep.,PG,
+,2025/26,Cape Verde Isle,PG,
+,2025/26,Burundi,PG,
+,2025/26,Antigua,PG,
+,2025/26,Zimbabwe,PG,297
+,2025/26,Zambia,PG,297
+,2025/26,Yemen,PG,
+,2025/26,Vietnam,PG,33
+,2025/26,Venezuela,PG,188
+,2025/26,Uzbekistan,PG,188
+,2025/26,USA,PG,5
+,2025/26,Uruguay,PG,188
+,2025/26,United Arab Emirates,PG,43
+,2025/26,Ukraine,PG,33
+,2025/26,Uganda,PG,333
+,2025/26,Turkmenistan,PG,
+,2025/26,Turkey,PG,157
+,2025/26,Tunisia,PG,172
+,2025/26,Trinidad & Tobago,PG,172
+,2025/26,Thailand,PG,"1,283"
+,2025/26,Tanzania,PG,188
+,2025/26,Tajikistan,PG,172
+,2025/26,Taiwan,PG,"5,969"
+,2025/26,Syria,PG,297
+,2025/26,Switzerland,PG,731
+,2025/26,Sweden,PG,118
+,2025/26,Sudan,PG,188
+,2025/26,St.Vincent and the Grenadines,PG,
+,2025/26,St Lucia,PG,
+,2025/26,Sri Lanka,PG,153
+,2025/26,Spain,PG,151
+,2025/26,South Sudan,PG,
+,2025/26,South Korea,PG,"9,541"
+,2025/26,South Africa,PG,88
+,2025/26,Somali Republic,PG,172
+,2025/26,Slovenia,PG,166
+,2025/26,Slovakia,PG,801
+,2025/26,Singapore,PG,93
+,2025/26,Sierra Leone,PG,297
+,2025/26,Serbia,PG,166
+,2025/26,Senegal,PG,
+,2025/26,Saudi Arabia,PG,669
+,2025/26,Rwanda,PG,297
+,2025/26,Russia,PG,368
+,2025/26,Romania,PG,236
+,2025/26,Qatar,PG,166
+,2025/26,Puerto Rico,PG,
+,2025/26,Portugal,PG,104
+,2025/26,Poland,PG,"3,083"
+,2025/26,Philippines,PG,633
+,2025/26,Peru,PG,"6,284"
+,2025/26,Paraguay,PG,188
+,2025/26,Panama,PG,801
+,2025/26,"Palestine (West Bank, East Jerusalem & Gaza)",PG,359
+,2025/26,Pakistan,PG,123
+,2025/26,Oman,PG,866
+,2025/26,Norway,PG,"3,257"
+,2025/26,North Korea,PG,
+,2025/26,Nigeria,PG,192
+,2025/26,Niger,PG,
+,2025/26,New Zealand,PG,721
+,2025/26,Netherlands,PG,182
+,2025/26,Nepal,PG,236
+,2025/26,Namibia,PG,172
+,2025/26,Mozambique,PG,297
+,2025/26,Morocco,PG,801
+,2025/26,Montenegro,PG,188
+,2025/26,Mongolia,PG,801
+,2025/26,Monaco,PG,188
+,2025/26,Moldova,PG,188
+,2025/26,Mexico,PG,366
+,2025/26,Mauritius,PG,166
+,2025/26,Malta,PG,297
+,2025/26,Mali,PG,172
+,2025/26,Maldive Islands,PG,172
+,2025/26,Malaysia,PG,519
+,2025/26,Malawi,PG,188
+,2025/26,Madagascar,PG,172
+,2025/26,Macau,PG,359
+,2025/26,Luxembourg,PG,446
+,2025/26,Lithuania,PG,297
+,2025/26,Liechtenstein,PG,
+,2025/26,Libya,PG,
+,2025/26,Lebanon,PG,368
+,2025/26,Latvia,PG,297
+,2025/26,Lao PDR,PG,172
+,2025/26,Kyrgyzstan,PG,172
+,2025/26,Kuwait,PG,153
+,2025/26,Kosovo,PG,866
+,2025/26,Kenya,PG,368
+,2025/26,Kazakhstan,PG,165
+,2025/26,Jordan,PG,866
+,2025/26,Japan,PG,30
+,2025/26,Jamaica,PG,866
+,2025/26,Ivory Coast,PG,801
+,2025/26,Italy,PG,73
+,2025/26,Israel,PG,197
+,2025/26,Ireland,PG,362
+,2025/26,Iraq,PG,297
+,2025/26,Iran,PG,505
+,2025/26,Indonesia,PG,366
+,2025/26,India,PG,10
+,2025/26,Iceland,PG,866
+,2025/26,Hungary,PG,302
+,2025/26,Hong Kong,PG,198
+,2025/26,Honduras,PG,297
+,2025/26,Guatemala,PG,188
+,2025/26,Greece,PG,"6,284"
+,2025/26,Gibraltar,PG,
+,2025/26,Ghana,PG,197
+,2025/26,Germany,PG,17
+,2025/26,Georgia,PG,153
+,2025/26,Gambia,PG,
+,2025/26,Fren. Polynesia,PG,172
+,2025/26,France,PG,87
+,2025/26,Former Yugoslav Rep of Macedonia,PG,
+,2025/26,Finland,PG,153
+,2025/26,Fiji,PG,172
+,2025/26,Falkland Islands (Malvinas),PG,
+,2025/26,Ethiopia,PG,
+,2025/26,Estonia,PG,297
+,2025/26,El Salvador,PG,
+,2025/26,Egypt,PG,302
+,2025/26,Ecuador,PG,166
+,2025/26,Dominican Rep.,PG,801
+,2025/26,Denmark,PG,20
+,2025/26,Czech Republic,PG,633
+,2025/26,Cyprus (Non-European Union),PG,172
+,2025/26,Cyprus (European Union),PG,84
+,2025/26,Cyprus,PG,
+,2025/26,Cuba,PG,172
+,2025/26,Croatia,PG,188
+,2025/26,Costa Rica,PG,153
+,2025/26,Congo (Democratic Republic),PG,172
+,2025/26,Colombia,PG,"5,704"
+,2025/26,China,PG,964
+,2025/26,Chile,PG,346
+,2025/26,Cayman Islands,PG,297
+,2025/26,Canada,PG,3
+,2025/26,Cameroon,PG,172
+,2025/26,Cambodia,PG,188
+,2025/26,Burma (Myanmar),PG,801
+,2025/26,Burkina Faso,PG,
+,2025/26,Bulgaria,PG,166
+,2025/26,Brunei,PG,
+,2025/26,Brazil,PG,242
+,2025/26,Botswana,PG,172
+,2025/26,Bosnia and Herzegovina,PG,
+,2025/26,Bolivia,PG,297
+,2025/26,Bermuda,PG,297
+,2025/26,Benin,PG,
+,2025/26,Belize,PG,297
+,2025/26,Belgium,PG,366
+,2025/26,Belarus,PG,297
+,2025/26,Barbados,PG,
+,2025/26,Bangladesh,PG,359
+,2025/26,Bahrain,PG,866
+,2025/26,Bahamas,PG,
+,2025/26,Azerbaijan,PG,"3,083"
+,2025/26,Austria,PG,"2,101"
+,2025/26,Australia,PG,346
+,2025/26,Armenia,PG,801
+,2025/26,Argentina,PG,118
+,2025/26,Angola,PG,
+,2025/26,Algeria,PG,172
+,2025/26,Albania,PG,166
+,2025/26,Afghanistan,PG,
+,2025/26,%all%,UG,26
+,2025/26,Virgin Islands (US),UG,
+,2025/26,Virgin Islands (UK),UG,
+,2025/26,Vanuatu,UG,
+,2025/26,Unknown,UG,
+,2025/26,Turks & Caicos Islands,UG,
+,2025/26,Togo,UG,
+,2025/26,Solomon Islands,UG,
+,2025/26,Seychelles,UG,297
+,2025/26,San Marino,UG,
+,2025/26,Liberia,UG,
+,2025/26,Guinea (& French Guinea),UG,
+,2025/26,Eswatini,UG,
+,2025/26,Dominica,UG,
+,2025/26,Curacao,UG,
+,2025/26,Chad,UG,
+,2025/26,Cent. Afr. Rep.,UG,
+,2025/26,Cape Verde Isle,UG,
+,2025/26,Burundi,UG,
+,2025/26,Antigua,UG,
+,2025/26,Zimbabwe,UG,297
+,2025/26,Zambia,UG,
+,2025/26,Yemen,UG,
+,2025/26,Vietnam,UG,266
+,2025/26,Venezuela,UG,172
+,2025/26,Uzbekistan,UG,172
+,2025/26,USA,UG,340
+,2025/26,Uruguay,UG,
+,2025/26,United Arab Emirates,UG,240
+,2025/26,Ukraine,UG,333
+,2025/26,Uganda,UG,
+,2025/26,Turkmenistan,UG,
+,2025/26,Turkey,UG,"3,079"
+,2025/26,Tunisia,UG,297
+,2025/26,Trinidad & Tobago,UG,297
+,2025/26,Thailand,UG,714
+,2025/26,Tanzania,UG,172
+,2025/26,Tajikistan,UG,
+,2025/26,Taiwan,UG,166
+,2025/26,Syria,UG,
+,2025/26,Switzerland,UG,685
+,2025/26,Sweden,UG,236
+,2025/26,Sudan,UG,
+,2025/26,St.Vincent and the Grenadines,UG,
+,2025/26,St Lucia,UG,
+,2025/26,Sri Lanka,UG,166
+,2025/26,Spain,UG,224
+,2025/26,South Sudan,UG,
+,2025/26,South Korea,UG,"2,101"
+,2025/26,South Africa,UG,359
+,2025/26,Somali Republic,UG,
+,2025/26,Slovenia,UG,
+,2025/26,Slovakia,UG,866
+,2025/26,Singapore,UG,2
+,2025/26,Sierra Leone,UG,
+,2025/26,Serbia,UG,297
+,2025/26,Senegal,UG,
+,2025/26,Saudi Arabia,UG,188
+,2025/26,Rwanda,UG,
+,2025/26,Russia,UG,84
+,2025/26,Romania,UG,266
+,2025/26,Qatar,UG,505
+,2025/26,Puerto Rico,UG,
+,2025/26,Portugal,UG,333
+,2025/26,Poland,UG,20
+,2025/26,Philippines,UG,333
+,2025/26,Peru,UG,801
+,2025/26,Paraguay,UG,
+,2025/26,Panama,UG,172
+,2025/26,"Palestine (West Bank, East Jerusalem & Gaza)",UG,
+,2025/26,Pakistan,UG,519
+,2025/26,Oman,UG,297
+,2025/26,Norway,UG,84
+,2025/26,North Korea,UG,
+,2025/26,Nigeria,UG,166
+,2025/26,Niger,UG,
+,2025/26,New Zealand,UG,302
+,2025/26,Netherlands,UG,505
+,2025/26,Nepal,UG,297
+,2025/26,Namibia,UG,
+,2025/26,Mozambique,UG,
+,2025/26,Morocco,UG,801
+,2025/26,Montenegro,UG,172
+,2025/26,Mongolia,UG,188
+,2025/26,Monaco,UG,297
+,2025/26,Moldova,UG,
+,2025/26,Mexico,UG,172
+,2025/26,Mauritius,UG,84
+,2025/26,Malta,UG,172
+,2025/26,Mali,UG,
+,2025/26,Maldive Islands,UG,172
+,2025/26,Malaysia,UG,71
+,2025/26,Malawi,UG,172
+,2025/26,Madagascar,UG,
+,2025/26,Macau,UG,172
+,2025/26,Luxembourg,UG,801
+,2025/26,Lithuania,UG,188
+,2025/26,Liechtenstein,UG,
+,2025/26,Libya,UG,
+,2025/26,Lebanon,UG,359
+,2025/26,Latvia,UG,172
+,2025/26,Lao PDR,UG,
+,2025/26,Kyrgyzstan,UG,172
+,2025/26,Kuwait,UG,172
+,2025/26,Kosovo,UG,172
+,2025/26,Kenya,UG,801
+,2025/26,Kazakhstan,UG,153
+,2025/26,Jordan,UG,188
+,2025/26,Japan,UG,"1,283"
+,2025/26,Jamaica,UG,
+,2025/26,Ivory Coast,UG,172
+,2025/26,Italy,UG,281
+,2025/26,Israel,UG,
+,2025/26,Ireland,UG,236
+,2025/26,Iraq,UG,
+,2025/26,Iran,UG,
+,2025/26,Indonesia,UG,"3,257"
+,2025/26,India,UG,1
+,2025/26,Iceland,UG,
+,2025/26,Hungary,UG,236
+,2025/26,Hong Kong,UG,"1,024"
+,2025/26,Honduras,UG,
+,2025/26,Guatemala,UG,
+,2025/26,Greece,UG,"3,079"
+,2025/26,Gibraltar,UG,
+,2025/26,Ghana,UG,172
+,2025/26,Germany,UG,63
+,2025/26,Georgia,UG,866
+,2025/26,Gambia,UG,
+,2025/26,Fren. Polynesia,UG,
+,2025/26,France,UG,53
+,2025/26,Former Yugoslav Rep of Macedonia,UG,
+,2025/26,Finland,UG,188
+,2025/26,Fiji,UG,
+,2025/26,Falkland Islands (Malvinas),UG,
+,2025/26,Ethiopia,UG,
+,2025/26,Estonia,UG,172
+,2025/26,El Salvador,UG,
+,2025/26,Egypt,UG,188
+,2025/26,Ecuador,UG,
+,2025/26,Dominican Rep.,UG,
+,2025/26,Denmark,UG,801
+,2025/26,Czech Republic,UG,505
+,2025/26,Cyprus (Non-European Union),UG,172
+,2025/26,Cyprus (European Union),UG,"3,257"
+,2025/26,Cyprus,UG,
+,2025/26,Cuba,UG,
+,2025/26,Croatia,UG,172
+,2025/26,Costa Rica,UG,
+,2025/26,Congo (Democratic Republic),UG,
+,2025/26,Colombia,UG,801
+,2025/26,China,UG,4
+,2025/26,Chile,UG,172
+,2025/26,Cayman Islands,UG,172
+,2025/26,Canada,UG,"3,257"
+,2025/26,Cameroon,UG,
+,2025/26,Cambodia,UG,
+,2025/26,Burma (Myanmar),UG,866
+,2025/26,Burkina Faso,UG,
+,2025/26,Bulgaria,UG,166
+,2025/26,Brunei,UG,866
+,2025/26,Brazil,UG,165
+,2025/26,Botswana,UG,
+,2025/26,Bosnia and Herzegovina,UG,
+,2025/26,Bolivia,UG,
+,2025/26,Bermuda,UG,
+,2025/26,Benin,UG,
+,2025/26,Belize,UG,
+,2025/26,Belgium,UG,84
+,2025/26,Belarus,UG,
+,2025/26,Barbados,UG,
+,2025/26,Bangladesh,UG,333
+,2025/26,Bahrain,UG,359
+,2025/26,Bahamas,UG,172
+,2025/26,Azerbaijan,UG,297
+,2025/26,Austria,UG,197
+,2025/26,Australia,UG,"3,257"
+,2025/26,Armenia,UG,
+,2025/26,Argentina,UG,172
+,2025/26,Angola,UG,
+,2025/26,Algeria,UG,297
+,2025/26,Albania,UG,
+,2025/26,Afghanistan,UG,

@@ -1,0 +1,114 @@
+﻿school,Year,Qualification group,Main scheme applicants,Main scheme applications,Main scheme offers,offer_rate,Accepted applicants
+Oxford,2016,A level Only (With extended project),2850,2845,815,0.286,720
+Oxford,2017,A level Only (With extended project),2915,2910,710,0.244,625
+Oxford,2018,A level Only (With extended project),3065,3065,780,0.254,665
+Oxford,2019,A level Only (With extended project),3580,3580,825,0.231,690
+Oxford,2020,A level Only (With extended project),3590,3590,830,0.232,805
+Oxford,2021,A level Only (With extended project),3875,3875,810,0.209,780
+Oxford,2022,A level Only (With extended project),4135,4135,830,0.201,780
+Oxford,2023,A level Only (With extended project),4100,4100,855,0.209,765
+Oxford,2024,A level Only (With extended project),3845,3845,935,0.243,820
+Oxford,2025,A level Only (With extended project),3775,3775,895,0.237,775
+Oxford,2016,A level Only (Without extended project),7870,7870,1820,0.231,1595
+Oxford,2017,A level Only (Without extended project),7965,7965,1810,0.227,1555
+Oxford,2018,A level Only (Without extended project),8080,8080,1750,0.217,1520
+Oxford,2019,A level Only (Without extended project),8340,8340,1775,0.213,1505
+Oxford,2020,A level Only (Without extended project),8630,8630,1815,0.21,1745
+Oxford,2021,A level Only (Without extended project),8575,8575,1590,0.185,1530
+Oxford,2022,A level Only (Without extended project),8555,8555,1630,0.19,1500
+Oxford,2023,A level Only (Without extended project),9395,9395,1835,0.195,1600
+Oxford,2024,A level Only (Without extended project),9840,9840,1880,0.191,1630
+Oxford,2025,A level Only (Without extended project),9530,9530,1945,0.204,1690
+Oxford,2016,BTEC Only,30,30,0,,0
+Oxford,2017,BTEC Only,30,30,0,,0
+Oxford,2018,BTEC Only,30,30,0,,0
+Oxford,2019,BTEC Only,50,45,0,,0
+Oxford,2020,BTEC Only,35,35,0,,0
+Oxford,2021,BTEC Only,35,35,0,,0
+Oxford,2022,BTEC Only,40,40,0,,0
+Oxford,2023,BTEC Only,80,80,0,,0
+Oxford,2024,BTEC Only,80,80,0,,0
+Oxford,2025,BTEC Only,110,110,0,,0
+Oxford,2016,A level & BTEC,95,95,10,0.115,10
+Oxford,2017,A level & BTEC,80,80,10,0.134,5
+Oxford,2018,A level & BTEC,85,85,10,,5
+Oxford,2019,A level & BTEC,90,90,10,0.13,5
+Oxford,2020,A level & BTEC,105,105,10,0.095,10
+Oxford,2021,A level & BTEC,105,105,20,0.181,20
+Oxford,2022,A level & BTEC,130,130,20,0.14,15
+Oxford,2023,A level & BTEC,110,110,10,0.109,5
+Oxford,2024,A level & BTEC,130,130,15,0.115,10
+Oxford,2025,A level & BTEC,130,130,20,0.14,15
+Oxford,2016,SQA Only,205,205,35,0.166,30
+Oxford,2017,SQA Only,215,215,35,0.167,35
+Oxford,2018,SQA Only,220,220,40,0.171,35
+Oxford,2019,SQA Only,215,215,25,0.127,20
+Oxford,2020,SQA Only,200,200,40,0.191,35
+Oxford,2021,SQA Only,230,230,35,0.16,35
+Oxford,2022,SQA Only,255,255,45,0.186,40
+Oxford,2023,SQA Only,235,235,25,0.111,25
+Oxford,2024,SQA Only,220,220,30,0.128,25
+Oxford,2025,SQA Only,190,190,25,0.126,25
+Oxford,2016,IB Only,515,515,130,0.249,115
+Oxford,2017,IB Only,470,470,125,0.267,110
+Oxford,2018,IB Only,505,505,125,0.248,115
+Oxford,2019,IB Only,500,500,110,0.224,95
+Oxford,2020,IB Only,470,470,90,0.193,90
+Oxford,2021,IB Only,495,495,95,0.188,90
+Oxford,2022,IB Only,475,475,100,0.214,95
+Oxford,2023,IB Only,420,420,85,0.207,80
+Oxford,2024,IB Only,405,405,90,0.219,85
+Oxford,2025,IB Only,465,465,85,0.188,80
+Oxford,2016,A level & WB/ASBW,175,175,40,0.223,30
+Oxford,2017,A level & WB/ASBW,190,190,30,0.159,30
+Oxford,2018,A level & WB/ASBW,205,205,35,0.167,30
+Oxford,2019,A level & WB/ASBW,190,190,40,0.206,35
+Oxford,2020,A level & WB/ASBW,200,200,40,0.192,35
+Oxford,2021,A level & WB/ASBW,200,200,20,0.105,20
+Oxford,2022,A level & WB/ASBW,290,290,40,0.135,35
+Oxford,2023,A level & WB/ASBW,210,210,35,0.162,35
+Oxford,2024,A level & WB/ASBW,245,245,25,0.102,20
+Oxford,2025,A level & WB/ASBW,200,200,25,0.119,20
+Oxford,2019,Cambridge Technicals only,5,5,0,,0
+Oxford,2023,Cambridge Technicals only,5,5,0,,0
+Oxford,2024,Cambridge Technicals only,10,10,0,,0
+Oxford,2016,Access to HE only,15,15,0,,0
+Oxford,2017,Access to HE only,20,20,0,,0
+Oxford,2018,Access to HE only,25,25,0,,0
+Oxford,2019,Access to HE only,20,20,0,,0
+Oxford,2020,Access to HE only,25,25,0,,0
+Oxford,2021,Access to HE only,20,20,0,,0
+Oxford,2022,Access to HE only,15,15,0,,0
+Oxford,2023,Access to HE only,30,30,0,,0
+Oxford,2024,Access to HE only,45,45,0,,0
+Oxford,2025,Access to HE only,45,45,5,,5
+Oxford,2016,A level & Cambridge Technicals,5,5,5,,5
+Oxford,2017,A level & Cambridge Technicals,10,10,0,,0
+Oxford,2018,A level & Cambridge Technicals,15,15,0,,0
+Oxford,2019,A level & Cambridge Technicals,20,20,0,,0
+Oxford,2020,A level & Cambridge Technicals,25,25,5,,5
+Oxford,2021,A level & Cambridge Technicals,25,25,0,,0
+Oxford,2022,A level & Cambridge Technicals,30,30,0,,0
+Oxford,2023,A level & Cambridge Technicals,45,45,5,,0
+Oxford,2024,A level & Cambridge Technicals,45,45,5,,5
+Oxford,2025,A level & Cambridge Technicals,40,40,0,,0
+Oxford,2016,Other,690,690,150,0.22,150
+Oxford,2017,Other,940,940,215,0.229,205
+Oxford,2018,Other,960,960,230,0.241,205
+Oxford,2019,Other,1080,1080,275,0.254,255
+Oxford,2020,Other,970,965,230,0.24,235
+Oxford,2021,Other,980,980,205,0.211,210
+Oxford,2022,Other,760,760,150,0.198,150
+Oxford,2023,Other,675,675,85,0.125,85
+Oxford,2024,Other,500,500,40,0.084,45
+Oxford,2025,Other,570,570,35,0.061,40
+Oxford,2016,All,12450,12450,3000,0.241,2650
+Oxford,2017,All,12835,12835,2940,0.229,2565
+Oxford,2018,All,13185,13185,2965,0.225,2580
+Oxford,2019,All,14085,14080,3070,0.218,2605
+Oxford,2020,All,14245,14240,3060,0.215,2960
+Oxford,2021,All,14540,14540,2780,0.191,2695
+Oxford,2022,All,14685,14685,2820,0.192,2620
+Oxford,2023,All,15295,15295,2940,0.192,2590
+Oxford,2024,All,15365,15365,3020,0.197,2640
+Oxford,2025,All,15055,15055,3040,0.202,2645

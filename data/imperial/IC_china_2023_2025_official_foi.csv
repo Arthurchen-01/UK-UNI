@@ -1,0 +1,68 @@
+﻿row,suppressed_cells,app_2023,off_2023,conf_2023,app_2024,off_2024,conf_2024,app_2025,off_2025,conf_2025
+Aeronautics,,118,52,23,135,68,29,208,116,54
+Biochemistry,,293,20,7,324,20,9,362,38,21
+Bioengineering,,277,138,71,395,204,90,760,196,89
+Biological Sciences,,504,66,29,512,76,33,612,82,30
+Business School,,809,32,19,661,25,12,405,79,42
+Chemical Engineering,,151,69,24,186,43,17,155,57,21
+Chemistry,,592,128,69,568,137,67,708,134,66
+Civil Engineering,,120,75,34,74,53,27,104,63,36
+Computing,,345,70,20,349,56,19,300,95,37
+Design Engineering,,250,58,35,298,53,30,339,59,37
+Earth Science and Engineering,,266,145,39,265,146,43,369,133,35
+Electrical and Electronic Engineering,,542,87,28,596,81,28,677,85,26
+Joint Maths and Computing,conf_2024,155,39,10,143,22,,137,31,11
+Materials,,240,86,49,357,67,34,467,60,30
+Mathematics,,1167,303,118,1096,252,99,1412,296,113
+Mechanical Engineering,,301,50,19,376,38,19,457,44,12
+Medical Biosciences,,315,42,21,355,40,20,447,78,48
+Physics,,590,159,63,558,126,50,540,151,58
+Grand Total,,7078,1607,680,7343,1533,640,8458,1800,764
+Aeronautical Engineering (MEng 4YFT),,118,52,23,135,68,29,208,116,54
+Biochemistry (BSc 3YFT),,234,16,6,250,18,8,276,29,16
+Biotechnology (BSc 3YFT),"off_2023,conf_2023,off_2024,conf_2024,conf_2025",58,,,69,,,82,9,
+Biomedical Engineering (MEng 4YFT),,193,85,39,265,130,55,503,112,53
+Molecular Bioengineering MEng (4YFT),,58,36,23,85,50,25,148,42,18
+Biological Sciences (BSc 3YFT),,451,60,26,431,63,28,501,70,26
+Ecology and Environmental Biology (BSc 3YFT),"off_2023,conf_2023,conf_2024,off_2025,conf_2025",36,,,50,6,,72,,
+Microbiology (BSc 3YFT),"off_2023,conf_2023,conf_2024,conf_2025",15,,,28,7,,37,7,
+"Economics, Finance and Data Science (BSc 3YFT)",,809,32,19,661,25,12,405,79,42
+Chemical Engineering (MEng 4YFT),,151,69,24,186,43,17,155,57,21
+Chemistry (BSc 3YFT),,367,60,36,359,85,48,435,73,32
+Chemistry (MSci 4YFT),,128,45,20,90,32,12,145,43,23
+Chemistry with Medicinal Chemistry (MSci 4YFT),"conf_2023,conf_2024",44,7,,51,10,,67,8,6
+Chemistry with Research Abroad (MSci 4YFT),"off_2023,conf_2023,off_2024,conf_2024,app_2025,off_2025,conf_2025",10,,,6,,,,,
+Computing (Artificial Intelligence and Machine Learning) (MEng 4YFT),"conf_2023,conf_2024",76,13,,81,14,,97,28,12
+Computing (BEng 3YFT),,178,36,8,154,21,10,104,33,12
+Computing (MEng 4YFT),"conf_2023,conf_2024",34,14,,43,12,,49,22,9
+Computing (Software Engineering) (MEng 4YFT),"off_2023,conf_2023,off_2024,conf_2024,off_2025,conf_2025",21,,,29,,,20,,
+Computing (Visual Computing and Robotics) (MEng 4YFT),"off_2023,conf_2023,off_2024,conf_2024,off_2025,conf_2025",19,,,21,,,13,,
+Design Engineering (MEng 4YFT),,250,58,35,298,53,30,339,59,37
+Earth and Planetary Science (BSc 3YFT),,94,50,12,98,52,15,133,48,11
+Earth and Planetary Science (MSci 4YFT),"conf_2023,conf_2024",26,15,,38,19,,60,26,10
+Earth and Planetary Science with a Year Abroad (MSci 4YFT),"conf_2023,off_2024,conf_2024,off_2025,conf_2025",12,7,,7,,,9,,
+Geology (BSc 3YFT),"conf_2023,conf_2025",40,21,,45,27,8,58,19,
+Geology with a Year Abroad (MSci 4YFT),"off_2023,conf_2023,app_2024,off_2024,conf_2024,off_2025,conf_2025",6,,,,,,6,,
+Geophysics (BSc 3YFT),conf_2025,53,28,9,38,22,6,60,16,
+Geophysics (MSci 4YFT),"conf_2023,conf_2024,conf_2025",21,9,,22,14,,31,12,
+Electrical and Electronic Engineering (BEng 3YFT),,288,33,7,325,38,15,335,25,9
+Electrical and Electronic Engineering (MEng 4YFT),,135,28,8,126,23,8,177,30,12
+Electronic and Information Engineering (BEng 3YFT),"conf_2023,conf_2024,conf_2025",60,10,,78,7,,71,10,
+Electronic and Information Engineering (MEng 4YFT),"conf_2024,conf_2025",45,13,6,51,11,,79,20,
+Mathematics and Computer Science (BEng 3YFT),"conf_2024,conf_2025",116,31,8,114,18,,78,16,
+Mathematics and Computer Science (MEng 4YFT),"conf_2023,off_2024,conf_2024",39,8,,29,,,59,15,7
+Materials Science and Engineering (BEng 3YFT),,143,51,28,220,40,20,288,25,14
+Materials Science and Engineering (MEng 4YFT),,70,31,19,102,26,14,135,29,14
+Mathematics (BSc 3YFT),,617,189,87,597,180,71,697,190,79
+Mathematics (MSci 4YFT),,93,32,7,95,26,15,122,45,16
+Mathematics (Pure Mathematics) (BSc 3YFT),"conf_2024,conf_2025",62,17,6,54,11,,73,16,
+Mathematics with Applied Mathematics/Mathematical Physics (BSc 3YFT),"conf_2023,off_2024,conf_2024,conf_2025",84,9,,76,,,115,11,
+Mathematics with Mathematical Computation (BSc 3YFT),"conf_2023,conf_2024,conf_2025",29,9,,23,9,,42,11,
+Mathematics with Statistics (BSc 3YFT),"conf_2024,conf_2025",158,26,11,162,13,,224,15,
+Mathematics with Statistics for Finance (BSc 3YFT),"conf_2023,off_2024,conf_2024,conf_2025",110,15,,82,,,134,8,
+Mechanical Engineering (MEng 4YFT),,301,50,19,375,38,19,457,44,12
+Medical Biosciences BSc (3YFT),,303,39,20,334,39,20,414,65,40
+Physics (BSc 3YFT),,335,73,30,339,68,23,312,87,32
+Physics (MSci 4YFT),,137,49,23,101,32,15,138,47,19
+Physics with Theoretical Physics (BSc 3YFT),conf_2025,73,20,8,63,16,6,56,11,
+Physics with Theoretical Physics (MSci 4YFT),"conf_2023,conf_2024,off_2025,conf_2025",33,17,,36,8,,29,,

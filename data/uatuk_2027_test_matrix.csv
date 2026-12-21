@@ -1,0 +1,113 @@
+﻿university,requirement,ucas_code,course_name,test,modules
+Imperial College London (I50),Compulsory,H401,MEng Aeronautical Engineering,ESAT,"Mathematics 1, Mathematics 2, Physics"
+Imperial College London (I50),Compulsory,C700,BSc Biochemistry,ESAT,"Mathematics 1, Chemistry, Biology"
+Imperial College London (I50),Compulsory,C703,MSci Biochemistry,ESAT,"Mathematics 1, Chemistry, Biology"
+Imperial College London (I50),Compulsory,C7R1,BSc Biochemistry with French,ESAT,"Mathematics 1, Chemistry, Biology"
+Imperial College London (I50),Compulsory,C7R2,BSc Biochemistry with German,ESAT,"Mathematics 1, Chemistry, Biology"
+Imperial College London (I50),Compulsory,C7R4,BSc Biochemistry with Spanish,ESAT,"Mathematics 1, Chemistry, Biology"
+Imperial College London (I50),Compulsory,C100,BSc Biological Sciences,ESAT,"Mathematics 1, Chemistry, Biology"
+Imperial College London (I50),Compulsory,C103,MSc Biological Sciences,ESAT,"Mathematics 1, Chemistry, Biology"
+Imperial College London (I50),Compulsory,C1R1,BSc Biological Sciences with French,ESAT,"Mathematics 1, Chemistry, Biology"
+Imperial College London (I50),Compulsory,C1R2,BSc Biological Sciences with German,ESAT,"Mathematics 1, Chemistry, Biology"
+Imperial College London (I50),Compulsory,C1R4,BSc Biological Sciences with Spanish,ESAT,"Mathematics 1, Chemistry, Biology"
+Imperial College London (I50),Compulsory,J700,BSc Biotechnology,ESAT,"Mathematics 1, Chemistry, Biology"
+Imperial College London (I50),Compulsory,J703,MSci Biotechnology,ESAT,"Mathematics 1, Chemistry, Biology"
+Imperial College London (I50),Compulsory,J7R1,BSc Biotechnology with French,ESAT,"Mathematics 1, Chemistry, Biology"
+Imperial College London (I50),Compulsory,J7R2,BSc Biotechnology with German,ESAT,"Mathematics 1, Chemistry, Biology"
+Imperial College London (I50),Compulsory,J7R4,BSc Biotechnology with Spanish,ESAT,"Mathematics 1, Chemistry, Biology"
+Imperial College London (I50),Compulsory,H801,MEng Chemical Engineering,ESAT,"Mathematics 1, Mathematics 2, Chemistry"
+Imperial College London (I50),Compulsory,H201,MEng Civil Engineering,ESAT,"Mathematics 1, Mathematics 2, Physics"
+Imperial College London (I50),Compulsory,H202,MEng Civil Engineering with a year abroad,ESAT,"Mathematics 1, Mathematics 2, Physics"
+Imperial College London (I50),Compulsory,28G3,MEng Design Engineering,ESAT,*Two Modules Only* Mathematics 1 + Mathematics 2
+Imperial College London (I50),Compulsory,C180,BSc Ecology and Environmental Biology,ESAT,"Mathematics 1, Chemistry, Biology"
+Imperial College London (I50),Compulsory,H600,BEng Electrical & Electronic Engineering,ESAT,"Mathematics 1, Mathematics 2, Physics"
+Imperial College London (I50),Compulsory,H604,MEng Electrical & Electronic Engineering,ESAT,"Mathematics 1, Mathematics 2, Physics"
+Imperial College London (I50),Compulsory,H6N2,MEng Electrical & Electronic Engineering with Management,ESAT,"Mathematics 1, Mathematics 2, Physics"
+Imperial College London (I50),Compulsory,HG65,BEng Electronic and Information Engineering,ESAT,"Mathematics 1, Mathematics 2, Physics"
+Imperial College London (I50),Compulsory,GH56,MEng Electronic and Information Engineering,ESAT,"Mathematics 1, Mathematics 2, Physics"
+Imperial College London (I50),Compulsory,H301,MEng Mechanical Engineering,ESAT,"Mathematics 1, Mathematics 2, Physics"
+Imperial College London (I50),Compulsory,C500,BSc Microbiology,ESAT,"Mathematics 1, Chemistry, Biology"
+Imperial College London (I50),Compulsory,F300,BSc Physics,ESAT,"Mathematics 1, Mathematics 2, Physics"
+Imperial College London (I50),Compulsory,F303,MSci Physics,ESAT,"Mathematics 1, Mathematics 2, Physics"
+Imperial College London (I50),Compulsory,F309,MSci Physics with a Year Abroad,ESAT,"Mathematics 1, Mathematics 2, Physics"
+Imperial College London (I50),Compulsory,F325,BSc Physics with Theoretical Physics,ESAT,"Mathematics 1, Mathematics 2, Physics"
+Imperial College London (I50),Compulsory,F390,MSci Physics with Theoretical Physics,ESAT,"Mathematics 1, Mathematics 2, Physics"
+Imperial College London (I50),Compulsory,G400,BEng Computing,TMUA,N/A
+Imperial College London (I50),Compulsory,G401,MEng Computing,TMUA,N/A
+Imperial College London (I50),Compulsory,G700,MEng Computing (Artificial Intelligence and Machine Learning),TMUA,N/A
+Imperial College London (I50),Compulsory,G402,MEng Computing (International Programme of Study),TMUA,N/A
+Imperial College London (I50),Compulsory,G501,MEng Computing (Management and Finance),TMUA,N/A
+Imperial College London (I50),Compulsory,G610,MEng Computing (Security and Reliability),TMUA,N/A
+Imperial College London (I50),Compulsory,G600,MEng Computing (Software Engineering),TMUA,N/A
+Imperial College London (I50),Compulsory,GG47,MEng Computing (Visual Computing and Robotics),TMUA,N/A
+Imperial College London (I50),Compulsory,L1N3,"BSc Economics, Finance and Data Science",TMUA,N/A
+Imperial College London (I50),Compulsory,G103,MSci Mathematics,TMUA,N/A
+Imperial College London (I50),Compulsory,G100,BSc Mathematics,TMUA,N/A
+Imperial College London (I50),Compulsory,G125,BSc Mathematics (Pure Mathematics),TMUA,N/A
+Imperial College London (I50),Compulsory,GG14,BEng Mathematics and Computer Science,TMUA,N/A
+Imperial College London (I50),Compulsory,GG41,MEng Mathematics and Computer Science,TMUA,N/A
+Imperial College London (I50),Compulsory,G104,MSci Mathematics with a Year Abroad,TMUA,N/A
+Imperial College London (I50),Compulsory,G1F3,BSc Mathematics with Applied Mathematics/Mathematical Physics,TMUA,N/A
+Imperial College London (I50),Compulsory,G102,BSc Mathematics with Mathematical Computation,TMUA,N/A
+Imperial College London (I50),Compulsory,G1G3,BSc Mathematics with Statistics,TMUA,N/A
+Imperial College London (I50),Compulsory,G1GH,BSc Mathematics with Statistics for Finance,TMUA,N/A
+The London School of Economics and Political Science (L72),Compulsory,L101,*BSc Economics*,TMUA,N/A
+The London School of Economics and Political Science (L72),Compulsory,L140,*BSc Econometrics and Mathematical Economics*,TMUA,N/A
+The London School of Economics and Political Science (L72),Compulsory,N321,BSc Actuarial Science,TMUA,N/A
+The London School of Economics and Political Science (L72),Compulsory,N321,BSc Actuarial Science (with a placement year),TMUA,N/A
+The London School of Economics and Political Science (L72),Compulsory,N3UD,BSc Data Science,TMUA,N/A
+The London School of Economics and Political Science (L72),Compulsory,L1N3,BSc Economics and Data Science,TMUA,N/A
+The London School of Economics and Political Science (L72),Compulsory,GN13,BSc Financial Mathematics and Statistics,TMUA,N/A
+The London School of Economics and Political Science (L72),Compulsory,G0N0,"BSc Mathematics, Statistics, and Business",TMUA,N/A
+The London School of Economics and Political Science (L72),Compulsory,G140,BSc Mathematics with Data Science,TMUA,N/A
+The London School of Economics and Political Science (L72),Compulsory,G1L1,BSc Mathematics with Economics,TMUA,N/A
+The London School of Economics and Political Science (L72),Compulsory,GL11,BSc Mathematics and Economics,TMUA,N/A
+The University of Cambridge (C05),Compulsory,H810,BA/MEng Chemical Engineering and Biotechnology,ESAT,Mathematics 1 + any two modules chosen from: Biology  Chemistry  Physics  Mathematics 2
+The University of Cambridge (C05),Compulsory,H100,BA/MEng Engineering,ESAT,"Mathematics 1, Mathematics 2, Physics"
+The University of Cambridge (C05),Compulsory,BCF0,BA/MSc Natural Sciences,ESAT,Mathematics 1 + any two modules chosen from: Biology  Chemistry  Physics  Mathematics 2
+The University of Cambridge (C05),Compulsory,D100,VetMB Veterinary Medicine,ESAT,Mathematics 1 + any two modules chosen from: Biology  Chemistry  Physics  Mathematics 2
+The University of Cambridge (C05),Compulsory,G400,BA/MEng Computer Science,TMUA,N/A
+The University of Cambridge (C05),Compulsory,L100,BA Economics,TMUA,N/A
+The University of Cambridge (C05),Compulsory,G100,BA and MMath Mathematics,TMUA,N/A
+The University of Oxford (O33),Compulsory,BC98,Biomedical Sciences,ESAT,Mathematics 1 + any two modules chosen from: Biology  Chemistry  Physics  Mathematics 2
+The University of Oxford (O33),Compulsory,H811,Biomedical Engineering,ESAT,"Mathematics 1, Mathematics 2, Physics"
+The University of Oxford (O33),Compulsory,H81F,Biomedical Engineering with Foundation Year,ESAT,"Mathematics 1, Mathematics 2, Physics"
+The University of Oxford (O33),Compulsory,H800,Chemical Engineering,ESAT,"Mathematics 1, Mathematics 2, Physics"
+The University of Oxford (O33),Compulsory,H80F,Chemical Engineering with Foundation Year,ESAT,"Mathematics 1, Mathematics 2, Physics"
+The University of Oxford (O33),Compulsory,H200,Civil Engineering,ESAT,"Mathematics 1, Mathematics 2, Physics"
+The University of Oxford (O33),Compulsory,H20F,Civil Engineering with Foundation Year,ESAT,"Mathematics 1, Mathematics 2, Physics"
+The University of Oxford (O33),Compulsory,H620,Electrical Engineering,ESAT,"Mathematics 1, Mathematics 2, Physics"
+The University of Oxford (O33),Compulsory,H62F,Electrical Engineering with Foundation Year,ESAT,"Mathematics 1, Mathematics 2, Physics"
+The University of Oxford (O33),Compulsory,H100,Engineering Science,ESAT,"Mathematics 1, Mathematics 2, Physics"
+The University of Oxford (O33),Compulsory,H10F,Engineering with Foundation Year,ESAT,"Mathematics 1, Mathematics 2, Physics"
+The University of Oxford (O33),Compulsory,H630,Information Engineering,ESAT,"Mathematics 1, Mathematics 2, Physics"
+The University of Oxford (O33),Compulsory,H63F,Information Engineering with Foundation Year,ESAT,"Mathematics 1, Mathematics 2, Physics"
+The University of Oxford (O33),Compulsory,F303,Physics,ESAT,"Mathematics 1, Mathematics 2, Physics"
+The University of Oxford (O33),Compulsory,VF53,Physics and Philosophy,ESAT,"Mathematics 1, Mathematics 2, Physics"
+The University of Oxford (O33),Compulsory,H300,Mechanical Engineering,ESAT,"Mathematics 1, Mathematics 2, Physics"
+The University of Oxford (O33),Compulsory,H30F,Mechanical Engineering with Foundation Year,ESAT,"Mathematics 1, Mathematics 2, Physics"
+The University of Oxford (O33),Compulsory,LN12,Economics and Management,TARA,All modules compulsory
+The University of Oxford (O33),Compulsory,C830,Experimental Psychology,TARA,All modules compulsory
+The University of Oxford (O33),Compulsory,LV11,History and Economics,TARA,All modules compulsory
+The University of Oxford (O33),Compulsory,LV21,History and Politics,TARA,All modules compulsory
+The University of Oxford (O33),Compulsory,BCL0,Human Sciences,TARA,All modules compulsory
+The University of Oxford (O33),Compulsory,VQ51,Philosophy and Linguistics,TARA,All modules compulsory
+The University of Oxford (O33),Compulsory,L0V0,"Philosophy, Politics and Economics",TARA,All modules compulsory
+The University of Oxford (O33),Compulsory,L0VF,"Philosophy, Politics and Economics with Foundation Year",TARA,All modules compulsory
+The University of Oxford (O33),Compulsory,CQ81,Psychology and Linguistics,TARA,All modules compulsory
+The University of Oxford (O33),Compulsory,CV85,Psychology and Philosophy,TARA,All modules compulsory
+The University of Oxford (O33),Compulsory,G400,Computer Science,TMUA,N/A
+The University of Oxford (O33),Compulsory,IV15,Computer Science and Philosophy,TMUA,N/A
+The University of Oxford (O33),Compulsory,GG14,Mathematics and Computer Science,TMUA,N/A
+The University of Oxford (O33),Compulsory,GV15,Mathematics and Philosophy,TMUA,N/A
+The University of Oxford (O33),Compulsory,G100,Mathematics/ Mathematics and Statistics,TMUA,N/A
+UCL (U80),Compulsory,H600,BEng Electronic and Electrical Engineering,ESAT,Mathematics 1 + any two modules chosen from: Biology  Chemistry  Physics  Mathematics 2
+UCL (U80),Compulsory,H601,MEng Electronic and Electrical Engineering,ESAT,Mathematics 1 + any two modules chosen from: Biology  Chemistry  Physics  Mathematics 2
+UCL (U80),Compulsory,G400,BSc Computer Science,TARA,All modules compulsory
+UCL (U80),Compulsory,G402,MEng Computer Science,TARA,All modules compulsory
+UCL (U80),Compulsory,G430,MEng Computer Science and Mathematics,TARA,All modules compulsory
+UCL (U80),Compulsory,H300,BEng Mechanical Engineering,TARA,All modules compulsory
+UCL (U80),Compulsory,H301,MEng Mechanical Engineering,TARA,All modules compulsory
+UCL (U80),Compulsory,H700,MEng Robotics and Artificial Intelligence,TARA,All modules compulsory
+UCL (U80),Compulsory,L100,BSc Economics,TMUA,N/A
+UCL (U80),Compulsory,L101,BSc Economics with Study abroad,TMUA,N/A

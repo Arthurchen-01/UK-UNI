@@ -1,0 +1,9 @@
+﻿department,cycle,mean_offer_holders,mean_interviewed_rejected,mean_not_interviewed,note
+Aeronautics,2025,17.5,15.5,8.2,"3 modules, max 27"
+Physics,2025,17.5,,10.4,no interview held
+Electrical and Electronic Engineering,2025,16.6,11.8,11.2,
+Mechanical Engineering,2025,15.8,15.3,10.0,
+Chemical Engineering,2025,14.2,14.2,5.9,offer mean EQUALS interviewed-rejected mean -- no score separation at interview
+Civil and Environmental Engineering,2025,12.6,,3.0,no interview held
+Design Engineering,2025,8.9,11.4,7.3,interviewed-rejected mean HIGHER than offer mean -- interview dominates
+All departments,2025,9.7,10.6,4.1,pooled across the seven ESAT departments

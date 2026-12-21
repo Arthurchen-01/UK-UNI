@@ -1,0 +1,2762 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="UK-UNI 英本 7 校（QS 前 5 + LSE + KCL）AI 选校体检提示词生成器。纯前端零依赖、离线可用，自动按所选学校挂载 GitHub Raw FOI 索引与在线检索指令。" />
+  <title>UK-UNI · 英本选校 AI 体检提示词生成器</title>
+  <style>
+    :root {
+      --bg: #f5f3ee;
+      --surface: #fffdf9;
+      --surface-2: #efece4;
+      --surface-3: #e6e1d5;
+      --code-bg: #f8f6f1;
+      --border: #d9d2c5;
+      --border-strong: #b9af9d;
+      --ink: #1a1917;
+      --ink-2: #48443d;
+      --ink-3: #6e685e;
+      --accent: #1d4d5c;
+      --accent-hover: #143945;
+      --accent-soft: #e2ecef;
+      --accent-ink: #ffffff;
+      --ok: #1f6846;
+      --ok-soft: #e3f1ea;
+      --warn: #865010;
+      --warn-soft: #f6ecdd;
+      --danger: #9a2f2f;
+      --danger-soft: #f8e6e6;
+      --topbar-bg: rgba(255, 253, 249, 0.92);
+      --shadow-sm: 0 1px 2px rgba(26, 25, 23, 0.05);
+      --radius: 6px;
+      --radius-sm: 4px;
+      --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+      --font-mono: ui-monospace, "SF Mono", "Cascadia Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+      --topbar-h: 56px;
+    }
+
+    html[data-theme="dark"] {
+      --bg: #0b0d10;
+      --surface: #12151a;
+      --surface-2: #191d24;
+      --surface-3: #222833;
+      --code-bg: #0e1116;
+      --border: #282e3a;
+      --border-strong: #3c4556;
+      --ink: #eceae4;
+      --ink-2: #b8b4ab;
+      --ink-3: #8c887f;
+      --accent: #6cb8cc;
+      --accent-hover: #8bc9d9;
+      --accent-soft: #162a31;
+      --accent-ink: #081216;
+      --ok: #5bc290;
+      --ok-soft: #13281e;
+      --warn: #e0a856;
+      --warn-soft: #2a2012;
+      --danger: #e47c7c;
+      --danger-soft: #2e1717;
+      --topbar-bg: rgba(18, 21, 26, 0.92);
+      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      font-size: 14px;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      scroll-padding-top: 76px;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+
+    button, input, select, textarea {
+      font: inherit;
+      color: inherit;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .mono {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Top bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--topbar-bg);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: 1520px;
+      margin: 0 auto;
+      padding: 8px 16px;
+      min-height: var(--topbar-h);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .brand-mark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: var(--radius-sm);
+      background: var(--ink);
+      color: var(--bg);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: -0.04em;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .brand-title {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 650;
+      letter-spacing: -0.01em;
+      line-height: 1.25;
+      color: var(--ink);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand-sub {
+      font-size: 11.5px;
+      color: var(--ink-3);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .nav-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      height: 32px;
+      padding: 0 10px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink-2);
+      font-size: 12px;
+      font-weight: 500;
+      text-decoration: none;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 120ms ease, border-color 120ms ease, color 120ms ease;
+    }
+
+    .nav-btn:hover {
+      background: var(--surface-2);
+      border-color: var(--border-strong);
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    .nav-btn.theme-btn {
+      color: var(--ink);
+      font-weight: 550;
+    }
+
+    .nav-btn svg {
+      width: 13px;
+      height: 13px;
+      flex-shrink: 0;
+    }
+
+    /* Mobile quick-jump bar */
+    .mobile-jump {
+      display: none;
+      position: sticky;
+      top: 56px;
+      z-index: 30;
+      background: var(--bg);
+      border-bottom: 1px solid var(--border);
+      padding: 6px 12px;
+      gap: 6px;
+    }
+
+    .mobile-jump a {
+      flex: 1;
+      text-align: center;
+      padding: 6px 8px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink-2);
+      font-size: 12px;
+      font-weight: 550;
+      text-decoration: none;
+    }
+
+    .mobile-jump a:hover {
+      color: var(--ink);
+      border-color: var(--border-strong);
+    }
+
+    /* Main workspace grid */
+    .workspace {
+      max-width: 1520px;
+      margin: 0 auto;
+      padding: 14px 16px 32px;
+      display: grid;
+      grid-template-columns: minmax(380px, 500px) minmax(0, 1fr);
+      gap: 16px;
+      align-items: start;
+    }
+
+    /* Surface panels */
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .left-col {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .right-col {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      min-width: 0;
+      position: sticky;
+      top: calc(var(--topbar-h) + 14px);
+    }
+
+    /* Section cards inside left column */
+    .section-card {
+      padding: 14px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-title {
+      margin: 0;
+      font-size: 13px;
+      font-weight: 650;
+      letter-spacing: 0.01em;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .step-index {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 18px;
+      height: 18px;
+      border-radius: 3px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 600;
+      color: var(--ink-2);
+    }
+
+    .section-meta {
+      font-size: 11.5px;
+      color: var(--ink-3);
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Form grids */
+    .field-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .field-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      min-width: 0;
+    }
+
+    .field.full {
+      grid-column: 1 / -1;
+    }
+
+    .field-label {
+      font-size: 12px;
+      font-weight: 550;
+      color: var(--ink-2);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .field-hint {
+      font-size: 11px;
+      color: var(--ink-3);
+      font-weight: 400;
+    }
+
+    input[type="text"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 7px 9px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 12.5px;
+      line-height: 1.4;
+      transition: border-color 120ms ease, background 120ms ease;
+    }
+
+    input[type="text"]:hover,
+    select:hover,
+    textarea:hover {
+      border-color: var(--border-strong);
+    }
+
+    input[type="text"]:focus,
+    select:focus,
+    textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+      background: var(--surface);
+      box-shadow: 0 0 0 2px var(--accent-soft);
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 60px;
+    }
+
+    input::placeholder,
+    textarea::placeholder {
+      color: var(--ink-3);
+      opacity: 0.85;
+    }
+
+    input:disabled,
+    select:disabled,
+    textarea:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+      background: var(--surface-2);
+    }
+
+    /* Switch toggle */
+    .switch-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 7px 10px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: var(--bg);
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .switch-row:hover {
+      border-color: var(--border-strong);
+    }
+
+    .switch-text {
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+      min-width: 0;
+    }
+
+    .switch-title {
+      font-size: 12.5px;
+      font-weight: 550;
+      color: var(--ink);
+    }
+
+    .switch-sub {
+      font-size: 11px;
+      color: var(--ink-3);
+    }
+
+    .switch {
+      position: relative;
+      display: inline-flex;
+      width: 36px;
+      height: 20px;
+      flex-shrink: 0;
+    }
+
+    .switch input {
+      position: absolute;
+      opacity: 0;
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      cursor: pointer;
+    }
+
+    .switch-track {
+      width: 36px;
+      height: 20px;
+      border-radius: 999px;
+      background: var(--surface-3);
+      border: 1px solid var(--border-strong);
+      position: relative;
+      transition: background 140ms ease, border-color 140ms ease;
+    }
+
+    .switch-track::after {
+      content: "";
+      position: absolute;
+      top: 2px;
+      left: 2px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      transition: transform 140ms ease, background 140ms ease;
+    }
+
+    .switch input:checked + .switch-track {
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .switch input:checked + .switch-track::after {
+      transform: translateX(16px);
+      background: var(--accent-ink);
+      border-color: transparent;
+    }
+
+    .switch input:focus-visible + .switch-track {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    /* Multi-select chips */
+    .chip-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      height: 29px;
+      padding: 0 9px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--ink-2);
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      user-select: none;
+      transition: background 120ms ease, border-color 120ms ease, color 120ms ease;
+    }
+
+    .chip:hover {
+      border-color: var(--border-strong);
+      color: var(--ink);
+    }
+
+    .chip[aria-pressed="true"] {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    /* Segmented toggle */
+    .segmented {
+      display: inline-grid;
+      grid-template-columns: repeat(2, 1fr);
+      width: 100%;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: var(--surface-2);
+      padding: 2px;
+      gap: 2px;
+    }
+
+    .segmented button {
+      border: none;
+      background: transparent;
+      color: var(--ink-2);
+      font-size: 12.5px;
+      font-weight: 550;
+      padding: 6px 10px;
+      border-radius: 3px;
+      cursor: pointer;
+      transition: background 120ms ease, color 120ms ease;
+    }
+
+    .segmented button[aria-pressed="true"] {
+      background: var(--surface);
+      color: var(--ink);
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* Slot list */
+    .slot-toolbar {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      height: 30px;
+      padding: 0 10px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink-2);
+      font-size: 12px;
+      font-weight: 550;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 120ms ease, border-color 120ms ease, color 120ms ease;
+    }
+
+    .btn:hover:not(:disabled) {
+      background: var(--surface-2);
+      border-color: var(--border-strong);
+      color: var(--ink);
+    }
+
+    .btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-ink);
+      font-weight: 600;
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+      color: var(--accent-ink);
+    }
+
+    .btn-primary.copied {
+      background: var(--ok);
+      border-color: var(--ok);
+      color: #ffffff;
+    }
+
+    .btn-lg {
+      height: 34px;
+      padding: 0 14px;
+      font-size: 12.5px;
+    }
+
+    .btn-danger-ghost:hover:not(:disabled) {
+      background: var(--danger-soft);
+      border-color: var(--danger);
+      color: var(--danger);
+    }
+
+    .btn-xs {
+      height: 24px;
+      padding: 0 7px;
+      font-size: 11px;
+    }
+
+    .example-banner {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+      padding: 6px 10px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--warn);
+      background: var(--warn-soft);
+      color: var(--warn);
+      font-size: 11.5px;
+      line-height: 1.4;
+    }
+
+    .example-banner.show {
+      display: flex;
+    }
+
+    .slots-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .slot-item {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: var(--bg);
+      padding: 9px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .slot-top {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .slot-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 24px;
+      height: 24px;
+      padding: 0 5px;
+      border-radius: 3px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 650;
+      color: var(--ink-2);
+      flex-shrink: 0;
+    }
+
+    .slot-school-select {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .slot-remove {
+      width: 28px;
+      height: 28px;
+      padding: 0;
+      flex-shrink: 0;
+      font-size: 15px;
+      line-height: 1;
+    }
+
+    .slot-fields {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+      gap: 7px;
+    }
+
+    .slot-fields.no-college {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .slot-add-row {
+      margin-top: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    /* Checkboxes */
+    .check-list {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      margin-top: 10px;
+    }
+
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      padding: 7px 9px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: var(--bg);
+      cursor: pointer;
+      font-size: 12px;
+      line-height: 1.4;
+      color: var(--ink-2);
+    }
+
+    .check-item:hover {
+      border-color: var(--border-strong);
+      color: var(--ink);
+    }
+
+    .check-item input[type="checkbox"] {
+      margin-top: 2px;
+      width: 14px;
+      height: 14px;
+      accent-color: var(--accent);
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+
+    .check-item strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* Right column: preview */
+    .preview-card {
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .preview-header {
+      padding: 11px 14px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      background: var(--surface);
+    }
+
+    .preview-title-group {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+
+    .preview-title {
+      margin: 0;
+      font-size: 13.5px;
+      font-weight: 650;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .preview-metrics {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 11.5px;
+      color: var(--ink-3);
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .preview-metrics .sep {
+      opacity: 0.45;
+    }
+
+    .preview-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    /* School coverage bar */
+    .coverage-strip {
+      padding: 8px 14px;
+      border-bottom: 1px solid var(--border);
+      background: var(--surface-2);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .coverage-label {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--ink-3);
+      margin-right: 2px;
+      white-space: nowrap;
+    }
+
+    .school-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 7px;
+      border-radius: 3px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink-3);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .school-pill.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .school-pill .dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--border-strong);
+    }
+
+    .school-pill.active .dot {
+      background: var(--accent);
+    }
+
+    .prompt-wrap {
+      position: relative;
+      background: var(--code-bg);
+    }
+
+    .prompt-output {
+      margin: 0;
+      padding: 14px 16px;
+      height: clamp(320px, 50vh, 540px);
+      overflow: auto;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      line-height: 1.58;
+      color: var(--ink);
+      white-space: pre-wrap;
+      word-break: break-word;
+      tab-size: 2;
+    }
+
+    .prompt-footer {
+      padding: 7px 14px;
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 11px;
+      color: var(--ink-3);
+    }
+
+    /* Quick reference card */
+    .ref-card {
+      overflow: hidden;
+    }
+
+    .tabs-bar {
+      display: flex;
+      align-items: center;
+      gap: 0;
+      border-bottom: 1px solid var(--border);
+      background: var(--surface-2);
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .tabs-bar::-webkit-scrollbar { display: none; }
+
+    .tab-btn {
+      border: none;
+      border-right: 1px solid var(--border);
+      background: transparent;
+      color: var(--ink-2);
+      padding: 9px 13px;
+      font-size: 12px;
+      font-weight: 550;
+      cursor: pointer;
+      white-space: nowrap;
+      position: relative;
+      transition: background 120ms ease, color 120ms ease;
+    }
+
+    .tab-btn:hover {
+      background: var(--surface-3);
+      color: var(--ink);
+    }
+
+    .tab-btn[aria-selected="true"] {
+      background: var(--surface);
+      color: var(--accent);
+      font-weight: 650;
+    }
+
+    .tab-btn[aria-selected="true"]::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -1px;
+      height: 2px;
+      background: var(--accent);
+    }
+
+    .tab-panel {
+      display: none;
+      padding: 12px 14px;
+      max-height: 290px;
+      overflow: auto;
+    }
+
+    .tab-panel.active {
+      display: block;
+    }
+
+    /* Tables */
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12px;
+    }
+
+    .data-table th,
+    .data-table td {
+      text-align: left;
+      padding: 6px 8px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    .data-table th {
+      font-size: 11px;
+      font-weight: 650;
+      color: var(--ink-3);
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      background: var(--surface-2);
+      position: sticky;
+      top: 0;
+    }
+
+    .data-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      padding: 1px 6px;
+      border-radius: 3px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-2);
+      white-space: nowrap;
+    }
+
+    .tag-accent {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .tag-warn {
+      background: var(--warn-soft);
+      border-color: var(--warn);
+      color: var(--warn);
+    }
+
+    /* Gap cards */
+    .gap-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .gap-item {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: var(--bg);
+      padding: 9px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .gap-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 650;
+      color: var(--ink);
+    }
+
+    .gap-body {
+      font-size: 11.5px;
+      color: var(--ink-2);
+      line-height: 1.45;
+    }
+
+    .gap-alt {
+      font-size: 11px;
+      color: var(--ink-3);
+      padding-top: 3px;
+      border-top: 1px dashed var(--border);
+    }
+
+    /* Raw URL list */
+    .url-list {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .url-row {
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr) auto;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 8px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: var(--bg);
+      font-size: 11.5px;
+    }
+
+    .url-path {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .url-btns {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .ref-note {
+      margin: 0 0 9px;
+      font-size: 11.5px;
+      color: var(--ink-3);
+      line-height: 1.45;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      z-index: 60;
+      display: none;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 13px;
+      border-radius: var(--radius);
+      background: var(--ink);
+      color: var(--bg);
+      font-size: 12.5px;
+      font-weight: 500;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+    }
+
+    .toast.show {
+      display: flex;
+    }
+
+    .toast button {
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: transparent;
+      color: var(--bg);
+      border-radius: 3px;
+      padding: 2px 8px;
+      font-size: 11.5px;
+      cursor: pointer;
+    }
+
+    html[data-theme="dark"] .toast button {
+      border-color: rgba(0, 0, 0, 0.28);
+    }
+
+    /* Footer */
+    .page-footer {
+      max-width: 1520px;
+      margin: 0 auto;
+      padding: 0 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 11.5px;
+      color: var(--ink-3);
+      border-top: 1px solid var(--border);
+      padding-top: 12px;
+    }
+
+    /* Responsive */
+    @media (max-width: 1080px) {
+      .workspace {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .right-col {
+        position: static;
+      }
+      .prompt-output {
+        height: clamp(280px, 46vh, 460px);
+      }
+      .mobile-jump {
+        display: flex;
+      }
+    }
+
+    @media (max-width: 640px) {
+      html { font-size: 13.5px; }
+      .topbar-inner { padding: 8px 12px; }
+      .brand-sub { display: none; }
+      .topbar-actions { width: 100%; }
+      .nav-btn { flex: 1 1 auto; justify-content: center; height: 36px; font-size: 11.5px; padding: 0 8px; }
+      .mobile-jump { top: 0; position: relative; }
+      .workspace { padding: 10px 10px 24px; gap: 10px; }
+      .section-card { padding: 12px; }
+      .field-grid, .field-grid-3, .slot-fields, .gap-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .chip { height: 34px; }
+      .btn-lg { height: 38px; flex: 1 1 auto; }
+      .preview-actions { width: 100%; }
+      .url-row {
+        grid-template-columns: minmax(0, 1fr) auto;
+      }
+      .url-row > .tag {
+        grid-column: 1 / -1;
+        justify-self: start;
+      }
+      .tab-panel { max-height: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar" role="banner">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">UK</span>
+        <div class="brand-text">
+          <h1 class="brand-title">UK-UNI · 英本选校 AI 体检提示词生成器</h1>
+          <span class="brand-sub">QS 前 5 + LSE + KCL · 零依赖离线单文件 · 按所选志愿动态挂载 FOI Raw 索引</span>
+        </div>
+      </div>
+
+      <nav class="topbar-actions" aria-label="快捷入口">
+        <button type="button" id="themeToggle" class="nav-btn theme-btn" aria-pressed="false" title="切换暖白日间 / 深黑夜间模式">
+          <span id="themeIcon" aria-hidden="true">☾</span>
+          <span id="themeLabel">夜间</span>
+        </button>
+        <a class="nav-btn" href="https://england.samuraiguan.cloud/" target="_blank" rel="noopener noreferrer">
+          打开英本六校指挥台 ↗
+        </a>
+        <a class="nav-btn" href="https://england.samuraiguan.cloud/foi" target="_blank" rel="noopener noreferrer">
+          WDTK FOI 原文检索 ↗
+        </a>
+        <a class="nav-btn" href="https://github.com/Arthurchen-01/UK-UNI" target="_blank" rel="noopener noreferrer">
+          GitHub 仓库 ↗
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="mobile-jump" aria-label="页内跳转">
+    <a href="#inputSection">① 填写配置</a>
+    <a href="#previewSection">② 预览复制</a>
+    <a href="#refSection">③ 速查卡</a>
+  </nav>
+
+  <main class="workspace">
+    <!-- Left column: Form Controls -->
+    <section id="inputSection" class="left-col" aria-label="选校体检参数配置">
+      <!-- 01 Applicant Pool -->
+      <div class="panel section-card">
+        <div class="section-head">
+          <h2 class="section-title"><span class="step-index">1</span>申请者池子</h2>
+          <span class="section-meta">Pool &amp; Entry</span>
+        </div>
+
+        <div class="field-grid">
+          <label class="field">
+            <span class="field-label">国籍 / 常驻地区</span>
+            <input type="text" id="region" list="regionList" placeholder="中国大陆" autocomplete="off" />
+            <datalist id="regionList">
+              <option value="中国大陆"></option>
+              <option value="中国香港"></option>
+              <option value="中国台湾"></option>
+              <option value="中国澳门"></option>
+              <option value="新加坡"></option>
+              <option value="马来西亚"></option>
+              <option value="英国 (UK)"></option>
+              <option value="美国 (USA)"></option>
+              <option value="加拿大"></option>
+              <option value="其他国际地区"></option>
+            </datalist>
+          </label>
+
+          <label class="field">
+            <span class="field-label">费别 (Fee Status)</span>
+            <select id="feeStatus">
+              <option value="Overseas">Overseas 国际</option>
+              <option value="Home">Home 本土</option>
+              <option value="EU">EU</option>
+              <option value="Unsure">不确定</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span class="field-label">目标入学季</span>
+            <select id="entryCycle">
+              <option value="2027 Entry">2027 Entry</option>
+              <option value="2028 Entry">2028 Entry</option>
+            </select>
+          </label>
+
+          <div class="field">
+            <span class="field-label">成熟学生标记</span>
+            <label class="switch-row" for="isMature" style="height: 33px; padding: 0 9px;">
+              <span class="switch-title" style="font-size: 12px;">21+ Mature</span>
+              <span class="switch">
+                <input type="checkbox" id="isMature" />
+                <span class="switch-track"></span>
+              </span>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <!-- 02 Curriculum & Scores -->
+      <div class="panel section-card">
+        <div class="section-head">
+          <h2 class="section-title"><span class="step-index">2</span>课程与成绩</h2>
+          <span class="section-meta">Scores &amp; Tests</span>
+        </div>
+
+        <div class="field-grid">
+          <label class="field">
+            <span class="field-label">课程体系</span>
+            <select id="curriculum">
+              <option value="A-Level">A-Level</option>
+              <option value="IB">IB</option>
+              <option value="美高 AP">美高 AP</option>
+              <option value="美高 AP+GED">美高 AP+GED</option>
+              <option value="高考">高考</option>
+              <option value="其他">其他</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span class="field-label">语言成绩 <span class="field-hint">IELTS / TOEFL 等</span></span>
+            <input type="text" id="languageScore" placeholder="如：IELTS 7.5 (小分≥6.5) 或 待考" autocomplete="off" />
+          </label>
+
+          <label class="field full">
+            <span class="field-label">已出分与预估分</span>
+            <textarea id="grades" rows="3" placeholder="如：A-Level 预估 A*A*A（Maths / Further Maths / Physics）；GCSE 或已出分科目..."></textarea>
+          </label>
+
+          <div class="field full">
+            <span class="field-label">已考 / 拟考笔试 <span class="field-hint">可多选</span></span>
+            <div class="chip-group" id="testsGroup" role="group" aria-label="笔试多选"></div>
+          </div>
+
+          <label class="field full">
+            <span class="field-label">笔试估分 / 实考分 <span class="field-hint" id="testScoreHint">选填</span></span>
+            <input type="text" id="testScores" placeholder="如：TMUA 预估 5.5–6.5；ESAT Maths1 6.0 / Physics 6.5" autocomplete="off" />
+          </label>
+        </div>
+      </div>
+
+      <!-- 03 Subject Interests -->
+      <div class="panel section-card">
+        <div class="section-head">
+          <h2 class="section-title"><span class="step-index">3</span>学科方向偏好</h2>
+          <span class="section-meta" id="subjectsCount">0 已选</span>
+        </div>
+
+        <div class="chip-group" id="subjectsGroup" role="group" aria-label="学科方向多选"></div>
+
+        <label class="field" style="margin-top: 10px;">
+          <span class="field-label">补充偏好 / 约束 <span class="field-hint">选填：如不想读纯理论、倾向伦敦、关注转专业</span></span>
+          <input type="text" id="extraNote" placeholder="如：重点比较国际生真实录率、学院差异与是否卡笔试分" autocomplete="off" />
+        </label>
+      </div>
+
+      <!-- 04 UCAS 1-5 Slots -->
+      <div class="panel section-card">
+        <div class="section-head">
+          <h2 class="section-title"><span class="step-index">4</span>当前已选志愿</h2>
+          <div class="slot-toolbar">
+            <span class="section-meta" id="slotCounter">1 / 5</span>
+            <button type="button" id="fillExampleBtn" class="btn btn-xs" title="填入匿名虚构示例，方便快速预览">填入示例</button>
+          </div>
+        </div>
+
+        <div id="exampleBanner" class="example-banner" role="status">
+          <span>当前包含<strong>示例占位数据</strong>（通用匿名虚构，非真实个人资料），复制发送前请替换为本人信息。</span>
+          <button type="button" id="dismissExampleBtn" class="btn btn-xs">知道了</button>
+        </div>
+
+        <div id="slotsList" class="slots-list"></div>
+
+        <div class="slot-add-row">
+          <span class="field-hint">UCAS 上限 5 槽位；牛剑仅可择一，生成器会自动提示冲突</span>
+          <button type="button" id="addSlotBtn" class="btn">+ 添加志愿</button>
+        </div>
+      </div>
+
+      <!-- 05 Output Options -->
+      <div class="panel section-card">
+        <div class="section-head">
+          <h2 class="section-title"><span class="step-index">5</span>提示词模式与约束</h2>
+          <span class="section-meta">Prompt Spec</span>
+        </div>
+
+        <div class="segmented" role="group" aria-label="提示词语言">
+          <button type="button" id="langZhBtn" aria-pressed="true">中文提示词</button>
+          <button type="button" id="langEnBtn" aria-pressed="false">English Prompt</button>
+        </div>
+
+        <div class="check-list">
+          <label class="check-item">
+            <input type="checkbox" id="optApi" checked />
+            <span><strong>启用在线 API 检索指令</strong><br />附加 <code class="mono">england.samuraiguan.cloud/api/foi/*</code> 搜索与详情端点及全部 11 个 <code class="mono">school</code> 枚举参数。</span>
+          </label>
+
+          <label class="check-item">
+            <input type="checkbox" id="optCitations" checked />
+            <span><strong>强制要求 AI 输出引用 FOI ID 与数据缺口</strong><br />要求每个定量判断标注来源编号、口径、分母与年份；遇到拒绝披露或未采集数据直接列为缺口，严禁臆测。</span>
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <!-- Right column: Live Prompt Preview + Quick Lookup Card -->
+    <div class="right-col">
+      <section id="previewSection" class="panel preview-card" aria-label="实时提示词预览">
+        <div class="preview-header">
+          <div class="preview-title-group">
+            <h2 class="preview-title">实时提示词预览</h2>
+            <div class="preview-metrics" id="previewMetrics">
+              <span>1 校</span>
+              <span class="sep">·</span>
+              <span>4 总索引 + 0 校级</span>
+              <span class="sep">·</span>
+              <span>0 字符</span>
+            </div>
+          </div>
+
+          <div class="preview-actions">
+            <button type="button" id="copyPromptBtn" class="btn btn-primary btn-lg">复制提示词</button>
+            <button type="button" id="downloadMdBtn" class="btn btn-lg">下载 .md</button>
+            <button type="button" id="resetBtn" class="btn btn-lg btn-danger-ghost">清空重填</button>
+          </div>
+        </div>
+
+        <div class="coverage-strip" id="coverageStrip" aria-label="已挂载学校数据覆盖"></div>
+
+        <div class="prompt-wrap">
+          <pre id="promptOutput" class="prompt-output" tabindex="0" aria-label="生成的 AI 选校体检提示词"></pre>
+        </div>
+
+        <div class="prompt-footer">
+          <span>可直接粘贴到 ChatGPT / Claude / Gemini（具备联网或上传 CSV 能力时效果最佳）</span>
+          <span class="mono" id="saveIndicator">本地草稿已自动保存</span>
+        </div>
+      </section>
+
+      <!-- Quick reference card -->
+      <section id="refSection" class="panel ref-card" aria-label="常用直达速查">
+        <div class="tabs-bar" role="tablist" aria-label="速查标签">
+          <button type="button" class="tab-btn" role="tab" id="tab-qs" aria-controls="panel-qs" aria-selected="true">QS 前5定义</button>
+          <button type="button" class="tab-btn" role="tab" id="tab-gaps" aria-controls="panel-gaps" aria-selected="false">4 类已知拿不到的数据提醒</button>
+          <button type="button" class="tab-btn" role="tab" id="tab-raw" aria-controls="panel-raw" aria-selected="false">Raw 直链</button>
+          <button type="button" class="tab-btn" role="tab" id="tab-api" aria-controls="panel-api" aria-selected="false">API 参数</button>
+        </div>
+
+        <!-- Tab 1: QS Top 5 definition -->
+        <div id="panel-qs" class="tab-panel active" role="tabpanel" aria-labelledby="tab-qs">
+          <p class="ref-note">本工具覆盖的“英本 7 校”= <strong>英国本土 QS 前 5 所</strong>（#2 / #4 / #6 / =#8 / #35）另加 <strong>LSE（G5 社科专精）</strong> 与 <strong>KCL（QS#37）</strong>。不编造未核验录取率；具体口径以仓库 CSV 与 FOI 原文为准。</p>
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>学校</th>
+                <th>标识</th>
+                <th>分组定位</th>
+                <th>API Enum</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Imperial 帝国理工</td>
+                <td><span class="tag tag-accent">QS#2</span></td>
+                <td>英本前 5 · G5</td>
+                <td class="mono">IC</td>
+              </tr>
+              <tr>
+                <td>Oxford 牛津</td>
+                <td><span class="tag tag-accent">QS#4</span></td>
+                <td>英本前 5 · G5（中央+学院）</td>
+                <td class="mono">OXF_ALL / OXF / OXF_COL</td>
+              </tr>
+              <tr>
+                <td>Cambridge 剑桥</td>
+                <td><span class="tag tag-accent">QS#6</span></td>
+                <td>英本前 5 · G5（中央+学院）</td>
+                <td class="mono">CAM_ALL / CAM / CAM_COL</td>
+              </tr>
+              <tr>
+                <td>UCL 伦敦大学学院</td>
+                <td><span class="tag tag-accent">QS=#8</span></td>
+                <td>英本前 5 · G5</td>
+                <td class="mono">UCL</td>
+              </tr>
+              <tr>
+                <td>Edinburgh 爱丁堡</td>
+                <td><span class="tag tag-accent">QS#35</span></td>
+                <td>英本前 5 · 苏格兰代表</td>
+                <td class="mono">EDI</td>
+              </tr>
+              <tr>
+                <td>LSE 伦敦政治经济学院</td>
+                <td><span class="tag">G5</span></td>
+                <td>补充核心校（社科专精）</td>
+                <td class="mono">LSE</td>
+              </tr>
+              <tr>
+                <td>KCL 伦敦国王学院</td>
+                <td><span class="tag">QS#37</span></td>
+                <td>补充核心校</td>
+                <td class="mono">KCL</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Tab 2: 4 known unobtainable data types -->
+        <div id="panel-gaps" class="tab-panel" role="tabpanel" aria-labelledby="tab-gaps">
+          <p class="ref-note">以下为英国 FOI 法定豁免与本仓库拒信登记表（如 <code class="mono">lse_foi_refusals_2026.csv</code>、<code class="mono">kcl_foi_refusal_disclosures.csv</code>）已确认的 4 类常见数据缺口。AI 不应补造这些数字。</p>
+          <div class="gap-grid">
+            <div class="gap-item">
+              <div class="gap-head">
+                <span>1. 逐人申请明细 (Applicant-level)</span>
+                <span class="tag tag-warn">s43(2) / s12</span>
+              </div>
+              <div class="gap-body">部分学校因担忧 AI 聚合分析或记录过多超 18 小时成本上限而拒发逐人表（如 LSE 2026-08-01 援引 s43(2) 拒绝精算逐人数据；KCL 援引 s12(2) 拒绝 5,600+ 条逐人清单）。</div>
+              <div class="gap-alt">替代：查聚合分档统计（如分数段 offer 分布）或询问是否存在 <code class="mono">ranking report</code> 汇总口径。</div>
+            </div>
+
+            <div class="gap-item">
+              <div class="gap-head">
+                <span>2. 面试题库、评分细则与笔记</span>
+                <span class="tag tag-warn">s43(2)</span>
+              </div>
+              <div class="gap-body">完整面试考察标准清单、打分表与考官记录表通常按商业利益 / 考核保密豁免拒绝披露（如 KCL 对 Q3/Q6 援引 s43(2)，仅披露“内容 10 分 + 沟通 10 分”大框架）。</div>
+              <div class="gap-alt">替代：引用公开面试框架、各阶段转化漏斗及官方课程页说明。</div>
+            </div>
+
+            <div class="gap-item">
+              <div class="gap-head">
+                <span>3. 跨多年 × 多维合并大请求</span>
+                <span class="tag tag-warn">s12 Cost Limit</span>
+              </div>
+              <div class="gap-body">同时横跨多个申请季、多个主题与细分费别/国籍的复合查询，极易触发 £450 / 18 小时法定上限而被整体驳回（如 LSE 2026-09-24 拒绝 4 季 × 3 主题复合请求）。</div>
+              <div class="gap-alt">替代：拆分为单周期、单一专业或仅看聚合总数，并核查官方年报。</div>
+            </div>
+
+            <div class="gap-item">
+              <div class="gap-head">
+                <span>4. 未满周期新专业与极小样本遮蔽</span>
+                <span class="tag tag-warn">not held / s40(2)</span>
+              </div>
+              <div class="gap-body">尚在招募首届或未结季的新专业无历史录率（如 LSE BSc Economics and Data Science 2026-04-10 回复 <code class="mono">not held</code>）；样本极小单元格按 GDPR s40(2) 隐匿（常显示为 <code class="mono">&lt;5</code> 或空白）。</div>
+              <div class="gap-alt">替代：切勿将隐匿格当成真实 0；改为标明“样本未披露 / 待结季”。</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 3: Raw URLs quick copy -->
+        <div id="panel-raw" class="tab-panel" role="tabpanel" aria-labelledby="tab-raw">
+          <p class="ref-note">
+            前缀统一为 <code class="mono">https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/</code>，下面按你当前所选志愿实时更新。若需按关键词全文检索原文，前往 <a href="https://england.samuraiguan.cloud/foi" target="_blank" rel="noopener noreferrer">WDTK FOI 原文检索 ↗</a>。
+          </p>
+          <div class="url-list" id="rawUrlList"></div>
+        </div>
+
+        <!-- Tab 4: Online API enums -->
+        <div id="panel-api" class="tab-panel" role="tabpanel" aria-labelledby="tab-api">
+          <p class="ref-note">
+            检索端点：<code class="mono">https://england.samuraiguan.cloud/api/foi/search?q=...&amp;school=...&amp;has_att=1</code><br />
+            详情端点：<code class="mono">https://england.samuraiguan.cloud/api/foi/detail?slug=...</code>
+          </p>
+          <div class="url-list" id="apiEnumList"></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="page-footer">
+    <span>UK-UNI · 离线单文件 HTML（零 CDN、零外部脚本、零后端采集）· 草稿仅保存在当前浏览器 <code class="mono">localStorage</code></span>
+    <span><a href="https://github.com/Arthurchen-01/UK-UNI" target="_blank" rel="noopener noreferrer">Arthurchen-01/UK-UNI</a> · <a href="https://england.samuraiguan.cloud/" target="_blank" rel="noopener noreferrer">england.samuraiguan.cloud</a></span>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite">
+    <span id="toastText"></span>
+    <button type="button" id="toastUndoBtn" style="display:none;">撤销</button>
+  </div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      const RAW_PREFIX = "https://raw.githubusercontent.com/Arthurchen-01/UK-UNI/main/";
+      const REPO_TREE_PREFIX = "https://github.com/Arthurchen-01/UK-UNI/tree/main/";
+      const API_SEARCH = "https://england.samuraiguan.cloud/api/foi/search";
+      const API_DETAIL = "https://england.samuraiguan.cloud/api/foi/detail";
+      const STORAGE_KEY = "uk_uni_prompt_builder_v1";
+      const THEME_KEY = "uk_uni_prompt_theme_v1";
+
+      const TESTS = ["ESAT", "TMUA", "TARA", "MAT", "PAT", "LNAT", "UCAT", "无笔试"];
+
+      const SUBJECTS = [
+        "工程",
+        "物理与自科",
+        "计算机与数学",
+        "经济与商科",
+        "心理与认知",
+        "哲学社科",
+        "医学",
+        "法律",
+        "跨学科"
+      ];
+
+      const MASTER_FILES = [
+        { path: "indexes/manifest.json", noteZh: "仓库文件总清单", noteEn: "Repository manifest" },
+        { path: "indexes/high_value_foi_quick_ids.md", noteZh: "高价值 FOI 速查 ID", noteEn: "High-value FOI quick IDs" },
+        { path: "data/uk6_programmes_flat.csv", noteZh: "六校专业扁平表", noteEn: "Flat programmes CSV" },
+        { path: "data/uatuk_2027_test_matrix.csv", noteZh: "UAT-UK 2027 笔试矩阵", noteEn: "UAT-UK 2027 test matrix" }
+      ];
+
+      const SCHOOLS = {
+        imperial: {
+          key: "imperial",
+          short: "IC",
+          label: "Imperial 帝国理工 (QS#2)",
+          labelEn: "Imperial College London (QS#2)",
+          qs: "QS#2",
+          hasCollege: false,
+          apiEnums: ["IC"],
+          files: [
+            { path: "indexes/by_school/imperial_foi_ids.csv", noteZh: "帝国理工 FOI ID 索引", noteEn: "Imperial FOI ID index" },
+            { path: "indexes/official_foi_registries/imperial_studentinfo_foi_files.csv", noteZh: "官方 studentinfo 附件清单", noteEn: "Official studentinfo FOI files" },
+            { path: "data/imperial/", isDir: true, noteZh: "帝国理工数据目录", noteEn: "Imperial data directory" }
+          ]
+        },
+        oxford: {
+          key: "oxford",
+          short: "OXF",
+          label: "Oxford 牛津 (QS#4)",
+          labelEn: "University of Oxford (QS#4)",
+          qs: "QS#4",
+          hasCollege: true,
+          collegeSuggestions: ["未定", "Open Application", "Balliol", "Christ Church", "Harris Manchester", "Magdalen", "Merton", "St Anne's", "St John's", "Trinity", "Worcester"],
+          apiEnums: ["OXF_ALL", "OXF", "OXF_COL"],
+          files: [
+            { path: "indexes/by_school/oxford_central_foi_ids.csv", noteZh: "牛津中央 FOI ID 索引", noteEn: "Oxford central FOI ID index" },
+            { path: "indexes/by_school/oxford_colleges_foi_ids.csv", noteZh: "牛津学院 FOI ID 索引", noteEn: "Oxford colleges FOI ID index" },
+            { path: "data/oxford/", isDir: true, noteZh: "牛津数据目录", noteEn: "Oxford data directory" }
+          ]
+        },
+        cambridge: {
+          key: "cambridge",
+          short: "CAM",
+          label: "Cambridge 剑桥 (QS#6)",
+          labelEn: "University of Cambridge (QS#6)",
+          qs: "QS#6",
+          hasCollege: true,
+          collegeSuggestions: ["未定", "Open Application", "St Edmund's", "Wolfson", "Hughes Hall", "Lucy Cavendish", "Churchill", "Downing", "King's", "Pembroke", "St John's", "Trinity"],
+          apiEnums: ["CAM_ALL", "CAM", "CAM_COL"],
+          files: [
+            { path: "indexes/by_school/cambridge_central_foi_ids.csv", noteZh: "剑桥中央 FOI ID 索引", noteEn: "Cambridge central FOI ID index" },
+            { path: "indexes/by_school/cambridge_colleges_foi_ids.csv", noteZh: "剑桥学院 FOI ID 索引", noteEn: "Cambridge colleges FOI ID index" },
+            { path: "indexes/official_foi_registries/cambridge_foi_2026_manifests.json", noteZh: "剑桥 2026 官方 FOI 清单", noteEn: "Cambridge 2026 official FOI manifests" },
+            { path: "data/cambridge/", isDir: true, noteZh: "剑桥数据目录", noteEn: "Cambridge data directory" }
+          ]
+        },
+        ucl: {
+          key: "ucl",
+          short: "UCL",
+          label: "UCL (QS=#8)",
+          labelEn: "UCL (QS=#8)",
+          qs: "QS=#8",
+          hasCollege: false,
+          apiEnums: ["UCL"],
+          files: [
+            { path: "indexes/by_school/ucl_foi_ids.csv", noteZh: "UCL FOI ID 索引", noteEn: "UCL FOI ID index" },
+            { path: "indexes/official_foi_registries/ucl_china_foi_inventory.csv", noteZh: "UCL 中国申请者 FOI 清单", noteEn: "UCL China FOI inventory" },
+            { path: "data/ucl/", isDir: true, noteZh: "UCL 数据目录", noteEn: "UCL data directory" }
+          ]
+        },
+        edinburgh: {
+          key: "edinburgh",
+          short: "EDI",
+          label: "Edinburgh 爱丁堡 (QS#35)",
+          labelEn: "University of Edinburgh (QS#35)",
+          qs: "QS#35",
+          hasCollege: false,
+          apiEnums: ["EDI"],
+          files: [
+            { path: "indexes/by_school/wdtk_kcl_edinburgh_slug_ids.csv", noteZh: "KCL/爱丁堡 WDTK slug 索引", noteEn: "KCL/Edinburgh WDTK slug index" },
+            { path: "data/edinburgh/", isDir: true, noteZh: "爱丁堡数据目录", noteEn: "Edinburgh data directory" }
+          ]
+        },
+        lse: {
+          key: "lse",
+          short: "LSE",
+          label: "LSE (G5)",
+          labelEn: "LSE (G5)",
+          qs: "G5",
+          hasCollege: false,
+          apiEnums: ["LSE"],
+          files: [
+            { path: "indexes/by_school/lse_foi_ids.csv", noteZh: "LSE FOI ID 索引", noteEn: "LSE FOI ID index" },
+            { path: "indexes/official_foi_registries/lse_foi_refusals_2026.csv", noteZh: "LSE 2026 拒绝披露登记", noteEn: "LSE 2026 FOI refusals registry" },
+            { path: "data/lse/", isDir: true, noteZh: "LSE 数据目录", noteEn: "LSE data directory" }
+          ]
+        },
+        kcl: {
+          key: "kcl",
+          short: "KCL",
+          label: "KCL (QS#37)",
+          labelEn: "King's College London (QS#37)",
+          qs: "QS#37",
+          hasCollege: false,
+          apiEnums: ["KCL"],
+          files: [
+            { path: "indexes/by_school/wdtk_kcl_edinburgh_slug_ids.csv", noteZh: "KCL/爱丁堡 WDTK slug 索引", noteEn: "KCL/Edinburgh WDTK slug index" },
+            { path: "indexes/official_foi_registries/kcl_foi_score_lead_registry.csv", noteZh: "KCL 评分线索登记", noteEn: "KCL score lead registry" },
+            { path: "data/kcl/", isDir: true, noteZh: "KCL 数据目录", noteEn: "KCL data directory" }
+          ]
+        }
+      };
+
+      const SCHOOL_ORDER = ["imperial", "oxford", "cambridge", "ucl", "edinburgh", "lse", "kcl"];
+
+      const API_ENUMS_INFO = [
+        { code: "CAM_ALL", desc: "剑桥中央 + 全部学院", q: "ESAT" },
+        { code: "CAM", desc: "仅剑桥大学中央", q: "offer" },
+        { code: "CAM_COL", desc: "仅剑桥各学院", q: "interview" },
+        { code: "OXF_ALL", desc: "牛津中央 + 全部学院", q: "PAT" },
+        { code: "OXF", desc: "仅牛津大学中央", q: "domicile" },
+        { code: "OXF_COL", desc: "仅牛津各学院", q: "mature" },
+        { code: "IC", desc: "帝国理工 Imperial", q: "TMUA" },
+        { code: "UCL", desc: "UCL 伦敦大学学院", q: "China" },
+        { code: "LSE", desc: "LSE 伦敦政治经济学院", q: "TMUA" },
+        { code: "KCL", desc: "KCL 伦敦国王学院", q: "LNAT" },
+        { code: "EDI", desc: "爱丁堡大学 Edinburgh", q: "overseas" }
+      ];
+
+      function createDefaultState() {
+        return {
+          region: "中国大陆",
+          feeStatus: "Overseas",
+          isMature: false,
+          entryCycle: "2027 Entry",
+          curriculum: "A-Level",
+          grades: "",
+          languageScore: "",
+          tests: [],
+          testScores: "",
+          subjects: [],
+          extraNote: "",
+          slots: [
+            { school: "cambridge", programme: "", college: "未定" }
+          ],
+          promptLang: "zh",
+          optApi: true,
+          optCitations: true,
+          isExampleLoaded: false
+        };
+      }
+
+      function createExampleState() {
+        return {
+          region: "中国大陆",
+          feeStatus: "Overseas",
+          isMature: false,
+          entryCycle: "2027 Entry",
+          curriculum: "A-Level",
+          grades: "[示例占位] A-Level 预估 A*A*A（Mathematics / Further Mathematics / Physics）；AS 已出分 AAB（虚构占位，请替换）",
+          languageScore: "[示例占位] IELTS 7.5（L8.0 / R8.0 / W6.5 / S7.0）",
+          tests: ["ESAT", "TMUA"],
+          testScores: "[示例占位] ESAT 估分 Maths1 6.0 / Physics 6.0；TMUA 估分 5.5–6.0",
+          subjects: ["工程", "计算机与数学"],
+          extraNote: "[示例占位] 重点比较国际生真实 offer 率、笔试分数段与是否有替代保底专业",
+          slots: [
+            { school: "cambridge", programme: "Engineering (H100) [示例占位]", college: "St Edmund's" },
+            { school: "imperial", programme: "Civil Engineering MEng [示例占位]", college: "" },
+            { school: "ucl", programme: "Civil Engineering MEng [示例占位]", college: "" },
+            { school: "lse", programme: "Mathematics with Economics BSc [示例占位]", college: "" },
+            { school: "edinburgh", programme: "Civil Engineering MEng [示例占位]", college: "" }
+          ],
+          promptLang: state.promptLang,
+          optApi: state.optApi,
+          optCitations: state.optCitations,
+          isExampleLoaded: true
+        };
+      }
+
+      function sanitizeState(raw) {
+        const base = createDefaultState();
+        if (!raw || typeof raw !== "object") return base;
+        base.region = typeof raw.region === "string" ? raw.region : base.region;
+        if (["Overseas", "Home", "EU", "Unsure"].includes(raw.feeStatus)) base.feeStatus = raw.feeStatus;
+        base.isMature = Boolean(raw.isMature);
+        if (["2027 Entry", "2028 Entry"].includes(raw.entryCycle)) base.entryCycle = raw.entryCycle;
+        if (["A-Level", "IB", "美高 AP", "美高 AP+GED", "高考", "其他"].includes(raw.curriculum)) base.curriculum = raw.curriculum;
+        base.grades = typeof raw.grades === "string" ? raw.grades : "";
+        base.languageScore = typeof raw.languageScore === "string" ? raw.languageScore : "";
+        base.tests = Array.isArray(raw.tests) ? raw.tests.filter(function (t) { return TESTS.includes(t); }) : [];
+        base.testScores = typeof raw.testScores === "string" ? raw.testScores : "";
+        base.subjects = Array.isArray(raw.subjects) ? raw.subjects.filter(function (s) { return SUBJECTS.includes(s); }) : [];
+        base.extraNote = typeof raw.extraNote === "string" ? raw.extraNote : "";
+        if (Array.isArray(raw.slots) && raw.slots.length > 0) {
+          base.slots = raw.slots.slice(0, 5).map(function (s) {
+            const key = s && SCHOOLS[s.school] ? s.school : "cambridge";
+            return {
+              school: key,
+              programme: s && typeof s.programme === "string" ? s.programme : "",
+              college: s && typeof s.college === "string" ? s.college : ""
+            };
+          });
+        }
+        base.promptLang = raw.promptLang === "en" ? "en" : "zh";
+        base.optApi = typeof raw.optApi === "boolean" ? raw.optApi : true;
+        base.optCitations = typeof raw.optCitations === "boolean" ? raw.optCitations : true;
+        base.isExampleLoaded = Boolean(raw.isExampleLoaded);
+        return base;
+      }
+
+      function loadState() {
+        try {
+          const text = window.localStorage.getItem(STORAGE_KEY);
+          if (!text) return createDefaultState();
+          return sanitizeState(JSON.parse(text));
+        } catch (err) {
+          return createDefaultState();
+        }
+      }
+
+      function persistState() {
+        try {
+          window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+          el.saveIndicator.textContent = state.promptLang === "en" ? "Draft saved locally" : "本地草稿已自动保存";
+        } catch (err) {
+          el.saveIndicator.textContent = state.promptLang === "en" ? "Local storage unavailable" : "离线会话模式（未写入本地存储）";
+        }
+      }
+
+      let state = loadState();
+      let undoSnapshot = null;
+      let toastTimer = null;
+      let copyTimer = null;
+
+      const el = {
+        themeToggle: document.getElementById("themeToggle"),
+        themeIcon: document.getElementById("themeIcon"),
+        themeLabel: document.getElementById("themeLabel"),
+        region: document.getElementById("region"),
+        feeStatus: document.getElementById("feeStatus"),
+        entryCycle: document.getElementById("entryCycle"),
+        isMature: document.getElementById("isMature"),
+        curriculum: document.getElementById("curriculum"),
+        languageScore: document.getElementById("languageScore"),
+        grades: document.getElementById("grades"),
+        testsGroup: document.getElementById("testsGroup"),
+        testScores: document.getElementById("testScores"),
+        testScoreHint: document.getElementById("testScoreHint"),
+        subjectsGroup: document.getElementById("subjectsGroup"),
+        subjectsCount: document.getElementById("subjectsCount"),
+        extraNote: document.getElementById("extraNote"),
+        slotsList: document.getElementById("slotsList"),
+        slotCounter: document.getElementById("slotCounter"),
+        addSlotBtn: document.getElementById("addSlotBtn"),
+        fillExampleBtn: document.getElementById("fillExampleBtn"),
+        exampleBanner: document.getElementById("exampleBanner"),
+        dismissExampleBtn: document.getElementById("dismissExampleBtn"),
+        langZhBtn: document.getElementById("langZhBtn"),
+        langEnBtn: document.getElementById("langEnBtn"),
+        optApi: document.getElementById("optApi"),
+        optCitations: document.getElementById("optCitations"),
+        previewMetrics: document.getElementById("previewMetrics"),
+        coverageStrip: document.getElementById("coverageStrip"),
+        promptOutput: document.getElementById("promptOutput"),
+        copyPromptBtn: document.getElementById("copyPromptBtn"),
+        downloadMdBtn: document.getElementById("downloadMdBtn"),
+        resetBtn: document.getElementById("resetBtn"),
+        saveIndicator: document.getElementById("saveIndicator"),
+        rawUrlList: document.getElementById("rawUrlList"),
+        apiEnumList: document.getElementById("apiEnumList"),
+        toast: document.getElementById("toast"),
+        toastText: document.getElementById("toastText"),
+        toastUndoBtn: document.getElementById("toastUndoBtn")
+      };
+
+      /* Theme management */
+      function applyTheme(theme) {
+        const next = theme === "dark" ? "dark" : "light";
+        document.documentElement.setAttribute("data-theme", next);
+        const isDark = next === "dark";
+        el.themeToggle.setAttribute("aria-pressed", String(isDark));
+        el.themeIcon.textContent = isDark ? "☀" : "☾";
+        el.themeLabel.textContent = isDark ? "日间" : "夜间";
+        try {
+          window.localStorage.setItem(THEME_KEY, next);
+        } catch (err) {
+          /* ignore */
+        }
+      }
+
+      function initTheme() {
+        try {
+          const saved = window.localStorage.getItem(THEME_KEY);
+          if (saved === "dark" || saved === "light") {
+            applyTheme(saved);
+            return;
+          }
+        } catch (err) {
+          /* ignore */
+        }
+        const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        applyTheme(prefersDark ? "dark" : "light");
+      }
+
+      /* Clipboard helper */
+      function copyText(text) {
+        if (navigator.clipboard && window.isSecureContext) {
+          return navigator.clipboard.writeText(text).catch(function () {
+            return fallbackCopy(text);
+          });
+        }
+        return fallbackCopy(text);
+      }
+
+      function fallbackCopy(text) {
+        return new Promise(function (resolve, reject) {
+          const ta = document.createElement("textarea");
+          ta.value = text;
+          ta.setAttribute("readonly", "");
+          ta.style.position = "fixed";
+          ta.style.top = "-9999px";
+          ta.style.left = "-9999px";
+          document.body.appendChild(ta);
+          ta.select();
+          ta.setSelectionRange(0, text.length);
+          let ok = false;
+          try {
+            ok = document.execCommand("copy");
+          } catch (err) {
+            ok = false;
+          }
+          document.body.removeChild(ta);
+          if (ok) resolve();
+          else reject(new Error("copy failed"));
+        });
+      }
+
+      function showToast(msg, allowUndo) {
+        el.toastText.textContent = msg;
+        el.toastUndoBtn.style.display = allowUndo ? "inline-flex" : "none";
+        el.toast.classList.add("show");
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          el.toast.classList.remove("show");
+        }, allowUndo ? 5000 : 2400);
+      }
+
+      /* Derived selections */
+      function getSelectedSchoolKeys() {
+        const seen = new Set();
+        const ordered = [];
+        state.slots.forEach(function (slot) {
+          if (SCHOOLS[slot.school] && !seen.has(slot.school)) {
+            seen.add(slot.school);
+            ordered.push(slot.school);
+          }
+        });
+        return ordered;
+      }
+
+      function getSchoolResourceList(schoolKeys) {
+        const seen = new Set();
+        const items = [];
+        schoolKeys.forEach(function (key) {
+          const school = SCHOOLS[key];
+          if (!school) return;
+          school.files.forEach(function (f) {
+            if (seen.has(f.path)) return;
+            seen.add(f.path);
+            items.push({
+              path: f.path,
+              isDir: Boolean(f.isDir),
+              schoolKey: key,
+              schoolShort: school.short,
+              noteZh: f.noteZh,
+              noteEn: f.noteEn
+            });
+          });
+        });
+        return items;
+      }
+
+      function getRecommendedApiEnums(schoolKeys) {
+        const enums = [];
+        const seen = new Set();
+        schoolKeys.forEach(function (key) {
+          const school = SCHOOLS[key];
+          if (!school) return;
+          school.apiEnums.forEach(function (code) {
+            if (!seen.has(code)) {
+              seen.add(code);
+              enums.push(code);
+            }
+          });
+        });
+        return enums;
+      }
+
+      function hasOxbridgeConflict() {
+        const keys = new Set(getSelectedSchoolKeys());
+        return keys.has("oxford") && keys.has("cambridge");
+      }
+
+      /* Build Prompts */
+      function formatFeeLabel(lang) {
+        const mapZh = {
+          Overseas: "Overseas 国际费别",
+          Home: "Home 本土费别",
+          EU: "EU 费别",
+          Unsure: "不确定（请同时对照 Overseas 与 Home 口径）"
+        };
+        const mapEn = {
+          Overseas: "Overseas (International fee status)",
+          Home: "Home (UK fee status)",
+          EU: "EU fee status",
+          Unsure: "Unsure (compare both Overseas and Home pools where available)"
+        };
+        return lang === "en" ? mapEn[state.feeStatus] : mapZh[state.feeStatus];
+      }
+
+      function buildPromptZh() {
+        const schoolKeys = getSelectedSchoolKeys();
+        const schoolFiles = getSchoolResourceList(schoolKeys);
+        const recEnums = getRecommendedApiEnums(schoolKeys);
+        const lines = [];
+
+        const testsText = state.tests.length > 0 ? state.tests.join(" / ") : "（未填写）";
+        const noTestOnly = state.tests.length === 1 && state.tests[0] === "无笔试";
+        const subjectsText = state.subjects.length > 0 ? state.subjects.join(" / ") : "（未填写）";
+        const matureText = state.isMature ? "是（21+ Mature 成熟学生）" : "否";
+
+        lines.push("# 英本 7 校（QS 前 5 + LSE + KCL）AI 选校体检任务");
+        if (state.isExampleLoaded) {
+          lines.push("> 注意：当前包含示例占位字段，请以我最终替换后的本人数据为准。");
+        }
+        lines.push("");
+        lines.push("请你担任严谨的英国本科申请数据分析助手，**严格基于下方给出的 UK-UNI 仓库一手 FOI / 课程数据（及可选在线 API）**，对我的选校组合做一次可追溯、不编造的“选校体检”。");
+        lines.push("");
+        lines.push("## 一、我的申请背景");
+        lines.push("- 国籍 / 常驻地区：" + (state.region.trim() || "（未填写）"));
+        lines.push("- 费别（Fee Status）：" + formatFeeLabel("zh"));
+        lines.push("- 目标入学季：" + state.entryCycle);
+        lines.push("- 是否 21+ Mature 成熟学生：" + matureText);
+        lines.push("- 课程体系：" + state.curriculum);
+        lines.push("- 已出分与预估分：" + (state.grades.trim() || "（未填写）"));
+        lines.push("- 语言成绩：" + (state.languageScore.trim() || "（未填写）"));
+        lines.push("- 已考 / 拟考笔试：" + testsText);
+        if (noTestOnly) {
+          lines.push("- 笔试估分 / 实考分：无笔试（请重点核验所选专业是否强制要求笔试）");
+        } else {
+          lines.push("- 笔试估分 / 实考分：" + (state.testScores.trim() || "（未填写）"));
+        }
+        lines.push("- 学科方向偏好：" + subjectsText);
+        if (state.extraNote.trim()) {
+          lines.push("- 补充偏好 / 约束：" + state.extraNote.trim());
+        }
+        lines.push("");
+        lines.push("## 二、当前已选志愿（" + state.slots.length + " / 5 槽位）");
+        state.slots.forEach(function (slot, idx) {
+          const s = SCHOOLS[slot.school];
+          const prog = slot.programme.trim() || "（专业未填）";
+          let row = (idx + 1) + ". " + s.label + " — " + prog;
+          if (s.hasCollege) {
+            row += " ｜ 学院：" + (slot.college.trim() || "未定");
+          }
+          lines.push(row);
+        });
+        if (hasOxbridgeConflict()) {
+          lines.push("> [规则提醒] 我同时列出了 Oxford 和 Cambridge，请明确提示 UCAS 同季牛剑只能择一（仅极少数例外如 Organ Scholarship），并帮我基于数据比较二选一。");
+        }
+        if (state.isMature && (schoolKeys.includes("cambridge") || schoolKeys.includes("oxford"))) {
+          lines.push("> [成熟学生提醒] 我已勾选 21+ Mature，若涉及剑桥/牛津请重点对比成熟学院（如 St Edmund's / Wolfson / Hughes Hall / Lucy Cavendish / Harris Manchester）与普通学院的池子差异及数据缺口。");
+        }
+
+        lines.push("");
+        lines.push("## 三、必须优先读取的数据源（GitHub Raw 直链）");
+        lines.push("通用总索引（每次体检必读）：");
+        MASTER_FILES.forEach(function (f) {
+          lines.push("- " + RAW_PREFIX + f.path + "  (" + f.noteZh + ")");
+        });
+        lines.push("");
+        lines.push("按我当前所选学校挂载的校级索引与目录：");
+        schoolFiles.forEach(function (f) {
+          if (f.isDir) {
+            lines.push("- " + RAW_PREFIX + f.path + "  (" + f.noteZh + "；目录前缀，浏览文件列表请结合 manifest.json 或 " + REPO_TREE_PREFIX + f.path + ")");
+          } else {
+            lines.push("- " + RAW_PREFIX + f.path + "  (" + f.noteZh + ")");
+          }
+        });
+
+        if (state.optApi) {
+          lines.push("");
+          lines.push("## 四、在线 API 检索指令（如支持联网/工具调用）");
+          lines.push("- 检索端点：" + API_SEARCH + "?q=<关键词>&school=<ENUM>&has_att=1");
+          lines.push("- 详情端点：" + API_DETAIL + "?slug=<请求slug>");
+          lines.push("- `school` 枚举全集：`CAM_ALL / CAM / CAM_COL / OXF_ALL / OXF / OXF_COL / IC / UCL / LSE / KCL / EDI`");
+          if (recEnums.length > 0) {
+            lines.push("- 本次志愿建议优先查询：" + recEnums.map(function (c) { return "`" + c + "`"; }).join("、"));
+          }
+          const sampleSchool = recEnums[0] || "IC";
+          const sampleKw = (state.tests.find(function (t) { return t !== "无笔试"; }) || "China");
+          lines.push("- 示例检索：`" + API_SEARCH + "?q=" + encodeURIComponent(sampleKw) + "&school=" + sampleSchool + "&has_att=1`");
+          lines.push("- 网页原文核对入口：https://england.samuraiguan.cloud/foi");
+        }
+
+        const stepBase = state.optApi ? "五" : "四";
+        lines.push("");
+        lines.push("## " + stepBase + "、请按以下结构输出体检报告");
+        lines.push("1. **池子与硬门槛核验**：核查我的课程体系（" + state.curriculum + "）、费别、语言与笔试（含 `uatuk_2027_test_matrix.csv`）是否匹配各志愿硬性要求；指出课程换算或缺失笔试风险。");
+        lines.push("2. **志愿逐项体检总表**：用 Markdown 表格列出 `槽位 | 学校/学院 | 专业 | 课程/成绩门槛匹配 | 必考笔试 | 历史竞争度/分数段（须标口径与年份） | 风险档位 | 关键卡点`。");
+        if (schoolKeys.includes("cambridge") || schoolKeys.includes("oxford")) {
+          lines.push("3. **牛剑学院与池子专项对照**：结合中央与学院级 FOI 索引，评估所选学院（或未定状态）与我的池子/成熟身份是否匹配，区分直接录取与 Winter Pool / 跨院调剂数据。");
+          lines.push("4. **组合平衡与替代建议**：评估 5 个槽位是否存在梯度失衡、同质扎堆、过度押注单一笔试或费别错配；如有空余槽位（少于 5 所），基于仓库专业表给出候选补位方向。");
+          lines.push("5. **行动清单**：按优先级给出接下来最关键的 3–5 项动作（笔试、选课/预估分、学院或专业微调、待向学校官网复核项）。");
+        } else {
+          lines.push("3. **组合平衡与替代建议**：评估 5 个槽位是否存在梯度失衡、同质扎堆、过度押注单一笔试或费别错配；如有空余槽位（少于 5 所），基于仓库专业表给出候选补位方向。");
+          lines.push("4. **行动清单**：按优先级给出接下来最关键的 3–5 项动作（笔试、选课/预估分、专业微调、待向学校官网复核项）。");
+        }
+
+        if (state.optCitations) {
+          lines.push("");
+          const nextNum = state.optApi ? "六" : "五";
+          lines.push("## " + nextNum + "、强制引用与数据缺口纪律（必守）");
+          lines.push("- **严禁编造**：不得凭记忆臆造任何录取率、offer 条件、笔试分数线或面试题型；若你无法联网读取上述文件，请在开头明确说明，并转为给我“精确待查文件名 + API 查询参数 + 人工核对清单”。");
+          lines.push("- **每条定量结论必须附来源**：格式建议 `[来源: FOI ID / CSV 文件名 / API slug | 周期 | 费别或地区口径 | 分母]`。");
+          lines.push("- **单独列出「数据缺口清单」**：重点排查以下 4 类已知可能拿不到的数据，遇到时直接标注原因而不是猜数字：");
+          lines.push("  1. 逐人申请明细被拒（如 LSE 2026-08-01 `s43(2)` / KCL `s12(2)`）；");
+          lines.push("  2. 面试考察标准清单、评分细则与记录表被拒（如 `s43(2)`）；");
+          lines.push("  3. 跨多年 × 多维度复合请求超 18 小时 / £450 成本上限（`s12`）；");
+          lines.push("  4. 未结季新专业无数据（`not held`）及极小样本隐私遮蔽（`s40(2)` / `<5`，严禁当作 0）。");
+        }
+
+        return lines.join("\n");
+      }
+
+      function buildPromptEn() {
+        const schoolKeys = getSelectedSchoolKeys();
+        const schoolFiles = getSchoolResourceList(schoolKeys);
+        const recEnums = getRecommendedApiEnums(schoolKeys);
+        const lines = [];
+
+        const testsText = state.tests.length > 0 ? state.tests.join(" / ") : "(not specified)";
+        const noTestOnly = state.tests.length === 1 && state.tests[0] === "无笔试";
+        const subjectsText = state.subjects.length > 0 ? state.subjects.join(" / ") : "(not specified)";
+
+        lines.push("# UK-UNI 7-University Admissions Audit Prompt (QS UK Top 5 + LSE + KCL)");
+        if (state.isExampleLoaded) {
+          lines.push("> Note: Placeholder example values are currently loaded. Replace them with actual applicant details before finalizing.");
+        }
+        lines.push("");
+        lines.push("Act as a rigorous UK undergraduate admissions data analyst. **Ground every claim strictly in the UK-UNI GitHub repository FOI/course files below (and the optional live API)**—no fabricated admission rates, cutoffs, or entry requirements.");
+        lines.push("");
+        lines.push("## 1. Applicant Profile");
+        lines.push("- Nationality / Region: " + (state.region.trim() || "(not specified)"));
+        lines.push("- Fee Status: " + formatFeeLabel("en"));
+        lines.push("- Target Entry Cycle: " + state.entryCycle);
+        lines.push("- 21+ Mature Student: " + (state.isMature ? "Yes (21+ Mature)" : "No"));
+        lines.push("- Curriculum: " + state.curriculum);
+        lines.push("- Achieved & Predicted Grades: " + (state.grades.trim() || "(not specified)"));
+        lines.push("- Language Test: " + (state.languageScore.trim() || "(not specified)"));
+        lines.push("- Admissions Tests Taken / Planned: " + testsText);
+        if (noTestOnly) {
+          lines.push("- Test Scores (Actual / Predicted): None selected (verify whether any shortlisted programme mandates a test)");
+        } else {
+          lines.push("- Test Scores (Actual / Predicted): " + (state.testScores.trim() || "(not specified)"));
+        }
+        lines.push("- Subject Preferences: " + subjectsText);
+        if (state.extraNote.trim()) {
+          lines.push("- Extra Notes / Constraints: " + state.extraNote.trim());
+        }
+
+        lines.push("");
+        lines.push("## 2. Shortlisted Choices (" + state.slots.length + " / 5 UCAS Slots)");
+        state.slots.forEach(function (slot, idx) {
+          const s = SCHOOLS[slot.school];
+          const prog = slot.programme.trim() || "(programme not specified)";
+          let row = (idx + 1) + ". " + s.labelEn + " — " + prog;
+          if (s.hasCollege) {
+            row += " | College: " + (slot.college.trim() || "Undecided");
+          }
+          lines.push(row);
+        });
+        if (hasOxbridgeConflict()) {
+          lines.push("> [Rule Alert] Both Oxford and Cambridge appear in the list. Flag the single-choice UCAS Oxbridge rule (bar rare exceptions such as organ scholarships) and compare them rigorously.");
+        }
+        if (state.isMature && (schoolKeys.includes("cambridge") || schoolKeys.includes("oxford"))) {
+          lines.push("> [Mature Alert] 21+ Mature is enabled. Compare mature colleges (e.g., St Edmund's, Wolfson, Hughes Hall, Lucy Cavendish, Harris Manchester) against standard colleges using available FOI/college-level data.");
+        }
+
+        lines.push("");
+        lines.push("## 3. Primary Data Sources (GitHub Raw URLs)");
+        lines.push("Master indexes (always read first):");
+        MASTER_FILES.forEach(function (f) {
+          lines.push("- " + RAW_PREFIX + f.path + "  (" + f.noteEn + ")");
+        });
+        lines.push("");
+        lines.push("Selected-school indexes and data directories:");
+        schoolFiles.forEach(function (f) {
+          if (f.isDir) {
+            lines.push("- " + RAW_PREFIX + f.path + "  (" + f.noteEn + "; directory prefix—use manifest.json or " + REPO_TREE_PREFIX + f.path + " to browse files)");
+          } else {
+            lines.push("- " + RAW_PREFIX + f.path + "  (" + f.noteEn + ")");
+          }
+        });
+
+        if (state.optApi) {
+          lines.push("");
+          lines.push("## 4. Live FOI API Instructions (if web/tool access is available)");
+          lines.push("- Search endpoint: " + API_SEARCH + "?q=<keyword>&school=<ENUM>&has_att=1");
+          lines.push("- Detail endpoint: " + API_DETAIL + "?slug=<request_slug>");
+          lines.push("- Allowed `school` enums: `CAM_ALL / CAM / CAM_COL / OXF_ALL / OXF / OXF_COL / IC / UCL / LSE / KCL / EDI`");
+          if (recEnums.length > 0) {
+            lines.push("- Priority enums for this shortlist: " + recEnums.map(function (c) { return "`" + c + "`"; }).join(", "));
+          }
+          const sampleSchool = recEnums[0] || "IC";
+          const sampleKw = (state.tests.find(function (t) { return t !== "无笔试"; }) || "China");
+          lines.push("- Example query: `" + API_SEARCH + "?q=" + encodeURIComponent(sampleKw) + "&school=" + sampleSchool + "&has_att=1`");
+          lines.push("- Human-readable search UI: https://england.samuraiguan.cloud/foi");
+        }
+
+        const stepNum = state.optApi ? "5" : "4";
+        lines.push("");
+        lines.push("## " + stepNum + ". Required Report Structure");
+        lines.push("1. **Pool & Eligibility Check**: Verify curriculum (" + state.curriculum + "), fee status, language score, and required tests (cross-check `uatuk_2027_test_matrix.csv`) against each choice.");
+        lines.push("2. **Programme-by-Programme Audit Table**: Markdown table with `Slot | University / College | Programme | Threshold Fit | Required Test | Benchmark (with cycle & denominator) | Risk Tier | Key Blocker`.");
+        if (schoolKeys.includes("cambridge") || schoolKeys.includes("oxford")) {
+          lines.push("3. **Oxbridge College & Pool Analysis**: Using central and college FOI indexes, evaluate college fit (or undecided status), direct offers vs Winter Pool / reallocation where disclosed.");
+          lines.push("4. **Portfolio Balance & Alternatives**: Identify risk concentration, shared-test exposure, fee/domicile mismatch, and candidate fillers if fewer than 5 slots are used.");
+          lines.push("5. **Prioritized Action Checklist**: Top 3–5 concrete next steps (test preparation, grade targets, programme/college adjustments, official-page checks).");
+        } else {
+          lines.push("3. **Portfolio Balance & Alternatives**: Identify risk concentration, shared-test exposure, fee/domicile mismatch, and candidate fillers if fewer than 5 slots are used.");
+          lines.push("4. **Prioritized Action Checklist**: Top 3–5 concrete next steps (test preparation, grade targets, programme adjustments, official-page checks).");
+        }
+
+        if (state.optCitations) {
+          lines.push("");
+          const nextNum = state.optApi ? "6" : "5";
+          lines.push("## " + nextNum + ". Mandatory Citation & Data-Gap Rules");
+          lines.push("- **Zero fabrication**: Never invent admission rates, offer conditions, test cutoffs, or interview rubrics. If you cannot fetch external URLs, state that clearly at the top and output an exact retrieval checklist (filenames + API queries).");
+          lines.push("- **Cite every quantitative claim**: Use `[Source: FOI ID / CSV filename / API slug | Cycle | Fee/domicile scope | Denominator]`.");
+          lines.push("- **Explicit Data-Gap Section**: Flag any unavailable or refused metric instead of guessing, especially the 4 known FOI gap types:");
+          lines.push("  1. Applicant-level rows refused (e.g., LSE 2026-08-01 `s43(2)`; KCL `s12(2)`);");
+          lines.push("  2. Interview criteria lists, rubrics, and scoresheets refused (`s43(2)`);");
+          lines.push("  3. Multi-cycle × multi-dimension requests hitting the 18h / £450 cost limit (`s12`);");
+          lines.push("  4. Ongoing/new-programme `not held` responses and GDPR `s40(2)` small-sample suppressions (`<5` must never be read as 0).");
+        }
+
+        return lines.join("\n");
+      }
+
+      /* Rendering helpers */
+      function renderTests() {
+        el.testsGroup.innerHTML = "";
+        TESTS.forEach(function (test) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "chip";
+          btn.textContent = test;
+          const active = state.tests.includes(test);
+          btn.setAttribute("aria-pressed", String(active));
+          btn.addEventListener("click", function () {
+            if (test === "无笔试") {
+              state.tests = active ? [] : ["无笔试"];
+            } else {
+              const next = state.tests.filter(function (t) { return t !== "无笔试"; });
+              if (next.includes(test)) {
+                state.tests = next.filter(function (t) { return t !== test; });
+              } else {
+                next.push(test);
+                state.tests = next;
+              }
+            }
+            state.isExampleLoaded = false;
+            renderTests();
+            syncTestScoreInput();
+            updateOutput();
+          });
+          el.testsGroup.appendChild(btn);
+        });
+      }
+
+      function syncTestScoreInput() {
+        const noTestOnly = state.tests.length === 1 && state.tests[0] === "无笔试";
+        el.testScores.disabled = noTestOnly;
+        el.testScoreHint.textContent = noTestOnly ? "已选无笔试" : "选填";
+      }
+
+      function renderSubjects() {
+        el.subjectsGroup.innerHTML = "";
+        SUBJECTS.forEach(function (subj) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "chip";
+          btn.textContent = subj;
+          const active = state.subjects.includes(subj);
+          btn.setAttribute("aria-pressed", String(active));
+          btn.addEventListener("click", function () {
+            if (state.subjects.includes(subj)) {
+              state.subjects = state.subjects.filter(function (s) { return s !== subj; });
+            } else {
+              state.subjects.push(subj);
+            }
+            renderSubjects();
+            updateOutput();
+          });
+          el.subjectsGroup.appendChild(btn);
+        });
+        el.subjectsCount.textContent = state.subjects.length + " 已选";
+      }
+
+      function renderSlots() {
+        el.slotsList.innerHTML = "";
+        el.slotCounter.textContent = state.slots.length + " / 5";
+        el.addSlotBtn.disabled = state.slots.length >= 5;
+
+        state.slots.forEach(function (slot, idx) {
+          const schoolMeta = SCHOOLS[slot.school];
+          const item = document.createElement("div");
+          item.className = "slot-item";
+
+          const top = document.createElement("div");
+          top.className = "slot-top";
+
+          const badge = document.createElement("span");
+          badge.className = "slot-num";
+          badge.textContent = "#" + (idx + 1);
+
+          const select = document.createElement("select");
+          select.className = "slot-school-select";
+          select.setAttribute("aria-label", "志愿 " + (idx + 1) + " 学校");
+          SCHOOL_ORDER.forEach(function (key) {
+            const opt = document.createElement("option");
+            opt.value = key;
+            opt.textContent = SCHOOLS[key].label;
+            if (key === slot.school) opt.selected = true;
+            select.appendChild(opt);
+          });
+          select.addEventListener("change", function () {
+            const nextKey = select.value;
+            slot.school = nextKey;
+            if (!SCHOOLS[nextKey].hasCollege) {
+              slot.college = "";
+            } else if (!slot.college) {
+              slot.college = "未定";
+            }
+            renderSlots();
+            updateOutput();
+          });
+
+          const removeBtn = document.createElement("button");
+          removeBtn.type = "button";
+          removeBtn.className = "btn slot-remove btn-danger-ghost";
+          removeBtn.textContent = "×";
+          removeBtn.title = state.slots.length > 1 ? "删除该志愿" : "至少保留 1 个槽位";
+          removeBtn.setAttribute("aria-label", "删除志愿 " + (idx + 1));
+          removeBtn.disabled = state.slots.length <= 1;
+          removeBtn.addEventListener("click", function () {
+            if (state.slots.length <= 1) return;
+            state.slots.splice(idx, 1);
+            renderSlots();
+            updateOutput();
+          });
+
+          top.appendChild(badge);
+          top.appendChild(select);
+          top.appendChild(removeBtn);
+
+          const fields = document.createElement("div");
+          fields.className = schoolMeta.hasCollege ? "slot-fields" : "slot-fields no-college";
+
+          const progInput = document.createElement("input");
+          progInput.type = "text";
+          progInput.value = slot.programme;
+          progInput.placeholder = schoolMeta.key === "imperial"
+            ? "专业/学位，如 Civil Engineering MEng"
+            : (schoolMeta.key === "lse"
+              ? "专业/学位，如 Economics BSc"
+              : "专业/学位，如 Engineering / Computer Science");
+          progInput.setAttribute("aria-label", "志愿 " + (idx + 1) + " 专业名称或学位");
+          progInput.addEventListener("input", function () {
+            slot.programme = progInput.value;
+            updateOutput();
+          });
+          fields.appendChild(progInput);
+
+          if (schoolMeta.hasCollege) {
+            const dlId = "college-dl-" + schoolMeta.key + "-" + idx;
+            const colInput = document.createElement("input");
+            colInput.type = "text";
+            colInput.setAttribute("list", dlId);
+            colInput.value = slot.college;
+            colInput.placeholder = schoolMeta.key === "cambridge"
+              ? "学院，如 St Edmund's / Wolfson / Hughes Hall"
+              : "学院，如 Magdalen / 未定";
+            colInput.setAttribute("aria-label", "志愿 " + (idx + 1) + " 学院（牛剑可选）");
+            colInput.addEventListener("input", function () {
+              slot.college = colInput.value;
+              updateOutput();
+            });
+
+            const dl = document.createElement("datalist");
+            dl.id = dlId;
+            schoolMeta.collegeSuggestions.forEach(function (name) {
+              const o = document.createElement("option");
+              o.value = name;
+              dl.appendChild(o);
+            });
+
+            fields.appendChild(colInput);
+            fields.appendChild(dl);
+          }
+
+          item.appendChild(top);
+          item.appendChild(fields);
+          el.slotsList.appendChild(item);
+        });
+      }
+
+      function renderCoverageStrip(schoolKeys) {
+        el.coverageStrip.innerHTML = "";
+        const label = document.createElement("span");
+        label.className = "coverage-label";
+        label.textContent = "已挂载:";
+        el.coverageStrip.appendChild(label);
+
+        const activeSet = new Set(schoolKeys);
+        SCHOOL_ORDER.forEach(function (key) {
+          const s = SCHOOLS[key];
+          const pill = document.createElement("span");
+          pill.className = activeSet.has(key) ? "school-pill active" : "school-pill";
+          pill.title = activeSet.has(key)
+            ? s.label + " 已挂载 " + s.files.length + " 项校级索引/目录"
+            : s.label + " 未在当前志愿中";
+          const dot = document.createElement("span");
+          dot.className = "dot";
+          pill.appendChild(dot);
+          pill.appendChild(document.createTextNode(s.short + (activeSet.has(key) ? " · " + s.files.length : "")));
+          el.coverageStrip.appendChild(pill);
+        });
+      }
+
+      function buildUrlRow(badgeText, url, displayPath, openHref, isAccent) {
+        const row = document.createElement("div");
+        row.className = "url-row";
+
+        const tag = document.createElement("span");
+        tag.className = isAccent ? "tag tag-accent" : "tag";
+        tag.textContent = badgeText;
+
+        const pathSpan = document.createElement("span");
+        pathSpan.className = "url-path";
+        pathSpan.title = url;
+        pathSpan.textContent = displayPath;
+
+        const btns = document.createElement("div");
+        btns.className = "url-btns";
+
+        const cp = document.createElement("button");
+        cp.type = "button";
+        cp.className = "btn btn-xs";
+        cp.textContent = "复制";
+        cp.addEventListener("click", function () {
+          copyText(url).then(function () {
+            cp.textContent = "已复制";
+            setTimeout(function () { cp.textContent = "复制"; }, 1400);
+            showToast("已复制链接", false);
+          }).catch(function () {
+            showToast("复制失败，请手动复制", false);
+          });
+        });
+
+        const a = document.createElement("a");
+        a.className = "btn btn-xs";
+        a.href = openHref;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        a.textContent = "打开";
+        a.style.textDecoration = "none";
+
+        btns.appendChild(cp);
+        btns.appendChild(a);
+        row.appendChild(tag);
+        row.appendChild(pathSpan);
+        row.appendChild(btns);
+        return row;
+      }
+
+      function renderRawUrls(schoolKeys) {
+        el.rawUrlList.innerHTML = "";
+        MASTER_FILES.forEach(function (f) {
+          const url = RAW_PREFIX + f.path;
+          el.rawUrlList.appendChild(buildUrlRow("总索引", url, f.path, url, false));
+        });
+        const schoolFiles = getSchoolResourceList(schoolKeys);
+        schoolFiles.forEach(function (f) {
+          const url = RAW_PREFIX + f.path;
+          const openUrl = f.isDir ? (REPO_TREE_PREFIX + f.path) : url;
+          el.rawUrlList.appendChild(buildUrlRow(f.schoolShort, url, f.path, openUrl, true));
+        });
+      }
+
+      function renderApiEnums(schoolKeys) {
+        el.apiEnumList.innerHTML = "";
+        const activeEnums = new Set(getRecommendedApiEnums(schoolKeys));
+        API_ENUMS_INFO.forEach(function (item) {
+          const url = API_SEARCH + "?q=" + encodeURIComponent(item.q) + "&school=" + item.code + "&has_att=1";
+          const display = item.code + " · " + item.desc + " (示例 q=" + item.q + ")";
+          el.apiEnumList.appendChild(buildUrlRow(item.code, url, display, url, activeEnums.has(item.code)));
+        });
+      }
+
+      function syncInputsFromState() {
+        el.region.value = state.region;
+        el.feeStatus.value = state.feeStatus;
+        el.entryCycle.value = state.entryCycle;
+        el.isMature.checked = state.isMature;
+        el.curriculum.value = state.curriculum;
+        el.languageScore.value = state.languageScore;
+        el.grades.value = state.grades;
+        el.testScores.value = state.testScores;
+        el.extraNote.value = state.extraNote;
+        el.optApi.checked = state.optApi;
+        el.optCitations.checked = state.optCitations;
+        el.langZhBtn.setAttribute("aria-pressed", String(state.promptLang === "zh"));
+        el.langEnBtn.setAttribute("aria-pressed", String(state.promptLang === "en"));
+        renderTests();
+        syncTestScoreInput();
+        renderSubjects();
+        renderSlots();
+      }
+
+      function updateOutput() {
+        const schoolKeys = getSelectedSchoolKeys();
+        const schoolFiles = getSchoolResourceList(schoolKeys);
+        const promptText = state.promptLang === "en" ? buildPromptEn() : buildPromptZh();
+
+        el.promptOutput.textContent = promptText;
+        el.exampleBanner.classList.toggle("show", state.isExampleLoaded);
+
+        const charCount = promptText.length;
+        const approxTokens = Math.max(1, Math.round(
+          state.promptLang === "en" ? charCount / 4 : charCount / 1.8
+        ));
+
+        el.previewMetrics.innerHTML =
+          "<span>" + schoolKeys.length + " 校</span>" +
+          "<span class=\"sep\">·</span>" +
+          "<span>" + MASTER_FILES.length + " 总索引 + " + schoolFiles.length + " 校级</span>" +
+          "<span class=\"sep\">·</span>" +
+          "<span>" + charCount.toLocaleString() + " 字符 (~" + approxTokens.toLocaleString() + " tok 估)</span>";
+
+        renderCoverageStrip(schoolKeys);
+        renderRawUrls(schoolKeys);
+        renderApiEnums(schoolKeys);
+        persistState();
+      }
+
+      /* Wire events */
+      el.themeToggle.addEventListener("click", function () {
+        const curr = document.documentElement.getAttribute("data-theme");
+        applyTheme(curr === "dark" ? "light" : "dark");
+      });
+
+      el.region.addEventListener("input", function () {
+        state.region = el.region.value;
+        updateOutput();
+      });
+
+      el.feeStatus.addEventListener("change", function () {
+        state.feeStatus = el.feeStatus.value;
+        updateOutput();
+      });
+
+      el.entryCycle.addEventListener("change", function () {
+        state.entryCycle = el.entryCycle.value;
+        updateOutput();
+      });
+
+      el.isMature.addEventListener("change", function () {
+        state.isMature = el.isMature.checked;
+        updateOutput();
+      });
+
+      el.curriculum.addEventListener("change", function () {
+        state.curriculum = el.curriculum.value;
+        updateOutput();
+      });
+
+      el.languageScore.addEventListener("input", function () {
+        state.languageScore = el.languageScore.value;
+        updateOutput();
+      });
+
+      el.grades.addEventListener("input", function () {
+        state.grades = el.grades.value;
+        updateOutput();
+      });
+
+      el.testScores.addEventListener("input", function () {
+        state.testScores = el.testScores.value;
+        updateOutput();
+      });
+
+      el.extraNote.addEventListener("input", function () {
+        state.extraNote = el.extraNote.value;
+        updateOutput();
+      });
+
+      el.optApi.addEventListener("change", function () {
+        state.optApi = el.optApi.checked;
+        updateOutput();
+      });
+
+      el.optCitations.addEventListener("change", function () {
+        state.optCitations = el.optCitations.checked;
+        updateOutput();
+      });
+
+      el.langZhBtn.addEventListener("click", function () {
+        state.promptLang = "zh";
+        el.langZhBtn.setAttribute("aria-pressed", "true");
+        el.langEnBtn.setAttribute("aria-pressed", "false");
+        updateOutput();
+      });
+
+      el.langEnBtn.addEventListener("click", function () {
+        state.promptLang = "en";
+        el.langZhBtn.setAttribute("aria-pressed", "false");
+        el.langEnBtn.setAttribute("aria-pressed", "true");
+        updateOutput();
+      });
+
+      el.addSlotBtn.addEventListener("click", function () {
+        if (state.slots.length >= 5) return;
+        const used = new Set(state.slots.map(function (s) { return s.school; }));
+        const nextSchool = SCHOOL_ORDER.find(function (k) { return !used.has(k) && !(k === "oxford" && used.has("cambridge")) && !(k === "cambridge" && used.has("oxford")); })
+          || SCHOOL_ORDER.find(function (k) { return !used.has(k); })
+          || "ucl";
+        state.slots.push({
+          school: nextSchool,
+          programme: "",
+          college: SCHOOLS[nextSchool].hasCollege ? "未定" : ""
+        });
+        renderSlots();
+        updateOutput();
+      });
+
+      el.fillExampleBtn.addEventListener("click", function () {
+        undoSnapshot = JSON.parse(JSON.stringify(state));
+        state = createExampleState();
+        syncInputsFromState();
+        updateOutput();
+        showToast("已填入匿名示例占位数据（非真实资料）", true);
+      });
+
+      el.dismissExampleBtn.addEventListener("click", function () {
+        state.isExampleLoaded = false;
+        updateOutput();
+      });
+
+      el.copyPromptBtn.addEventListener("click", function () {
+        const text = el.promptOutput.textContent;
+        copyText(text).then(function () {
+          el.copyPromptBtn.textContent = "已复制 ✓";
+          el.copyPromptBtn.classList.add("copied");
+          if (copyTimer) clearTimeout(copyTimer);
+          copyTimer = setTimeout(function () {
+            el.copyPromptBtn.textContent = "复制提示词";
+            el.copyPromptBtn.classList.remove("copied");
+          }, 2000);
+          showToast("提示词已复制到剪贴板", false);
+        }).catch(function () {
+          showToast("剪贴板被限制，请在预览框内 Ctrl/Cmd+A 复制", false);
+        });
+      });
+
+      el.downloadMdBtn.addEventListener("click", function () {
+        const text = el.promptOutput.textContent;
+        const blob = new Blob([text], { type: "text/markdown;charset=utf-8" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        const suffix = state.promptLang === "en" ? "en" : "zh";
+        const cycle = state.entryCycle.replace(/\s+/g, "-").toLowerCase();
+        a.href = url;
+        a.download = "uk-uni-ai-checkup-" + cycle + "-" + suffix + ".md";
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+        showToast("已下载 " + a.download, false);
+      });
+
+      el.resetBtn.addEventListener("click", function () {
+        undoSnapshot = JSON.parse(JSON.stringify(state));
+        state = createDefaultState();
+        syncInputsFromState();
+        updateOutput();
+        showToast("已清空重填", true);
+      });
+
+      el.toastUndoBtn.addEventListener("click", function () {
+        if (!undoSnapshot) return;
+        state = sanitizeState(undoSnapshot);
+        undoSnapshot = null;
+        syncInputsFromState();
+        updateOutput();
+        el.toast.classList.remove("show");
+        showToast("已撤销并恢复上一状态", false);
+      });
+
+      /* Tabs with arrow-key support */
+      const tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+      function activateTab(tab) {
+        tabs.forEach(function (t) {
+          const selected = t === tab;
+          t.setAttribute("aria-selected", String(selected));
+          const panelId = t.getAttribute("aria-controls");
+          const panel = document.getElementById(panelId);
+          if (panel) panel.classList.toggle("active", selected);
+        });
+      }
+
+      tabs.forEach(function (tab, i) {
+        tab.addEventListener("click", function () { activateTab(tab); });
+        tab.addEventListener("keydown", function (ev) {
+          let nextIdx = null;
+          if (ev.key === "ArrowRight") nextIdx = (i + 1) % tabs.length;
+          else if (ev.key === "ArrowLeft") nextIdx = (i - 1 + tabs.length) % tabs.length;
+          else if (ev.key === "Home") nextIdx = 0;
+          else if (ev.key === "End") nextIdx = tabs.length - 1;
+          if (nextIdx !== null) {
+            ev.preventDefault();
+            tabs[nextIdx].focus();
+            activateTab(tabs[nextIdx]);
+          }
+        });
+      });
+
+      /* Init */
+      initTheme();
+      syncInputsFromState();
+      updateOutput();
+    })();
+  </script>
+</body>
+</html>

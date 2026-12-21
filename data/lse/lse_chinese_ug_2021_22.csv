@@ -1,0 +1,40 @@
+﻿department,programme,applications,offers,registrations,offer_rate_pct,note
+Economics,BSc in Economics,777,49,27,6.3,
+Management,BSc in Management,485,53,39,10.9,
+Accounting,BSc in Accounting and Finance,350,28,21,8.0,
+Sociology,BSc in Sociology,245,15,,6.1,
+Statistics,"BSc in Mathematics, Statistics and Business",242,30,21,12.4,
+Psychological and Behavioural Science,BSc in Psychological and Behavioural Science,231,18,,7.8,
+Mathematics,BSc in Mathematics and Economics,183,26,23,14.2,
+Mathematics,BSc in Financial Mathematics and Statistics,170,18,13,10.6,
+Mathematics,BSc in Mathematics with Economics,141,18,13,12.8,
+Statistics,BSc in Data Science,121,11,,9.1,
+Statistics,BSc in Actuarial Science,87,18,14,20.7,
+Language Centre,"BSc in Language, Culture & Society",62,10,,16.1,
+Anthropology,BA in Social Anthropology,57,14,,24.6,
+Finance,BSc in Finance,191,,,,offers_suppressed_lt10
+"Philosophy, Logic & Scientific Method","BSc in Philosophy, Politics and Economics",116,,,,offers_suppressed_lt10
+Government,BSc in Politics and Economics,108,,,,offers_suppressed_lt10
+Law School,LLB in Laws,89,,,,offers_suppressed_lt10
+Economic History,BSc in Economics and Economic History,85,,,,offers_suppressed_lt10
+Social Policy,BSc in Intl. Social and Public Policy & Economics,85,,,,offers_suppressed_lt10
+International Relations,BSc in International Relations,62,,,,offers_suppressed_lt10
+Economic History,BSc in Economic History,60,,,,offers_suppressed_lt10
+Economics,BSc in Econometrics and Mathematical Economics,56,,,,offers_suppressed_lt10
+International History,BA in History,51,,,,offers_suppressed_lt10
+Geography & Environment,BSc in Geography with Economics,48,,,,offers_suppressed_lt10
+Social Policy,BSc in International Social and Public Policy,48,,,,offers_suppressed_lt10
+"Philosophy, Logic & Scientific Method",BSc in Philosophy and Economics,45,,,,offers_suppressed_lt10
+Government,BSc in Politics and International Relations,35,,,,offers_suppressed_lt10
+"Philosophy, Logic & Scientific Method","BSc in Philosophy, Logic and Scientific Method",33,,,,offers_suppressed_lt10
+Geography & Environment,BSc in Environment and Development,29,,,,offers_suppressed_lt10
+Geography & Environment,BSc in Environmental Policy with Economics,29,,,,offers_suppressed_lt10
+Government,BSc in Politics and Philosophy,28,,,,offers_suppressed_lt10
+Anthropology,BSc in Social Anthropology,27,,,,offers_suppressed_lt10
+Geography & Environment,BA in Geography,25,,,,offers_suppressed_lt10
+Social Policy,BSc in Intl. Social & Public Policy with Politics,24,,,,offers_suppressed_lt10
+Government,BSc in Politics and History,23,,,,offers_suppressed_lt10
+International History,BSc in International Relations and History,22,,,,offers_suppressed_lt10
+Anthropology,BA in Anthropology and Law,21,,,,offers_suppressed_lt10
+Government,BSc in Politics,16,,,,offers_suppressed_lt10
+Economic History,BSc in Economic History and Geography,10,,,,offers_suppressed_lt10

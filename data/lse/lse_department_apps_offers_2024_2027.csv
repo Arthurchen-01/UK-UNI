@@ -1,0 +1,94 @@
+﻿department,year,apps,offers,entrants,offer_rate,accept_rate
+MPhil programmes in Economic History,2024/25,57,11,,19.3,
+MPhil programmes in Economic History,2025/26,53,16,9,30.19,56.25
+MPhil programmes in Economic History,2026/27,70,13,8,18.57,61.54
+MPhil programmes in European Institute,2024/25,42,5,,11.9,
+MPhil programmes in European Institute,2025/26,54,,,,
+MPhil programmes in European Institute,2026/27,67,,,,
+MPhil programmes in Gender Studies,2024/25,59,,,,
+MPhil programmes in Gender Studies,2025/26,108,10,7,9.26,70.0
+MPhil programmes in Gender Studies,2026/27,160,6,5,3.75,83.33
+MPhil programmes in Geography and Environment,2024/25,324,42,16,12.96,38.1
+MPhil programmes in Geography and Environment,2025/26,292,40,20,13.7,50.0
+MPhil programmes in Geography and Environment,2026/27,485,33,18,6.8,54.55
+MRes programmes in Accounting,2024/25,46,0,0,,
+MRes programmes in Accounting,2025/26,64,7,,10.94,
+MRes programmes in Accounting,2026/27,59,5,,8.47,
+MRes programmes in Anthropology,2024/25,73,23,5,31.51,21.74
+MRes programmes in Anthropology,2025/26,80,27,8,33.75,29.63
+MRes programmes in Anthropology,2026/27,135,32,9,23.7,28.12
+MRes programmes in Economics,2024/25,482,40,19,8.3,47.5
+MRes programmes in Economics,2025/26,552,34,16,6.16,47.06
+MRes programmes in Economics,2026/27,591,35,19,5.92,54.29
+MRes programmes in Finance,2024/25,136,10,5,7.35,50.0
+MRes programmes in Finance,2025/26,145,6,5,4.14,83.33
+MRes programmes in Finance,2026/27,179,8,5,4.47,62.5
+PG Taught programmes in Accounting,2024/25,1259,405,236,32.17,58.27
+PG Taught programmes in Accounting,2025/26,1586,480,245,30.26,51.04
+PG Taught programmes in Accounting,2026/27,1611,496,264,30.79,53.23
+PG Taught programmes in Anthropology,2024/25,513,245,89,47.76,36.33
+PG Taught programmes in Anthropology,2025/26,577,276,85,47.83,30.8
+PG Taught programmes in Anthropology,2026/27,437,247,70,56.52,28.34
+PG Taught programmes in Economic History,2024/25,680,254,120,37.35,47.24
+PG Taught programmes in Economic History,2025/26,609,260,142,42.69,54.62
+PG Taught programmes in Economic History,2026/27,659,246,134,37.33,54.47
+PG Taught programmes in Economics,2024/25,1615,687,210,42.54,30.57
+PG Taught programmes in Economics,2025/26,1496,712,250,47.59,35.11
+PG Taught programmes in Economics,2026/27,1559,768,285,49.26,37.11
+PG Taught programmes in European Institute,2024/25,774,420,245,54.26,58.33
+PG Taught programmes in European Institute,2025/26,763,455,261,59.63,57.36
+PG Taught programmes in European Institute,2026/27,861,442,262,51.34,59.28
+PG Taught programmes in Finance,2024/25,3738,603,298,16.13,49.42
+PG Taught programmes in Finance,2025/26,3941,693,291,17.58,41.99
+PG Taught programmes in Finance,2026/27,3932,742,308,18.87,41.51
+PG Taught programmes in Gender Studies,2024/25,856,328,147,38.32,44.82
+PG Taught programmes in Gender Studies,2025/26,773,331,142,42.82,42.9
+PG Taught programmes in Gender Studies,2026/27,678,338,136,49.85,40.24
+PG Taught programmes in Geography and Environment,2024/25,2427,678,312,27.94,46.02
+PG Taught programmes in Geography and Environment,2025/26,2283,826,328,36.18,39.71
+PG Taught programmes in Geography and Environment,2026/27,2220,848,344,38.2,40.57
+UG Degree programmes in Accounting,2024/25,2283,300,141,13.14,47.0
+UG Degree programmes in Accounting,2025/26,2850,283,155,9.93,54.77
+UG Degree programmes in Accounting,2026/27,2939,249,144,8.47,57.83
+UG Degree programmes in Anthropology,2024/25,587,231,67,39.35,29.0
+UG Degree programmes in Anthropology,2025/26,680,232,58,34.12,25.0
+UG Degree programmes in Anthropology,2026/27,816,261,70,31.99,26.82
+UG Degree programmes in Centre for Language Studies,2024/25,324,110,22,33.95,20.0
+UG Degree programmes in Centre for Language Studies,2025/26,248,100,22,40.32,22.0
+UG Degree programmes in Centre for Language Studies,2026/27,376,131,33,34.84,25.19
+UG Degree programmes in Economic History,2024/25,876,151,73,17.24,48.34
+UG Degree programmes in Economic History,2025/26,979,155,76,15.83,49.03
+UG Degree programmes in Economic History,2026/27,1221,152,76,12.45,50.0
+UG Degree programmes in Economics,2024/25,4032,429,224,10.64,52.21
+UG Degree programmes in Economics,2025/26,3116,412,218,13.22,52.91
+UG Degree programmes in Economics,2026/27,2990,434,239,14.52,55.07
+UG Degree programmes in Finance,2024/25,1113,108,57,9.7,52.78
+UG Degree programmes in Finance,2025/26,1526,119,69,7.8,57.98
+UG Degree programmes in Finance,2026/27,1605,138,78,8.6,56.52
+UG Degree programmes in Geography and Environment,2024/25,1128,253,89,22.43,35.18
+UG Degree programmes in Geography and Environment,2025/26,1238,249,86,20.11,34.54
+UG Degree programmes in Geography and Environment,2026/27,1398,276,96,19.74,34.78
+UG Degree programmes in Government,2024/25,2728,402,168,14.74,41.79
+UG Degree programmes in Government,2025/26,2943,421,176,14.31,41.81
+UG Degree programmes in Government,2026/27,3406,446,213,13.09,47.76
+UG General Course programmes in Accounting,2024/25,16,13,10,81.25,76.92
+UG General Course programmes in Accounting,2025/26,23,23,16,100.0,69.57
+UG General Course programmes in Accounting,2026/27,13,13,12,100.0,92.31
+UG General Course programmes in Anthropology,2024/25,13,11,8,84.62,72.73
+UG General Course programmes in Anthropology,2025/26,8,6,,75.0,
+UG General Course programmes in Anthropology,2026/27,10,10,7,100.0,70.0
+UG General Course programmes in Centre for Language Studies,2024/25,12,11,10,91.67,90.91
+UG General Course programmes in Centre for Language Studies,2025/26,14,14,13,100.0,92.86
+UG General Course programmes in Centre for Language Studies,2026/27,11,10,9,90.91,90.0
+UG General Course programmes in Economic History,2024/25,41,40,38,97.56,95.0
+UG General Course programmes in Economic History,2025/26,38,36,36,94.74,100.0
+UG General Course programmes in Economic History,2026/27,41,41,38,100.0,92.68
+UG General Course programmes in Economics,2024/25,79,73,57,92.41,78.08
+UG General Course programmes in Economics,2025/26,84,81,64,96.43,79.01
+UG General Course programmes in Economics,2026/27,71,71,57,100.0,80.28
+UG General Course programmes in Finance,2024/25,20,19,16,95.0,84.21
+UG General Course programmes in Finance,2025/26,21,20,15,95.24,75.0
+UG General Course programmes in Finance,2026/27,23,23,18,100.0,78.26
+UG General Course programmes in Geography and Environment,2024/25,22,20,17,90.91,85.0
+UG General Course programmes in Geography and Environment,2025/26,20,18,16,90.0,88.89
+UG General Course programmes in Geography and Environment,2026/27,18,18,17,100.0,94.44

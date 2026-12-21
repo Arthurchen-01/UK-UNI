@@ -1,0 +1,504 @@
+﻿cycle,level,dept,prog,nat,apps,offers,regs,sup,row_kind
+2021/22,Undergraduate [Other],,,,389,373,0,1,level
+2021/22,Undergraduate [Other],Accounting,,,13,13,0,1,dept
+2021/22,Undergraduate [Other],Accounting,Erasmus Reciprocal Programme of Study,,0,0,0,1,prog
+2021/22,Undergraduate [Other],Accounting,General Course,,12,12,0,1,prog
+2021/22,Undergraduate [Other],Anthropology,,,0,0,0,1,dept
+2021/22,Undergraduate [Other],Anthropology,Exchange Programme for Students in Anthropology,,0,0,0,1,prog
+2021/22,Undergraduate [Other],Anthropology,General Course,,0,0,0,1,prog
+2021/22,Undergraduate [Other],Economic History,,,36,36,0,1,dept
+2021/22,Undergraduate [Other],Economic History,Erasmus Reciprocal Programme of Study,,0,0,0,1,prog
+2021/22,Undergraduate [Other],Economic History,General Course,,34,34,0,1,prog
+2021/22,Undergraduate [Other],Economics,,,74,72,0,1,dept
+2021/22,Undergraduate [Other],Economics,Erasmus Reciprocal Programme of Study,,0,0,0,1,prog
+2021/22,Undergraduate [Other],Economics,General Course,,72,70,0,1,prog
+2021/22,Undergraduate [Other],Finance,,,21,20,0,1,dept
+2021/22,Undergraduate [Other],Finance,"Exchange Programme for Students from UoC, Berkeley",,0,0,0,1,prog
+2021/22,Undergraduate [Other],Finance,General Course,,20,19,0,1,prog
+2021/22,Undergraduate [Other],Geography & Environment,,,19,19,0,1,dept
+2021/22,Undergraduate [Other],Geography & Environment,Erasmus Reciprocal Programme of Study,,0,0,0,1,prog
+2021/22,Undergraduate [Other],Geography & Environment,General Course,,18,18,0,1,prog
+2021/22,Undergraduate [Other],Government,,,37,33,0,1,dept
+2021/22,Undergraduate [Other],Government,Erasmus Reciprocal Programme of Study,,0,0,0,1,prog
+2021/22,Undergraduate [Other],Government,"Exchange Programme for Students from UoC, Berkeley",,0,0,0,1,prog
+2021/22,Undergraduate [Other],Government,General Course,,31,27,0,1,prog
+2021/22,Undergraduate [Other],International History,,,22,22,0,1,dept
+2021/22,Undergraduate [Other],International History,Erasmus Reciprocal Programme of Study,,0,0,0,1,prog
+2021/22,Undergraduate [Other],International History,General Course,,21,21,0,1,prog
+2021/22,Undergraduate [Other],International Relations,,,31,28,0,1,dept
+2021/22,Undergraduate [Other],International Relations,Erasmus Reciprocal Programme of Study,,0,0,0,1,prog
+2021/22,Undergraduate [Other],International Relations,General Course,,26,23,0,1,prog
+2021/22,Undergraduate [Other],Law School,,,16,15,0,1,dept
+2021/22,Undergraduate [Other],Law School,Erasmus Reciprocal Programme of Study,,0,0,0,1,prog
+2021/22,Undergraduate [Other],Law School,General Course,,14,13,0,1,prog
+2021/22,Undergraduate [Other],Management,,,56,53,0,1,dept
+2021/22,Undergraduate [Other],Management,Erasmus Reciprocal Programme of Study,,0,0,0,1,prog
+2021/22,Undergraduate [Other],Management,Exchange Programme for Students from SSE,,0,0,0,1,prog
+2021/22,Undergraduate [Other],Management,General Course,,53,50,0,1,prog
+2021/22,Undergraduate [Other],Mathematics,,,12,12,0,1,dept
+2021/22,Undergraduate [Other],Mathematics,General Course,,12,12,0,1,prog
+2021/22,Undergraduate [Other],"Philosophy, Logic & Scientific Method",,,15,15,0,1,dept
+2021/22,Undergraduate [Other],"Philosophy, Logic & Scientific Method",Erasmus Reciprocal Programme of Study,,0,0,0,1,prog
+2021/22,Undergraduate [Other],"Philosophy, Logic & Scientific Method",Exchange Programme for Students from SSE,,0,0,0,1,prog
+2021/22,Undergraduate [Other],"Philosophy, Logic & Scientific Method",General Course,,12,12,0,1,prog
+2021/22,Undergraduate [Other],Social Policy,,,0,0,0,1,dept
+2021/22,Undergraduate [Other],Social Policy,General Course,,0,0,0,1,prog
+2021/22,Undergraduate [Other],Sociology,,,0,0,0,1,dept
+2021/22,Undergraduate [Other],Sociology,General Course,,0,0,0,1,prog
+2021/22,Undergraduate [Other],Statistics,,,18,17,0,1,dept
+2021/22,Undergraduate [Other],Statistics,General Course,,18,17,0,1,prog
+2021/22,Undergraduate [Other],Undefined Department,,,0,0,0,1,dept
+2021/22,Undergraduate [Other],Undefined Department,General Course,,0,0,0,1,prog
+2021/22,Undergraduate,,,,26184,3204,1775,0,level
+2021/22,Undergraduate,Accounting,,,1895,175,118,0,dept
+2021/22,Undergraduate,Accounting,BSc in Accounting and Finance,,1895,175,118,0,prog
+2021/22,Undergraduate,Anthropology,,,612,158,65,0,dept
+2021/22,Undergraduate,Anthropology,BA in Anthropology and Law,,251,28,22,0,prog
+2021/22,Undergraduate,Anthropology,BA in Social Anthropology,,204,80,25,0,prog
+2021/22,Undergraduate,Anthropology,BSc in Social Anthropology,,157,50,18,0,prog
+2021/22,Undergraduate,Economic History,,,1016,90,71,0,dept
+2021/22,Undergraduate,Economic History,BSc in Economic History,,352,44,35,0,prog
+2021/22,Undergraduate,Economic History,BSc in Economic History and Geography,,80,14,12,0,prog
+2021/22,Undergraduate,Economic History,BSc in Economic History with Economics,,17,0,0,1,prog
+2021/22,Undergraduate,Economic History,BSc in Economics and Economic History,,567,32,24,0,prog
+2021/22,Undergraduate,Economics,,,4395,305,204,0,dept
+2021/22,Undergraduate,Economics,BSc in Econometrics and Mathematical Economics,,261,0,0,1,prog
+2021/22,Undergraduate,Economics,BSc in Economics,,4128,305,204,0,prog
+2021/22,Undergraduate,Economics,BSc in Economics with Economic History,,0,0,0,1,prog
+2021/22,Undergraduate,Finance,,,883,92,51,0,dept
+2021/22,Undergraduate,Finance,BSc in Finance,,883,92,51,0,prog
+2021/22,Undergraduate,Geography & Environment,,,967,180,83,0,dept
+2021/22,Undergraduate,Geography & Environment,BA in Geography,,362,96,34,0,prog
+2021/22,Undergraduate,Geography & Environment,BSc in Environment and Development,,236,32,17,0,prog
+2021/22,Undergraduate,Geography & Environment,BSc in Environmental Policy with Economics,,161,12,0,1,prog
+2021/22,Undergraduate,Geography & Environment,BSc in Geography with Economics,,208,40,25,0,prog
+2021/22,Undergraduate,Government,,,2924,289,155,0,dept
+2021/22,Undergraduate,Government,BSc in Politics,,322,45,28,0,prog
+2021/22,Undergraduate,Government,BSc in Politics and Economics,,859,79,48,0,prog
+2021/22,Undergraduate,Government,BSc in Politics and History,,403,43,18,0,prog
+2021/22,Undergraduate,Government,BSc in Politics and International Relations,,1075,72,35,0,prog
+2021/22,Undergraduate,Government,BSc in Politics and Philosophy,,265,50,26,0,prog
+2021/22,Undergraduate,International History,,,739,198,73,0,dept
+2021/22,Undergraduate,International History,BA in History,,458,139,46,0,prog
+2021/22,Undergraduate,International History,BSc in International Relations and History,,281,59,27,0,prog
+2021/22,Undergraduate,International Relations,,,850,95,48,0,dept
+2021/22,Undergraduate,International Relations,BSc in International Relations,,850,95,48,0,prog
+2021/22,Undergraduate,Language Centre,,,315,84,32,0,dept
+2021/22,Undergraduate,Language Centre,BSc in International Relations and Chinese,,121,31,15,0,prog
+2021/22,Undergraduate,Language Centre,"BSc in Language, Culture & Society",,194,53,17,0,prog
+2021/22,Undergraduate,Law School,,,2701,353,179,0,dept
+2021/22,Undergraduate,Law School,LLB in Laws,,2701,353,179,0,prog
+2021/22,Undergraduate,Management,,,2314,225,147,0,dept
+2021/22,Undergraduate,Management,BSc in Management,,2314,225,147,0,prog
+2021/22,Undergraduate,Mathematics,,,1404,223,166,0,dept
+2021/22,Undergraduate,Mathematics,BSc in Financial Mathematics and Statistics,,414,53,40,0,prog
+2021/22,Undergraduate,Mathematics,BSc in Mathematics and Economics,,604,98,81,0,prog
+2021/22,Undergraduate,Mathematics,BSc in Mathematics with Economics,,386,72,45,0,prog
+2021/22,Undergraduate,"Philosophy, Logic & Scientific Method",,,1537,193,88,0,dept
+2021/22,Undergraduate,"Philosophy, Logic & Scientific Method",BSc in Philosophy and Economics,,289,47,32,0,prog
+2021/22,Undergraduate,"Philosophy, Logic & Scientific Method","BSc in Philosophy, Logic and Scientific Method",,142,44,20,0,prog
+2021/22,Undergraduate,"Philosophy, Logic & Scientific Method","BSc in Philosophy, Politics and Economics",,1106,102,36,0,prog
+2021/22,Undergraduate,Psychological and Behavioural Science,,,675,111,42,0,dept
+2021/22,Undergraduate,Psychological and Behavioural Science,BSc in Psychological and Behavioural Science,,675,111,42,0,prog
+2021/22,Undergraduate,Social Policy,,,916,89,47,0,dept
+2021/22,Undergraduate,Social Policy,BSc in International Social and Public Policy,,247,36,15,0,prog
+2021/22,Undergraduate,Social Policy,BSc in Intl. Social & Public Policy with Politics,,261,25,14,0,prog
+2021/22,Undergraduate,Social Policy,BSc in Intl. Social and Public Policy & Economics,,408,28,18,0,prog
+2021/22,Undergraduate,Sociology,,,528,108,52,0,dept
+2021/22,Undergraduate,Sociology,BSc in Sociology,,528,108,52,0,prog
+2021/22,Undergraduate,Statistics,,,1513,236,154,0,dept
+2021/22,Undergraduate,Statistics,BSc in Actuarial Science,,481,117,81,0,prog
+2021/22,Undergraduate,Statistics,BSc in Data Science,,461,46,22,0,prog
+2021/22,Undergraduate,Statistics,"BSc in Mathematics, Statistics and Business",,571,73,51,0,prog
+2021/22,Taught Postgraduate [Other],,,,0,0,0,1,level
+2021/22,Taught Postgraduate [Other],Law School,,,0,0,0,1,dept
+2021/22,Taught Postgraduate [Other],Law School,Uni. of Pennsylvania Law School LLM Visiting Stu.,,0,0,0,1,prog
+2021/22,Taught Postgraduate [Other],Undefined Department,,,0,0,0,1,dept
+2021/22,Taught Postgraduate [Other],Undefined Department,Erasmus Exchange,,0,0,0,1,prog
+2021/22,Taught Postgraduate [Other],(blank),,,0,0,0,1,dept
+2021/22,Taught Postgraduate [Other],(blank),Erasmus Exchange,,0,0,0,1,prog
+2021/22,Taught Postgraduate [MSc/MA],,,,45251,11667,5687,0,level
+2021/22,Taught Postgraduate [MSc/MA],Accounting,,,1663,344,234,0,dept
+2021/22,Taught Postgraduate [MSc/MA],Accounting,MRes in Accounting (AOI),,20,0,0,1,prog
+2021/22,Taught Postgraduate [MSc/MA],Accounting,MRes in Accounting (EA),,33,0,0,1,prog
+2021/22,Taught Postgraduate [MSc/MA],Accounting,MSc in Accounting and Finance,,1059,257,177,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Accounting,"MSc in Accounting, Organisations and Institutions",,551,85,57,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Anthropology,,,678,278,116,0,dept
+2021/22,Taught Postgraduate [MSc/MA],Anthropology,MRes in Anthropology,,96,25,0,1,prog
+2021/22,Taught Postgraduate [MSc/MA],Anthropology,MSc in Anthropology and Development,,78,35,13,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Anthropology,MSc in Anthropology and Development Management,,42,25,14,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Anthropology,MSc in China in Comparative Perspective,,240,66,36,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Anthropology,MSc in Soc. Anthropology (Religion in Cont. World),,24,17,0,1,prog
+2021/22,Taught Postgraduate [MSc/MA],Anthropology,MSc in Social Anthropology,,198,110,39,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Economic History,,,632,182,99,0,dept
+2021/22,Taught Postgraduate [MSc/MA],Economic History,MRes in Quantitative Economic History,,10,0,0,1,prog
+2021/22,Taught Postgraduate [MSc/MA],Economic History,MSc in Economic History,,401,118,69,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Economic History,MSc in Economic History (Research),,37,19,0,1,prog
+2021/22,Taught Postgraduate [MSc/MA],Economic History,MSc in Global Economic History (Erasmus Mundus),,0,0,0,1,prog
+2021/22,Taught Postgraduate [MSc/MA],Economic History,MSc in Political Economy of Late Development,,175,36,18,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Economics,,,2483,616,276,0,dept
+2021/22,Taught Postgraduate [MSc/MA],Economics,MRes in Economics,,594,83,42,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Economics,MSc in Econometrics and Mathematical Economics,,423,120,40,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Economics,MSc in Economics,,1162,332,156,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Economics,MSc in Economics (2 Year Programme),,304,81,38,0,prog
+2021/22,Taught Postgraduate [MSc/MA],European Institute,,,873,377,215,0,dept
+2021/22,Taught Postgraduate [MSc/MA],European Institute,LSE-Bocconi DD in Euro & Int Pub Policy & Politics,,19,18,13,0,prog
+2021/22,Taught Postgraduate [MSc/MA],European Institute,MSc in Culture & Conflict in a Global EU- LSE & SP,,0,0,0,1,prog
+2021/22,Taught Postgraduate [MSc/MA],European Institute,MSc in Culture and Conflict in a Global Europe,,92,42,23,0,prog
+2021/22,Taught Postgraduate [MSc/MA],European Institute,MSc in European & Intl. Public Pol (LSE & Sci-Po),,0,0,0,1,prog
+2021/22,Taught Postgraduate [MSc/MA],European Institute,MSc in European & Intl. Public Policy,,182,68,34,0,prog
+2021/22,Taught Postgraduate [MSc/MA],European Institute,MSc in Gl. Pol Econ of China & Europe (with Fudan),,61,24,17,0,prog
+2021/22,Taught Postgraduate [MSc/MA],European Institute,MSc in International Migration and Public Policy,,199,101,44,0,prog
+2021/22,Taught Postgraduate [MSc/MA],European Institute,MSc in Political Economy of Europe,,302,106,74,0,prog
+2021/22,Taught Postgraduate [MSc/MA],European Institute,MSc in Political Economy of Europe (LSE & Sci. Po),,0,0,0,1,prog
+2021/22,Taught Postgraduate [MSc/MA],Finance,,,4690,699,322,0,dept
+2021/22,Taught Postgraduate [MSc/MA],Finance,MRes in Finance,,101,10,0,1,prog
+2021/22,Taught Postgraduate [MSc/MA],Finance,MSc in Finance (full-time),,1755,294,134,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Finance,MSc in Finance (part-time),,81,56,33,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Finance,MSc in Finance and Economics,,924,126,57,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Finance,MSc in Finance and Private Equity,,794,98,39,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Finance,MSc in Risk and Finance,,1035,115,53,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Gender Studies,,,867,276,152,0,dept
+2021/22,Taught Postgraduate [MSc/MA],Gender Studies,MSc in Gender,,111,53,31,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Gender Studies,MSc in Gender (Research),,26,13,0,1,prog
+2021/22,Taught Postgraduate [MSc/MA],Gender Studies,MSc in Gender (Sexuality),,27,15,0,1,prog
+2021/22,Taught Postgraduate [MSc/MA],Gender Studies,"MSc in Gender, Development and Globalisation",,194,69,31,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Gender Studies,"MSc in Gender, Media and Culture",,241,40,25,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Gender Studies,"MSc in Gender, Peace and Security",,128,58,32,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Gender Studies,"MSc in Gender, Policy and Inequalities",,140,28,21,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Geography & Environment,,,2818,655,294,0,dept
+2021/22,Taught Postgraduate [MSc/MA],Geography & Environment,"MSc in Env. Policy, Tech&H (ED) (LSE& Peking)",,11,0,0,1,prog
+2021/22,Taught Postgraduate [MSc/MA],Geography & Environment,"MSc in Env. Policy, Tech&H (EECC) (LSE& Peking)",,20,0,0,1,prog
+2021/22,Taught Postgraduate [MSc/MA],Geography & Environment,"MSc in Env. Policy, Tech&H (EPR) (LSE& Peking)",,0,0,0,1,prog
+2021/22,Taught Postgraduate [MSc/MA],Geography & Environment,MSc in Environment and Development,,391,109,41,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Geography & Environment,MSc in Environmental Economics and Climate Change,,484,91,50,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Geography & Environment,MSc in Environmental Policy & Regulation,,323,86,40,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Geography & Environment,MSc in Geographic Data Science,,96,27,10,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Geography & Environment,MSc in Human Geography & Urban Studies (Research),,46,22,0,1,prog
+2021/22,Taught Postgraduate [MSc/MA],Geography & Environment,MSc in Local Economic Development,,406,81,38,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Geography & Environment,MSc in Real Estate Economics and Finance,,696,90,49,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Geography & Environment,MSc in Regional and Urban Planning Studies,,198,75,28,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Geography & Environment,MSc in Urban Policy (LSE & Sciences Po),,0,0,0,1,prog
+2021/22,Taught Postgraduate [MSc/MA],Geography & Environment,MSc in Urbanisation and Development,,131,46,21,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Government,,,2388,598,287,0,dept
+2021/22,Taught Postgraduate [MSc/MA],Government,MRes in Political Science,,213,26,11,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Government,MSc in Comparative Politics,,312,109,52,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Government,MSc in Conflict Studies,,373,108,49,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Government,MSc in Global Politics,,367,74,37,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Government,MSc in Political Science and Political Economy,,316,60,30,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Government,MSc in Political Theory,,186,90,40,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Government,MSc in Public Admin. and Government (LSE & Peking),,17,11,0,1,prog
+2021/22,Taught Postgraduate [MSc/MA],Government,MSc in Public Policy & Administration,,481,76,44,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Government,MSc in Regulation,,123,44,20,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Health Policy,,,885,473,234,0,dept
+2021/22,Taught Postgraduate [MSc/MA],Health Policy,"Executive MSc in Evaluation of Health Care, (NICE)",,28,25,20,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Health Policy,"Executive MSc in Health Economics, Out & Mgt in CS",,46,40,21,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Health Policy,"Executive MSc in Health Economics, Policy & Mgmt.",,91,67,51,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Health Policy,MSc in Global Health Policy,,207,127,44,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Health Policy,MSc in Health Data Science,,143,62,21,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Health Policy,MSc in International Health Policy,,176,78,38,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Health Policy,MSc in Intl. Health Policy (Health Economics),,194,74,39,0,prog
+2021/22,Taught Postgraduate [MSc/MA],International Development,,,2154,704,360,0,dept
+2021/22,Taught Postgraduate [MSc/MA],International Development,MRes in International Development,,168,24,10,0,prog
+2021/22,Taught Postgraduate [MSc/MA],International Development,MSc in Development Management,,567,142,77,0,prog
+2021/22,Taught Postgraduate [MSc/MA],International Development,MSc in Development Management (LSE & Sciences Po),,25,17,10,0,prog
+2021/22,Taught Postgraduate [MSc/MA],International Development,MSc in Development Studies,,717,249,122,0,prog
+2021/22,Taught Postgraduate [MSc/MA],International Development,MSc in Health and International Development,,236,107,49,0,prog
+2021/22,Taught Postgraduate [MSc/MA],International Development,MSc in Intl Development & Humanitarian Emergencies,,441,165,92,0,prog
+2021/22,Taught Postgraduate [MSc/MA],International History,,,661,289,143,0,dept
+2021/22,Taught Postgraduate [MSc/MA],International History,MA in Modern History,,76,30,16,0,prog
+2021/22,Taught Postgraduate [MSc/MA],International History,"MSc in Empires, Colonialism and Globalisation",,95,52,24,0,prog
+2021/22,Taught Postgraduate [MSc/MA],International History,MSc in History of International Relations,,165,68,35,0,prog
+2021/22,Taught Postgraduate [MSc/MA],International History,MSc in International Affairs (LSE & Peking),,80,46,12,0,prog
+2021/22,Taught Postgraduate [MSc/MA],International History,MSc in International and Asian History,,72,24,14,0,prog
+2021/22,Taught Postgraduate [MSc/MA],International History,MSc in Intl. & World History (LSE & Columbia),,31,31,18,0,prog
+2021/22,Taught Postgraduate [MSc/MA],International History,MSc in Theory & History of International Relations,,142,38,24,0,prog
+2021/22,Taught Postgraduate [MSc/MA],International Relations,,,1924,503,261,0,dept
+2021/22,Taught Postgraduate [MSc/MA],International Relations,MSc in International Political Economy,,568,109,60,0,prog
+2021/22,Taught Postgraduate [MSc/MA],International Relations,MSc in International Political Economy (Research),,53,19,11,0,prog
+2021/22,Taught Postgraduate [MSc/MA],International Relations,MSc in International Relations,,1033,234,103,0,prog
+2021/22,Taught Postgraduate [MSc/MA],International Relations,MSc in International Relations (LSE & Sciences Po),,47,41,31,0,prog
+2021/22,Taught Postgraduate [MSc/MA],International Relations,MSc in International Relations (Research),,116,45,22,0,prog
+2021/22,Taught Postgraduate [MSc/MA],International Relations,MSc in International Strategy and Diplomacy,,107,55,34,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Law School,,,2471,826,327,0,dept
+2021/22,Taught Postgraduate [MSc/MA],Law School,Executive LLM,,57,27,10,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Law School,Master of Laws,,2390,796,315,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Law School,Master of Laws (extended part-time study),,24,0,0,1,prog
+2021/22,Taught Postgraduate [MSc/MA],Management,,,6560,1316,681,0,dept
+2021/22,Taught Postgraduate [MSc/MA],Management,Exec. MSc in Social Business & Entrepreneurship,,64,52,25,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Management,Executive Global MSc Management,,40,33,14,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Management,Global MSc in Management,,499,153,82,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Management,MRes in Management (Employment Relations & H.R.),,0,0,0,1,prog
+2021/22,Taught Postgraduate [MSc/MA],Management,MRes in Management (Marketing),,0,0,0,1,prog
+2021/22,Taught Postgraduate [MSc/MA],Management,MRes in Management (Organisational Behaviour),,26,0,0,1,prog
+2021/22,Taught Postgraduate [MSc/MA],Management,MSc in Economics and Management,,390,46,30,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Management,MSc in Human Resources & Organisations (HRM/CIPD),,506,147,83,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Management,MSc in Human Resources & Organisations (Org. Beh.),,236,76,41,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Management,MSc in Human Resources and Organisations (Intl ER),,140,29,17,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Management,MSc in Management,,1406,189,78,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Management,MSc in Management and Strategy,,725,127,78,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Management,MSc in Management of Info Sys & Digital Innovation,,1030,185,103,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Management,MSc in Marketing,,924,146,79,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Management,MSc in Social Innovation and Entrepreneurship,,558,123,45,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Mathematics,,,1626,262,97,0,dept
+2021/22,Taught Postgraduate [MSc/MA],Mathematics,MSc in Applicable Mathematics,,382,78,32,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Mathematics,MSc in Financial Mathematics,,727,72,30,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Mathematics,MSc in Operations Research & Analytics,,517,112,35,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Media and Communications,,,2684,575,302,0,dept
+2021/22,Taught Postgraduate [MSc/MA],Media and Communications,MSc in Global Media & Communications (LSE & Fudan),,86,31,20,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Media and Communications,MSc in Global Media & Communications (LSE & UCT),,52,26,12,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Media and Communications,MSc in Global Media and Communications (LSE & USC),,354,122,70,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Media and Communications,MSc in Media and Communications,,768,108,63,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Media and Communications,MSc in Media and Communications (Data and Society),,226,35,19,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Media and Communications,MSc in Media and Communications (Media & Comm Gov),,147,51,25,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Media and Communications,MSc in Media and Communications (Research),,56,11,0,1,prog
+2021/22,Taught Postgraduate [MSc/MA],Media and Communications,"MSc in Media, Communication and Development",,298,90,34,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Media and Communications,MSc in Politics and Communication,,235,63,33,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Media and Communications,MSc in Strategic Communications,,462,38,23,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Methodology,,,580,144,51,0,dept
+2021/22,Taught Postgraduate [MSc/MA],Methodology,MSc in Applied Social Data Science,,414,92,25,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Methodology,MSc in Social Research Methods,,166,52,26,0,prog
+2021/22,Taught Postgraduate [MSc/MA],"Philosophy, Logic & Scientific Method",,,400,144,81,0,dept
+2021/22,Taught Postgraduate [MSc/MA],"Philosophy, Logic & Scientific Method",MSc in Economics and Philosophy,,69,18,0,1,prog
+2021/22,Taught Postgraduate [MSc/MA],"Philosophy, Logic & Scientific Method",MSc in Philosophy and Public Policy,,196,61,39,0,prog
+2021/22,Taught Postgraduate [MSc/MA],"Philosophy, Logic & Scientific Method",MSc in Philosophy of Science,,65,32,17,0,prog
+2021/22,Taught Postgraduate [MSc/MA],"Philosophy, Logic & Scientific Method",MSc in Philosophy of the Social Sciences,,70,33,18,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Psychological and Behavioural Science,,,1840,456,273,0,dept
+2021/22,Taught Postgraduate [MSc/MA],Psychological and Behavioural Science,Executive MSc in Behavioural Science,,115,68,48,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Psychological and Behavioural Science,MSc in Behavioural Science,,547,113,69,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Psychological and Behavioural Science,MSc in Organisational and Social Psychology,,413,90,57,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Psychological and Behavioural Science,MSc in Psychology of Economic Life,,320,47,32,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Psychological and Behavioural Science,MSc in Social and Cultural Psychology,,218,85,36,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Psychological and Behavioural Science,MSc in Social and Public Communication,,227,53,31,0,prog
+2021/22,Taught Postgraduate [MSc/MA],School of Public Policy,,,1284,672,260,0,dept
+2021/22,Taught Postgraduate [MSc/MA],School of Public Policy,Executive Master of Public Administration,,59,47,32,0,prog
+2021/22,Taught Postgraduate [MSc/MA],School of Public Policy,Executive Master of Public Policy,,29,29,27,0,prog
+2021/22,Taught Postgraduate [MSc/MA],School of Public Policy,Executive MSc in Cities,,64,61,24,0,prog
+2021/22,Taught Postgraduate [MSc/MA],School of Public Policy,Master of Public Administration,,538,259,87,0,prog
+2021/22,Taught Postgraduate [MSc/MA],School of Public Policy,Master of Public Administration (LSE-Toronto),,38,0,0,1,prog
+2021/22,Taught Postgraduate [MSc/MA],School of Public Policy,Master of Public Policy,,556,270,88,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Social Policy,,,1159,458,214,0,dept
+2021/22,Taught Postgraduate [MSc/MA],Social Policy,MSc in Criminal Justice Policy,,134,56,22,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Social Policy,MSc in Int Social and Public Policy (with Fudan),,78,31,19,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Social Policy,MSc in International Social & Public Policy (Dev),,206,85,39,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Social Policy,MSc in International Social & Public Policy (Mig),,44,22,0,1,prog
+2021/22,Taught Postgraduate [MSc/MA],Social Policy,MSc in International Social & Public Policy (NGOs),,68,22,0,1,prog
+2021/22,Taught Postgraduate [MSc/MA],Social Policy,MSc in International Social & Public Policy (Rsh.),,87,42,19,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Social Policy,MSc in International Social and Public Policy,,542,200,98,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Sociology,,,1611,511,257,0,dept
+2021/22,Taught Postgraduate [MSc/MA],Sociology,MSc in City Design and Social Science,,134,69,20,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Sociology,MSc in Culture and Society,,238,48,25,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Sociology,MSc in Economy and Society,,185,32,22,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Sociology,MSc in Human Rights,,281,103,49,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Sociology,MSc in Human Rights and Politics,,260,93,57,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Sociology,MSc in Inequalities and Social Science,,181,51,29,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Sociology,MSc in Political Sociology,,151,47,23,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Sociology,MSc in Sociology,,181,68,32,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Statistics,,,2071,260,104,0,dept
+2021/22,Taught Postgraduate [MSc/MA],Statistics,Double Master's in Financial Statistics & Chi Econ,,39,14,0,1,prog
+2021/22,Taught Postgraduate [MSc/MA],Statistics,MSc in Data Science,,741,73,26,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Statistics,MSc in Quantitative Methods for Risk Management,,472,69,33,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Statistics,MSc in Statistics,,335,22,0,1,prog
+2021/22,Taught Postgraduate [MSc/MA],Statistics,MSc in Statistics (Financial Statistics),,326,53,26,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Statistics,MSc in Statistics (Financial Statistics)(Research),,36,0,0,1,prog
+2021/22,Taught Postgraduate [MSc/MA],Statistics,MSc in Statistics (Research),,84,16,0,1,prog
+2021/22,Taught Postgraduate [MSc/MA],Statistics,MSc in Statistics (Social Statistics),,26,0,0,1,prog
+2021/22,Taught Postgraduate [MSc/MA],Statistics,MSc in Statistics (Social Statistics) (Research),,12,0,0,1,prog
+2021/22,Taught Postgraduate [MSc/MA],TRIUM MBA,,,88,42,40,0,dept
+2021/22,Taught Postgraduate [MSc/MA],TRIUM MBA,MBA (Global Executive Programme),,88,42,40,0,prog
+2021/22,Taught Postgraduate [MSc/MA],Undefined Department,,,161,0,0,1,dept
+2021/22,Taught Postgraduate [MSc/MA],Undefined Department,MSc in Inequalities and Social Science,,161,0,0,1,prog
+2021/22,Taught Postgraduate [Intercollegiate],,,,86,82,0,1,level
+2021/22,Taught Postgraduate [Intercollegiate],Health Policy,,,86,82,0,1,dept
+2021/22,Taught Postgraduate [Intercollegiate],Health Policy,"MSc in Health Policy, Planning and Financing",,86,82,0,1,prog
+2021/22,Taught Postgraduate [Diploma],,,,113,42,28,0,level
+2021/22,Taught Postgraduate [Diploma],Accounting,,,113,42,28,0,dept
+2021/22,Taught Postgraduate [Diploma],Accounting,Diploma in Accounting and Finance,,113,42,28,0,prog
+2021/22,Research Postgraduate [Other],,,,70,54,0,1,level
+2021/22,Research Postgraduate [Other],Accounting,,,0,0,0,1,dept
+2021/22,Research Postgraduate [Other],Accounting,Research Exchange in Dept of Accounting,,0,0,0,1,prog
+2021/22,Research Postgraduate [Other],Accounting,Visiting Research Student in Accounting,,0,0,0,1,prog
+2021/22,Research Postgraduate [Other],Anthropology,,,0,0,0,1,dept
+2021/22,Research Postgraduate [Other],Anthropology,Visiting Research Student in Dept of Anthropology,,0,0,0,1,prog
+2021/22,Research Postgraduate [Other],Data Science Institute,,,0,0,0,1,dept
+2021/22,Research Postgraduate [Other],Data Science Institute,Visiting Research Student in Data Science Inst.,,0,0,0,1,prog
+2021/22,Research Postgraduate [Other],Economic History,,,0,0,0,1,dept
+2021/22,Research Postgraduate [Other],Economic History,Visiting Research Student in Dept of Econ History,,0,0,0,1,prog
+2021/22,Research Postgraduate [Other],Economics,,,11,10,0,1,dept
+2021/22,Research Postgraduate [Other],Economics,Research Exchange in Dept of Economics,,0,0,0,1,prog
+2021/22,Research Postgraduate [Other],Economics,Visiting Research Student in Dept of Economics,,0,0,0,1,prog
+2021/22,Research Postgraduate [Other],European Institute,,,0,0,0,1,dept
+2021/22,Research Postgraduate [Other],European Institute,Erasmus Exchange,,0,0,0,1,prog
+2021/22,Research Postgraduate [Other],European Institute,Visiting Research Student in the European Inst.,,0,0,0,1,prog
+2021/22,Research Postgraduate [Other],Geography & Environment,,,10,0,0,1,dept
+2021/22,Research Postgraduate [Other],Geography & Environment,Visiting Research Student in Economic Geography,,0,0,0,1,prog
+2021/22,Research Postgraduate [Other],Geography & Environment,Visiting Research Student in Environ Policy & Dev,,0,0,0,1,prog
+2021/22,Research Postgraduate [Other],Geography & Environment,Visiting Research Student in Environmental Econ,,0,0,0,1,prog
+2021/22,Research Postgraduate [Other],Geography & Environment,Visiting Research Student in Human Geo & Urban Stu,,0,0,0,1,prog
+2021/22,Research Postgraduate [Other],Geography & Environment,Visiting Research Student in Regional Planning,,0,0,0,1,prog
+2021/22,Research Postgraduate [Other],Government,,,0,0,0,1,dept
+2021/22,Research Postgraduate [Other],Government,Visiting Research Student in Dept of Government,,0,0,0,1,prog
+2021/22,Research Postgraduate [Other],Health Policy,,,0,0,0,1,dept
+2021/22,Research Postgraduate [Other],Health Policy,Visiting Research Student in Dept of Health Policy,,0,0,0,1,prog
+2021/22,Research Postgraduate [Other],International Development,,,0,0,0,1,dept
+2021/22,Research Postgraduate [Other],International Development,Visiting Research Student in Intl. Development,,0,0,0,1,prog
+2021/22,Research Postgraduate [Other],International History,,,0,0,0,1,dept
+2021/22,Research Postgraduate [Other],International History,Research Exchange in Dept of International History,,0,0,0,1,prog
+2021/22,Research Postgraduate [Other],International Relations,,,0,0,0,1,dept
+2021/22,Research Postgraduate [Other],International Relations,Visiting Research Student in Dept of Int Relations,,0,0,0,1,prog
+2021/22,Research Postgraduate [Other],Law School,,,0,0,0,1,dept
+2021/22,Research Postgraduate [Other],Law School,Visiting Research Student in the Law School,,0,0,0,1,prog
+2021/22,Research Postgraduate [Other],Management,,,0,0,0,1,dept
+2021/22,Research Postgraduate [Other],Management,Visiting Research Student in Dept of Management,,0,0,0,1,prog
+2021/22,Research Postgraduate [Other],Media and Communications,,,0,0,0,1,dept
+2021/22,Research Postgraduate [Other],Media and Communications,Visiting Research Student in Media and Communicati,,0,0,0,1,prog
+2021/22,Research Postgraduate [Other],Methodology,,,0,0,0,1,dept
+2021/22,Research Postgraduate [Other],Methodology,Visiting Research Student in Soc. Research Methods,,0,0,0,1,prog
+2021/22,Research Postgraduate [Other],"Philosophy, Logic & Scientific Method",,,0,0,0,1,dept
+2021/22,Research Postgraduate [Other],"Philosophy, Logic & Scientific Method",Visiting Research Student in Dept of Philosophy,,0,0,0,1,prog
+2021/22,Research Postgraduate [Other],Psychological and Behavioural Science,,,0,0,0,1,dept
+2021/22,Research Postgraduate [Other],Psychological and Behavioural Science,Visiting Research Student in Dept of Psychological,,0,0,0,1,prog
+2021/22,Research Postgraduate [Other],Social Policy,,,0,0,0,1,dept
+2021/22,Research Postgraduate [Other],Social Policy,Visiting Research Student in Dept of Social Policy,,0,0,0,1,prog
+2021/22,Research Postgraduate [Other],Statistics,,,0,0,0,1,dept
+2021/22,Research Postgraduate [Other],Statistics,Visiting Research Student in Dept of Statistics,,0,0,0,1,prog
+2021/22,Research Postgraduate [MPhil/PhD],,,,1707,243,123,0,level
+2021/22,Research Postgraduate [MPhil/PhD],Economic History,,,49,11,0,1,dept
+2021/22,Research Postgraduate [MPhil/PhD],Economic History,MPhil/ PhD in Economic History,,49,11,0,1,prog
+2021/22,Research Postgraduate [MPhil/PhD],European Institute,,,41,0,0,1,dept
+2021/22,Research Postgraduate [MPhil/PhD],European Institute,MPhil/ PhD in European Studies,,41,0,0,1,prog
+2021/22,Research Postgraduate [MPhil/PhD],Gender Studies,,,79,0,0,1,dept
+2021/22,Research Postgraduate [MPhil/PhD],Gender Studies,MPhil/ PhD in Gender,,79,0,0,1,prog
+2021/22,Research Postgraduate [MPhil/PhD],Geography & Environment,,,227,30,12,0,dept
+2021/22,Research Postgraduate [MPhil/PhD],Geography & Environment,MPhil/ PhD in Economic Geography,,40,12,0,1,prog
+2021/22,Research Postgraduate [MPhil/PhD],Geography & Environment,MPhil/ PhD in Environmental Economics,,67,0,0,1,prog
+2021/22,Research Postgraduate [MPhil/PhD],Geography & Environment,MPhil/ PhD in Environmental Policy and Development,,51,0,0,1,prog
+2021/22,Research Postgraduate [MPhil/PhD],Geography & Environment,MPhil/ PhD in Human Geography and Urban Studies,,42,0,0,1,prog
+2021/22,Research Postgraduate [MPhil/PhD],Geography & Environment,MPhil/ PhD in Regional and Urban Planning,,27,0,0,1,prog
+2021/22,Research Postgraduate [MPhil/PhD],Health Policy,,,74,0,0,1,dept
+2021/22,Research Postgraduate [MPhil/PhD],Health Policy,MPhil/PhD in Health Policy and Health Economics,,74,0,0,1,prog
+2021/22,Research Postgraduate [MPhil/PhD],International History,,,65,24,11,0,dept
+2021/22,Research Postgraduate [MPhil/PhD],International History,MPhil/ PhD in International History,,65,24,11,0,prog
+2021/22,Research Postgraduate [MPhil/PhD],International Relations,,,227,24,10,0,dept
+2021/22,Research Postgraduate [MPhil/PhD],International Relations,MPhil/ PhD in International Relations,,227,24,10,0,prog
+2021/22,Research Postgraduate [MPhil/PhD],Law School,,,213,15,0,1,dept
+2021/22,Research Postgraduate [MPhil/PhD],Law School,MPhil/ PhD in Law,,213,15,0,1,prog
+2021/22,Research Postgraduate [MPhil/PhD],Management,,,33,0,0,1,dept
+2021/22,Research Postgraduate [MPhil/PhD],Management,MPhil/ PhD in Management: Information Sys & Innov.,,33,0,0,1,prog
+2021/22,Research Postgraduate [MPhil/PhD],Mathematics,,,47,13,0,1,dept
+2021/22,Research Postgraduate [MPhil/PhD],Mathematics,MPhil/ PhD in Mathematics,,47,13,0,1,prog
+2021/22,Research Postgraduate [MPhil/PhD],Media and Communications,,,193,32,10,0,dept
+2021/22,Research Postgraduate [MPhil/PhD],Media and Communications,"MPhil/ PhD in Data, Networks and Society",,51,0,0,1,prog
+2021/22,Research Postgraduate [MPhil/PhD],Media and Communications,MPhil/ PhD in Media and Communications,,142,27,0,1,prog
+2021/22,Research Postgraduate [MPhil/PhD],Methodology,,,42,11,0,1,dept
+2021/22,Research Postgraduate [MPhil/PhD],Methodology,MPhil/ PhD in Social Research Methods,,29,0,0,1,prog
+2021/22,Research Postgraduate [MPhil/PhD],Methodology,MPhil/PhD in Demography (Social/Formal),,13,0,0,1,prog
+2021/22,Research Postgraduate [MPhil/PhD],"Philosophy, Logic & Scientific Method",,,65,12,0,1,dept
+2021/22,Research Postgraduate [MPhil/PhD],"Philosophy, Logic & Scientific Method",MPhil/ PhD in Philosophy,,65,12,0,1,prog
+2021/22,Research Postgraduate [MPhil/PhD],Psychological and Behavioural Science,,,49,22,14,0,dept
+2021/22,Research Postgraduate [MPhil/PhD],Psychological and Behavioural Science,MPhil/ PhD in Psychological & Behavioural Science,,49,22,14,0,prog
+2021/22,Research Postgraduate [MPhil/PhD],Social Policy,,,110,0,0,1,dept
+2021/22,Research Postgraduate [MPhil/PhD],Social Policy,MPhil/ PhD in Social Policy,,110,0,0,1,prog
+2021/22,Research Postgraduate [MPhil/PhD],Sociology,,,141,12,0,1,dept
+2021/22,Research Postgraduate [MPhil/PhD],Sociology,MPhil/ PhD in Sociology,,102,12,0,1,prog
+2021/22,Research Postgraduate [MPhil/PhD],Sociology,MPhil/PhD Cities Programme,,39,0,0,1,prog
+2021/22,Research Postgraduate [MPhil/PhD],Statistics,,,52,13,0,1,dept
+2021/22,Research Postgraduate [MPhil/PhD],Statistics,MPhil/ PhD in Statistics,,52,13,0,1,prog
+2021/22,Other,,,,264,0,10,1,level
+2021/22,Other,Extended Education: Online Programmes,,,0,0,0,1,dept
+2021/22,Other,Extended Education: Online Programmes,Achieving Leadership Excellence,,0,0,0,1,prog
+2021/22,Other,Extended Education: Online Programmes,Behavioural Economics and the Modern Economy,,0,0,0,1,prog
+2021/22,Other,Extended Education: Online Programmes,"Cities: Governance, Planning and Design",,0,0,0,1,prog
+2021/22,Other,Extended Education: Online Programmes,Climate Change: Economics and Governance,,0,0,0,1,prog
+2021/22,Other,Extended Education: Online Programmes,Corporate Finance and Strategy,,0,0,0,1,prog
+2021/22,Other,Extended Education: Online Programmes,Data Science for Executives,,0,0,0,1,prog
+2021/22,Other,Extended Education: Online Programmes,Effective Asset Management,,0,0,0,1,prog
+2021/22,Other,Extended Education: Online Programmes,Entrepreneurship and Innovation in the Age of Chan,,0,0,0,1,prog
+2021/22,Other,Extended Education: Online Programmes,Finance for Executives,,0,0,0,1,prog
+2021/22,Other,Extended Education: Online Programmes,Global Macroeconomic Challenges,,0,0,0,1,prog
+2021/22,Other,Extended Education: Online Programmes,Leading Risk in Organisations,,0,0,0,1,prog
+2021/22,Other,Extended Education: Online Programmes,Market Access Academy,,0,0,0,1,prog
+2021/22,Other,Extended Education: Online Programmes,Negotiation,,0,0,0,1,prog
+2021/22,Other,Extended Education: Online Programmes,Purpose and Profit: The Essentials of Social Busin,,0,0,0,1,prog
+2021/22,Other,Extended Education: Online Programmes,Regulation,,0,0,0,1,prog
+2021/22,Other,Extended Education: Online Programmes,Strategic Decision Making for Management,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,,,0,0,0,1,dept
+2021/22,Other,Summer School Short Courses,Advanced Corporate Finance,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Advanced Econometrics,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Advanced Negotiation and Mediation,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Alternative Investments,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,America as a Global Power: FDR to Biden,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Analysis and Management of Financial Risk,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Applied Econometrics and Big Data,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,"Bargaining and Negotiation: Interests, Information",,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Business Analysis and Valuation,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Business Strategy in International and Emerging Ma,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,"Capitalism, Democracy and Inequality: The Crisis o",,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Commercial Law,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Competition Law and Policy: Contemporary Challenge,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Computational Methods in Financial Mathematics,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Consumer Behaviour: Behavioural Fundamentals,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Corporate and Organisational Strategy,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Corporate Finance Law,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Cyberlaw,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Development Economics,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Development in the International Political Economy,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Economics of European Integration,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,English for Business,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Entrepreneurial Finance,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Environmental Economics and Sustainable Developmen,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,European Union Law,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Finance,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Financial Markets and Portfolio Management,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Financial Markets and the Global Economy: the Hist,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Financial Statement Analysis for Investment Bankin,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,"Fixed Income Securities, Debt Markets and the Macr",,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Foundations of Psychological Science,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,"Global Communications, Citizens and Cultural Polit",,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,"Global Health: Science, Politics and Development",,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Great Thinkers and Pivotal Leaders,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Innovation Management,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Intermediate Macroeconomics,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Intermediate Microeconomics,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,International Commercial Litigation and Arbitratio,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,International Economics,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,International Financial Law,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,International Journalism and Society - The Role of,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,International Law: Contemporary Issues,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,"International Migration, Social Conflict and Publi",,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,International Political Economy: States and Market,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Introduction to Behavioural Economics,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Introduction to Corporate Law and Governance,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Introduction to Data Science and Machine Learning,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Introduction to Econometrics,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Introduction to International Human Rights,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Introduction to Statistics: Understanding the Worl,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Introductory Macroeconomics,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Introductory Microeconomics,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Leadership in Organisations,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Machine Learning in Practice,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Management Analytics in the Age of Big Data,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Management and Economics of Digital Innovation,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Management of Organisations,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Managerial Accounting and Financial Control,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Marketing,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Power Shift: The Decline of the West and the Crisi,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,"Power, Status and Conflict in Organisations",,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Principles of Accounting,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Probability and Statistics for Economics and Econo,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Public Finance,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Public Policy Analysis,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Qualitative Research Methods,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Real Analysis,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Real Estate Economics and Finance,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Strategic Management,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,"Tax, Justice and Society",,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,The Middle East: Power and Ideology,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,The Political Economy of Public Policy,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,The Science and Art of Decision Making,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,The Wealth (and Poverty) of Nations: Global Econom,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,Understanding Foreign Policy: the Diplomacy of War,,0,0,0,1,prog
+2021/22,Other,Summer School Short Courses,"War, Power, and Morality: Political Theory and Int",,0,0,0,1,prog
+2021/22,Other,Undefined Department,,,264,0,10,1,dept
+2021/22,Other,Undefined Department,Atlantic Fellows,,264,0,10,1,prog
+2021/22,Grand Total,,,,74068,15678,7623,0,level

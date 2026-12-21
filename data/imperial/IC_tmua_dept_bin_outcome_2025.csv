@@ -1,0 +1,86 @@
+﻿department,tmua_bin,outcome,applications
+Aeronautics,0,Successful in achieving an offer,345
+Aeronautics,0,Unsuccessful - Interviewed,174
+Aeronautics,0,Unsuccessful - Not Interviewed,1180
+Business School,1.2,Successful in achieving an offer,9
+Business School,1.2,Unsuccessful - Interviewed,12
+Business School,1.2,Unsuccessful - Not Interviewed,177
+Business School,2.4,Successful in achieving an offer,23
+Business School,2.4,Unsuccessful - Interviewed,32
+Business School,2.4,Unsuccessful - Not Interviewed,263
+Business School,3.5999999999999996,Successful in achieving an offer,105
+Business School,3.5999999999999996,Unsuccessful - Interviewed,63
+Business School,3.5999999999999996,Unsuccessful - Not Interviewed,226
+Business School,4.8,Successful in achieving an offer,89
+Business School,4.8,Unsuccessful - Interviewed,74
+Business School,4.8,Unsuccessful - Not Interviewed,89
+Business School,6,Successful in achieving an offer,57
+Business School,6,Unsuccessful - Interviewed,29
+Business School,6,Unsuccessful - Not Interviewed,3
+Business School,7.1999999999999993,Successful in achieving an offer,27
+Business School,7.1999999999999993,Unsuccessful - Interviewed,13
+Business School,7.1999999999999993,Unsuccessful - Not Interviewed,2
+Business School,8.4,Successful in achieving an offer,14
+Business School,8.4,Unsuccessful - Interviewed,7
+Business School,8.4,Unsuccessful - Not Interviewed,1
+Business School,,Successful in achieving an offer,58
+Business School,,Unsuccessful - Interviewed,2
+Business School,,Unsuccessful - Not Interviewed,902
+Chemical Engineering,0,Successful in achieving an offer,425
+Chemical Engineering,0,Unsuccessful - Interviewed,89
+Chemical Engineering,0,Unsuccessful - Not Interviewed,462
+Civil and Environmental Engineering,0,Successful in achieving an offer,287
+Civil and Environmental Engineering,0,Unsuccessful - Not Interviewed,208
+Computing,3.5999999999999996,Successful in achieving an offer,38
+Computing,3.5999999999999996,Unsuccessful - Not Interviewed,701
+Computing,4.8,Successful in achieving an offer,213
+Computing,4.8,Unsuccessful - Not Interviewed,338
+Computing,6,Successful in achieving an offer,145
+Computing,6,Unsuccessful - Not Interviewed,57
+Computing,7.1999999999999993,Successful in achieving an offer,56
+Computing,7.1999999999999993,Unsuccessful - Not Interviewed,8
+Computing,8.4,Successful in achieving an offer,40
+Computing,8.4,Unsuccessful - Not Interviewed,1
+Computing,,1.2,269
+Computing,,2.4,568
+Computing,,Successful in achieving an offer,91
+Computing,,Unsuccessful - Not Interviewed,783
+Design Engineering,0,Successful in achieving an offer,196
+Design Engineering,0,Unsuccessful - Interviewed,110
+Design Engineering,0,Unsuccessful - Not Interviewed,494
+Electrical and Electronic Engineering,0,Successful in achieving an offer,455
+Electrical and Electronic Engineering,0,Unsuccessful - Interviewed,128
+Electrical and Electronic Engineering,0,Unsuccessful - Not Interviewed,1149
+Joint Maths and Computing (JMC),3.5999999999999996,Successful in achieving an offer,1
+Joint Maths and Computing (JMC),3.5999999999999996,Unsuccessful - Not Interviewed,198
+Joint Maths and Computing (JMC),4.8,Successful in achieving an offer,13
+Joint Maths and Computing (JMC),4.8,Unsuccessful - Not Interviewed,189
+Joint Maths and Computing (JMC),6,Successful in achieving an offer,41
+Joint Maths and Computing (JMC),6,Unsuccessful - Not Interviewed,70
+Joint Maths and Computing (JMC),7.1999999999999993,Successful in achieving an offer,38
+Joint Maths and Computing (JMC),7.1999999999999993,Unsuccessful - Not Interviewed,23
+Joint Maths and Computing (JMC),8.4,Successful in achieving an offer,47
+Joint Maths and Computing (JMC),8.4,Unsuccessful - Not Interviewed,13
+Joint Maths and Computing (JMC),,1.2,38
+Joint Maths and Computing (JMC),,2.4,112
+Joint Maths and Computing (JMC),,Successful in achieving an offer,14
+Joint Maths and Computing (JMC),,Unsuccessful - Not Interviewed,262
+Mathematics,3.5999999999999996,Successful in achieving an offer,5
+Mathematics,3.5999999999999996,Unsuccessful - Not Interviewed,754
+Mathematics,4.8,Successful in achieving an offer,79
+Mathematics,4.8,Unsuccessful - Not Interviewed,769
+Mathematics,6,Successful in achieving an offer,147
+Mathematics,6,Unsuccessful - Not Interviewed,347
+Mathematics,7.1999999999999993,Successful in achieving an offer,181
+Mathematics,7.1999999999999993,Unsuccessful - Not Interviewed,95
+Mathematics,8.4,Successful in achieving an offer,273
+Mathematics,8.4,Unsuccessful - Not Interviewed,34
+Mathematics,,1.2,128
+Mathematics,,2.4,383
+Mathematics,,Successful in achieving an offer,90
+Mathematics,,Unsuccessful - Not Interviewed,671
+Mechanical Engineering,0,Successful in achieving an offer,450
+Mechanical Engineering,0,Unsuccessful - Interviewed,228
+Mechanical Engineering,0,Unsuccessful - Not Interviewed,2030
+Physics,0,Successful in achieving an offer,744
+Physics,0,Unsuccessful - Not Interviewed,1262

@@ -1,0 +1,114 @@
+﻿school,Year,Qualification group,Main scheme applicants,Main scheme applications,Main scheme offers,offer_rate,Accepted applicants
+LSE,2016,A level Only (With extended project),990,1010,430,0.423,170
+LSE,2017,A level Only (With extended project),1015,1035,430,0.417,175
+LSE,2018,A level Only (With extended project),1060,1090,465,0.427,155
+LSE,2019,A level Only (With extended project),1225,1250,565,0.452,155
+LSE,2020,A level Only (With extended project),1265,1305,595,0.457,205
+LSE,2021,A level Only (With extended project),1595,1660,445,0.269,210
+LSE,2022,A level Only (With extended project),2020,2070,660,0.318,295
+LSE,2023,A level Only (With extended project),1990,2060,550,0.266,195
+LSE,2024,A level Only (With extended project),2155,2225,645,0.29,245
+LSE,2025,A level Only (With extended project),2305,2380,510,0.215,200
+LSE,2016,A level Only (Without extended project),3890,4025,1320,0.328,495
+LSE,2017,A level Only (Without extended project),4055,4210,1445,0.343,575
+LSE,2018,A level Only (Without extended project),4150,4315,1555,0.36,550
+LSE,2019,A level Only (Without extended project),4440,4610,1685,0.366,510
+LSE,2020,A level Only (Without extended project),4585,4785,1760,0.368,640
+LSE,2021,A level Only (Without extended project),5440,5675,1250,0.221,625
+LSE,2022,A level Only (Without extended project),5985,6225,1630,0.262,725
+LSE,2023,A level Only (Without extended project),6665,6930,1465,0.212,620
+LSE,2024,A level Only (Without extended project),7445,7715,1620,0.21,675
+LSE,2025,A level Only (Without extended project),8165,8455,1490,0.176,665
+LSE,2016,BTEC Only,60,60,0,,0
+LSE,2017,BTEC Only,75,75,0,,0
+LSE,2018,BTEC Only,70,75,0,,0
+LSE,2019,BTEC Only,80,80,0,,0
+LSE,2020,BTEC Only,90,90,0,,0
+LSE,2021,BTEC Only,85,85,0,,0
+LSE,2022,BTEC Only,75,75,0,,0
+LSE,2023,BTEC Only,65,65,0,,0
+LSE,2024,BTEC Only,75,75,0,,0
+LSE,2025,BTEC Only,85,90,0,,0
+LSE,2016,A level & BTEC,115,115,15,0.147,10
+LSE,2017,A level & BTEC,80,85,15,0.169,5
+LSE,2018,A level & BTEC,70,75,5,,0
+LSE,2019,A level & BTEC,100,105,10,,0
+LSE,2020,A level & BTEC,105,105,20,0.21,10
+LSE,2021,A level & BTEC,115,120,10,0.083,5
+LSE,2022,A level & BTEC,120,125,15,0.126,5
+LSE,2023,A level & BTEC,120,120,10,0.082,5
+LSE,2024,A level & BTEC,115,120,5,,5
+LSE,2025,A level & BTEC,105,105,5,,0
+LSE,2016,SQA Only,75,80,20,0.282,5
+LSE,2017,SQA Only,85,85,15,0.176,5
+LSE,2018,SQA Only,60,60,5,,0
+LSE,2019,SQA Only,65,65,20,0.297,10
+LSE,2020,SQA Only,80,80,25,0.317,10
+LSE,2021,SQA Only,100,105,25,0.231,10
+LSE,2022,SQA Only,105,105,20,0.212,10
+LSE,2023,SQA Only,105,105,15,0.125,5
+LSE,2024,SQA Only,95,95,10,0.105,5
+LSE,2025,SQA Only,115,120,15,0.119,5
+LSE,2016,IB Only,220,225,90,0.403,30
+LSE,2017,IB Only,210,220,85,0.386,30
+LSE,2018,IB Only,205,215,70,0.324,25
+LSE,2019,IB Only,215,225,80,0.357,25
+LSE,2020,IB Only,260,265,110,0.409,45
+LSE,2021,IB Only,265,280,70,0.241,30
+LSE,2022,IB Only,325,345,100,0.295,45
+LSE,2023,IB Only,270,285,55,0.192,25
+LSE,2024,IB Only,340,370,105,0.279,35
+LSE,2025,IB Only,365,380,75,0.201,25
+LSE,2016,A level & WB/ASBW,60,60,15,0.242,5
+LSE,2017,A level & WB/ASBW,40,45,25,0.558,10
+LSE,2018,A level & WB/ASBW,45,45,25,0.5740000000000001,10
+LSE,2019,A level & WB/ASBW,45,45,20,0.455,5
+LSE,2020,A level & WB/ASBW,50,50,30,0.5710000000000001,15
+LSE,2021,A level & WB/ASBW,60,60,15,0.241,10
+LSE,2022,A level & WB/ASBW,80,85,35,0.393,10
+LSE,2023,A level & WB/ASBW,80,80,15,0.195,5
+LSE,2024,A level & WB/ASBW,90,90,15,0.174,10
+LSE,2025,A level & WB/ASBW,85,90,15,0.174,5
+LSE,2022,Cambridge Technicals only,5,5,0,,0
+LSE,2023,Cambridge Technicals only,5,5,0,,0
+LSE,2025,Cambridge Technicals only,5,5,0,,0
+LSE,2016,Access to HE only,80,85,0,,0
+LSE,2017,Access to HE only,85,90,0,,0
+LSE,2018,Access to HE only,85,85,0,,0
+LSE,2019,Access to HE only,70,70,0,,0
+LSE,2020,Access to HE only,65,65,5,,0
+LSE,2021,Access to HE only,70,75,5,,0
+LSE,2022,Access to HE only,55,55,5,,0
+LSE,2023,Access to HE only,55,55,0,,0
+LSE,2024,Access to HE only,55,55,0,,0
+LSE,2025,Access to HE only,60,65,5,,0
+LSE,2016,A level & Cambridge Technicals,10,10,0,,0
+LSE,2017,A level & Cambridge Technicals,5,5,0,,0
+LSE,2018,A level & Cambridge Technicals,15,15,0,,0
+LSE,2019,A level & Cambridge Technicals,20,20,5,,0
+LSE,2020,A level & Cambridge Technicals,30,30,5,,0
+LSE,2021,A level & Cambridge Technicals,30,30,5,,0
+LSE,2022,A level & Cambridge Technicals,30,35,5,,0
+LSE,2023,A level & Cambridge Technicals,45,45,0,,0
+LSE,2024,A level & Cambridge Technicals,45,50,5,,0
+LSE,2025,A level & Cambridge Technicals,40,45,0,,0
+LSE,2016,Other,560,580,80,0.141,25
+LSE,2017,Other,610,640,115,0.181,50
+LSE,2018,Other,690,745,155,0.209,45
+LSE,2019,Other,785,825,185,0.223,50
+LSE,2020,Other,705,735,190,0.26,75
+LSE,2021,Other,735,775,115,0.147,55
+LSE,2022,Other,765,820,125,0.15,60
+LSE,2023,Other,730,795,65,0.082,25
+LSE,2024,Other,765,865,40,0.049,15
+LSE,2025,Other,785,860,35,0.042,15
+LSE,2016,All,6065,6255,1980,0.316,745
+LSE,2017,All,6265,6490,2135,0.329,850
+LSE,2018,All,6450,6725,2285,0.34,790
+LSE,2019,All,7045,7295,2570,0.352,765
+LSE,2020,All,7225,7515,2740,0.365,1005
+LSE,2021,All,8490,8865,1940,0.219,940
+LSE,2022,All,9570,9945,2595,0.261,1150
+LSE,2023,All,10125,10550,2180,0.206,880
+LSE,2024,All,11185,11665,2450,0.21,990
+LSE,2025,All,12120,12595,2155,0.171,925

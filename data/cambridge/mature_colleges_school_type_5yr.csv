@@ -1,0 +1,1314 @@
+﻿Apply Year,College,Course,Domicile,SCHOOLTYPE CAT1,SCHOOLTYPE CAT2,Sum(Applications),Sum(Offers),Sum(Acceptances)
+2016,Hughes Hall,"Anglo-Saxon, Norse, & Celtic",Home,Grammar School,Maintained,0,1,1
+2016,Hughes Hall,"Anglo-Saxon, Norse, & Celtic",Home,Other,Other and Overseas,1,1,1
+2016,Hughes Hall,Asian & Middle Eastern Studies,International (non-UK),Other,Other and Overseas,3,0,0
+2016,Hughes Hall,Chemical Engineering & Biotechnology,International (non-UK),Independent School,Independent,1,1,1
+2016,Hughes Hall,Classics (4 years),International (non-UK),Other,Other and Overseas,1,1,1
+2016,Hughes Hall,Computer Science,Home,Further Education,Maintained,2,0,0
+2016,Hughes Hall,Computer Science,Home,Independent School,Independent,0,1,1
+2016,Hughes Hall,Computer Science,Home,Other,Other and Overseas,0,1,1
+2016,Hughes Hall,Computer Science,Home,Tertiary College,Maintained,1,0,0
+2016,Hughes Hall,Computer Science,International (non-UK),Other,Other and Overseas,2,0,0
+2016,Hughes Hall,Economics,Home,Further Education,Maintained,1,0,0
+2016,Hughes Hall,Economics,Home,Other,Other and Overseas,1,0,0
+2016,Hughes Hall,Economics,International (non-UK),Other,Other and Overseas,14,5,4
+2016,Hughes Hall,Education,Home,Further Education,Maintained,1,0,0
+2016,Hughes Hall,Education,Home,Other,Other and Overseas,2,0,0
+2016,Hughes Hall,Education,International (non-UK),Other,Other and Overseas,2,0,0
+2016,Hughes Hall,Engineering,Home,Further Education,Maintained,1,0,0
+2016,Hughes Hall,Engineering,International (non-UK),Further Education,Maintained,1,0,0
+2016,Hughes Hall,Engineering,International (non-UK),Other,Other and Overseas,8,0,0
+2016,Hughes Hall,English,Home,Comprehensive School,Maintained,1,0,0
+2016,Hughes Hall,English,Home,Further Education,Maintained,2,0,0
+2016,Hughes Hall,English,Home,Other,Other and Overseas,1,0,0
+2016,Hughes Hall,English,Home,Tertiary College,Maintained,0,1,0
+2016,Hughes Hall,English,International (non-UK),Other,Other and Overseas,1,0,0
+2016,Hughes Hall,Geography,International (non-UK),Other,Other and Overseas,1,0,0
+2016,Hughes Hall,History,Home,Further Education,Maintained,1,0,0
+2016,Hughes Hall,History,International (non-UK),Other,Other and Overseas,4,1,0
+2016,Hughes Hall,"Human, Social, & Political Sciences",Home,Further Education,Maintained,1,0,0
+2016,Hughes Hall,"Human, Social, & Political Sciences",Home,Other,Other and Overseas,2,1,1
+2016,Hughes Hall,"Human, Social, & Political Sciences",International (non-UK),Other,Other and Overseas,5,3,2
+2016,Hughes Hall,Land Economy,Home,Further Education,Maintained,3,2,2
+2016,Hughes Hall,Land Economy,Home,Independent School,Independent,1,1,1
+2016,Hughes Hall,Land Economy,Home,Other,Other and Overseas,2,0,0
+2016,Hughes Hall,Land Economy,International (non-UK),Independent School,Independent,1,1,1
+2016,Hughes Hall,Land Economy,International (non-UK),Other,Other and Overseas,4,0,0
+2016,Hughes Hall,Law,Home,Independent School,Independent,1,1,1
+2016,Hughes Hall,Law,Home,Other,Other and Overseas,10,7,5
+2016,Hughes Hall,Law,International (non-UK),Other,Other and Overseas,23,8,7
+2016,Hughes Hall,Linguistics,Home,Other,Other and Overseas,1,0,0
+2016,Hughes Hall,Mathematics,Home,Further Education,Maintained,2,0,0
+2016,Hughes Hall,Mathematics,Home,Other,Other and Overseas,3,0,0
+2016,Hughes Hall,Mathematics,Home,Sixth Form College,Maintained,2,0,0
+2016,Hughes Hall,Mathematics,International (non-UK),Other,Other and Overseas,2,2,1
+2016,Hughes Hall,Medicine Graduate Course,Home,Comprehensive School,Maintained,1,0,0
+2016,Hughes Hall,Medicine Graduate Course,Home,Further Education,Maintained,3,0,0
+2016,Hughes Hall,Medicine Graduate Course,Home,Other,Other and Overseas,81,5,5
+2016,Hughes Hall,Medicine Graduate Course,International (non-UK),Independent School,Independent,1,0,0
+2016,Hughes Hall,Medicine Graduate Course,International (non-UK),Other,Other and Overseas,34,2,3
+2016,Hughes Hall,Music,Home,Other,Other and Overseas,1,0,0
+2016,Hughes Hall,Natural Sciences,Home,Further Education,Maintained,4,2,0
+2016,Hughes Hall,Natural Sciences,Home,Other,Other and Overseas,3,2,1
+2016,Hughes Hall,Natural Sciences,Home,Sixth Form College,Maintained,1,0,0
+2016,Hughes Hall,Natural Sciences,Home,Tertiary College,Maintained,0,1,1
+2016,Hughes Hall,Natural Sciences,International (non-UK),Independent School,Independent,1,0,0
+2016,Hughes Hall,Natural Sciences,International (non-UK),Other,Other and Overseas,1,0,0
+2016,Hughes Hall,Psychological & Behavioural Sciences,Home,Comprehensive School,Maintained,1,0,0
+2016,Hughes Hall,Psychological & Behavioural Sciences,Home,Further Education,Maintained,5,1,1
+2016,Hughes Hall,Psychological & Behavioural Sciences,Home,Other,Other and Overseas,3,0,0
+2016,Hughes Hall,Psychological & Behavioural Sciences,International (non-UK),Other,Other and Overseas,2,1,1
+2016,Hughes Hall,"Theology, Religion & Philosophy of Religion",Home,Independent School,Independent,0,1,0
+2016,Hughes Hall,"Theology, Religion & Philosophy of Religion",International (non-UK),Other,Other and Overseas,1,0,0
+2016,Lucy Cavendish,"Anglo-Saxon, Norse, & Celtic",Home,Further Education,Maintained,2,0,0
+2016,Lucy Cavendish,"Anglo-Saxon, Norse, & Celtic",Home,Other,Other and Overseas,1,1,1
+2016,Lucy Cavendish,Architecture,Home,Comprehensive School,Maintained,1,0,0
+2016,Lucy Cavendish,Architecture,International (non-UK),Other,Other and Overseas,1,0,0
+2016,Lucy Cavendish,Asian & Middle Eastern Studies,Home,Other,Other and Overseas,2,0,0
+2016,Lucy Cavendish,Asian & Middle Eastern Studies,International (non-UK),Other,Other and Overseas,2,0,0
+2016,Lucy Cavendish,Chemical Engineering & Biotechnology,International (non-UK),Other,Other and Overseas,1,0,0
+2016,Lucy Cavendish,Classics,International (non-UK),Other,Other and Overseas,1,0,0
+2016,Lucy Cavendish,Economics,Home,Other,Other and Overseas,1,0,0
+2016,Lucy Cavendish,Economics,International (non-UK),Other,Other and Overseas,3,0,0
+2016,Lucy Cavendish,Education,Home,Other,Other and Overseas,1,0,0
+2016,Lucy Cavendish,Engineering,International (non-UK),Other,Other and Overseas,3,0,0
+2016,Lucy Cavendish,English,Home,Further Education,Maintained,2,1,1
+2016,Lucy Cavendish,English,Home,Independent School,Independent,1,0,0
+2016,Lucy Cavendish,English,Home,Other,Other and Overseas,2,0,0
+2016,Lucy Cavendish,English,International (non-UK),Other,Other and Overseas,2,2,2
+2016,Lucy Cavendish,Geography,Home,Further Education,Maintained,1,0,0
+2016,Lucy Cavendish,Geography,International (non-UK),Other,Other and Overseas,1,0,0
+2016,Lucy Cavendish,History,Home,Further Education,Maintained,1,0,0
+2016,Lucy Cavendish,History,International (non-UK),Other,Other and Overseas,2,1,1
+2016,Lucy Cavendish,History of Art,Home,Further Education,Maintained,1,1,1
+2016,Lucy Cavendish,"Human, Social, & Political Sciences",Home,Comprehensive School,Maintained,1,0,0
+2016,Lucy Cavendish,"Human, Social, & Political Sciences",Home,Further Education,Maintained,6,0,0
+2016,Lucy Cavendish,"Human, Social, & Political Sciences",Home,Independent School,Independent,1,1,1
+2016,Lucy Cavendish,"Human, Social, & Political Sciences",Home,Other,Other and Overseas,3,1,0
+2016,Lucy Cavendish,"Human, Social, & Political Sciences",International (non-UK),Other,Other and Overseas,6,5,4
+2016,Lucy Cavendish,Land Economy,Home,Comprehensive School,Maintained,0,1,0
+2016,Lucy Cavendish,Land Economy,Home,Further Education,Maintained,1,0,0
+2016,Lucy Cavendish,Land Economy,International (non-UK),Other,Other and Overseas,0,2,2
+2016,Lucy Cavendish,Law,Home,Further Education,Maintained,2,0,0
+2016,Lucy Cavendish,Law,Home,Other,Other and Overseas,3,0,1
+2016,Lucy Cavendish,Law,International (non-UK),Other,Other and Overseas,13,5,5
+2016,Lucy Cavendish,Mathematics,Home,Other,Other and Overseas,1,0,0
+2016,Lucy Cavendish,Mathematics,International (non-UK),Other,Other and Overseas,2,0,0
+2016,Lucy Cavendish,Medicine,Home,Other,Other and Overseas,4,0,0
+2016,Lucy Cavendish,Medicine,Home,Sixth Form College,Maintained,1,0,0
+2016,Lucy Cavendish,Medicine,International (non-UK),Other,Other and Overseas,9,1,0
+2016,Lucy Cavendish,Medicine Graduate Course,Home,Further Education,Maintained,4,0,0
+2016,Lucy Cavendish,Medicine Graduate Course,Home,Grammar School,Maintained,1,0,0
+2016,Lucy Cavendish,Medicine Graduate Course,Home,Independent School,Independent,4,1,1
+2016,Lucy Cavendish,Medicine Graduate Course,Home,Other,Other and Overseas,77,9,6
+2016,Lucy Cavendish,Medicine Graduate Course,Home,Sixth Form College,Maintained,1,0,0
+2016,Lucy Cavendish,Medicine Graduate Course,Home,Tertiary College,Maintained,1,0,0
+2016,Lucy Cavendish,Medicine Graduate Course,International (non-UK),Other,Other and Overseas,28,1,0
+2016,Lucy Cavendish,Modern & Medieval Languages,Home,Independent School,Independent,1,0,0
+2016,Lucy Cavendish,Natural Sciences,Home,Further Education,Maintained,1,0,0
+2016,Lucy Cavendish,Natural Sciences,Home,Other,Other and Overseas,2,0,0
+2016,Lucy Cavendish,Natural Sciences,International (non-UK),Other,Other and Overseas,1,0,0
+2016,Lucy Cavendish,Psychological & Behavioural Sciences,Home,Further Education,Maintained,7,0,0
+2016,Lucy Cavendish,Psychological & Behavioural Sciences,Home,Other,Other and Overseas,1,0,0
+2016,Lucy Cavendish,Psychological & Behavioural Sciences,Home,Sixth Form College,Maintained,1,0,0
+2016,Lucy Cavendish,Psychological & Behavioural Sciences,International (non-UK),Other,Other and Overseas,5,3,2
+2016,Lucy Cavendish,"Theology, Religion & Philosophy of Religion",Home,Further Education,Maintained,2,1,1
+2016,Lucy Cavendish,"Theology, Religion & Philosophy of Religion",International (non-UK),Other,Other and Overseas,1,0,0
+2016,Lucy Cavendish,Veterinary Medicine,Home,Independent School,Independent,1,0,0
+2016,Lucy Cavendish,Veterinary Medicine,Home,Other,Other and Overseas,2,0,0
+2016,Lucy Cavendish,Veterinary Medicine,International (non-UK),Other,Other and Overseas,3,0,0
+2016,St Edmund's,"Anglo-Saxon, Norse, & Celtic",International (non-UK),Other,Other and Overseas,1,0,0
+2016,St Edmund's,Architecture,Home,Independent School,Independent,1,0,0
+2016,St Edmund's,Architecture,Home,Other,Other and Overseas,1,0,0
+2016,St Edmund's,Architecture,International (non-UK),Other,Other and Overseas,2,0,0
+2016,St Edmund's,Asian & Middle Eastern Studies,International (non-UK),Other,Other and Overseas,2,1,1
+2016,St Edmund's,Chemical Engineering & Biotechnology,International (non-UK),Other,Other and Overseas,1,1,1
+2016,St Edmund's,Computer Science,Home,Further Education,Maintained,2,0,0
+2016,St Edmund's,Computer Science,Home,Other,Other and Overseas,1,0,0
+2016,St Edmund's,Computer Science,International (non-UK),Other,Other and Overseas,3,1,1
+2016,St Edmund's,Economics,Home,Further Education,Maintained,1,0,0
+2016,St Edmund's,Economics,Home,Other,Other and Overseas,1,0,0
+2016,St Edmund's,Economics,International (non-UK),Other,Other and Overseas,7,2,1
+2016,St Edmund's,Education,Home,Further Education,Maintained,1,0,0
+2016,St Edmund's,Engineering,Home,Further Education,Maintained,2,0,0
+2016,St Edmund's,Engineering,Home,Other,Other and Overseas,2,1,1
+2016,St Edmund's,Engineering,International (non-UK),Independent School,Independent,0,1,1
+2016,St Edmund's,Engineering,International (non-UK),Other,Other and Overseas,4,0,0
+2016,St Edmund's,English,Home,Independent School,Independent,1,1,1
+2016,St Edmund's,English,Home,Other,Other and Overseas,4,2,2
+2016,St Edmund's,English,International (non-UK),Other,Other and Overseas,0,1,0
+2016,St Edmund's,Geography,International (non-UK),Other,Other and Overseas,1,0,0
+2016,St Edmund's,History,Home,Further Education,Maintained,1,0,0
+2016,St Edmund's,History,International (non-UK),Other,Other and Overseas,2,0,0
+2016,St Edmund's,History of Art,Home,Comprehensive School,Maintained,1,0,0
+2016,St Edmund's,"Human, Social, & Political Sciences",Home,Further Education,Maintained,3,3,3
+2016,St Edmund's,"Human, Social, & Political Sciences",Home,Other,Other and Overseas,2,0,0
+2016,St Edmund's,"Human, Social, & Political Sciences",International (non-UK),Other,Other and Overseas,6,1,1
+2016,St Edmund's,Land Economy,Home,Further Education,Maintained,1,0,0
+2016,St Edmund's,Land Economy,Home,Other,Other and Overseas,1,0,0
+2016,St Edmund's,Land Economy,International (non-UK),Other,Other and Overseas,2,2,2
+2016,St Edmund's,Law,Home,Further Education,Maintained,2,0,0
+2016,St Edmund's,Law,Home,Other,Other and Overseas,5,3,3
+2016,St Edmund's,Law,International (non-UK),Other,Other and Overseas,13,1,1
+2016,St Edmund's,Mathematics,Home,Further Education,Maintained,0,1,0
+2016,St Edmund's,Mathematics,Home,Independent School,Independent,1,1,1
+2016,St Edmund's,Mathematics,Home,Other,Other and Overseas,4,2,0
+2016,St Edmund's,Mathematics,International (non-UK),Independent School,Independent,1,2,1
+2016,St Edmund's,Mathematics,International (non-UK),Other,Other and Overseas,0,3,0
+2016,St Edmund's,Medicine,Home,Comprehensive School,Maintained,1,0,0
+2016,St Edmund's,Medicine,Home,Further Education,Maintained,1,0,0
+2016,St Edmund's,Medicine,Home,Independent School,Independent,0,1,1
+2016,St Edmund's,Medicine,Home,Other,Other and Overseas,10,1,0
+2016,St Edmund's,Medicine,International (non-UK),Independent School,Independent,0,1,1
+2016,St Edmund's,Medicine,International (non-UK),Other,Other and Overseas,10,0,0
+2016,St Edmund's,Modern & Medieval Languages,Home,Independent School,Independent,1,1,0
+2016,St Edmund's,Music,Home,Independent School,Independent,0,1,1
+2016,St Edmund's,Music,International (non-UK),Other,Other and Overseas,1,0,0
+2016,St Edmund's,Natural Sciences,Home,Further Education,Maintained,1,0,0
+2016,St Edmund's,Natural Sciences,Home,Other,Other and Overseas,1,1,1
+2016,St Edmund's,Natural Sciences,International (non-UK),Independent School,Independent,1,0,0
+2016,St Edmund's,Natural Sciences,International (non-UK),Other,Other and Overseas,4,3,3
+2016,St Edmund's,Philosophy,International (non-UK),Other,Other and Overseas,1,0,0
+2016,St Edmund's,Psychological & Behavioural Sciences,Home,Further Education,Maintained,2,0,0
+2016,St Edmund's,Psychological & Behavioural Sciences,Home,Other,Other and Overseas,4,1,1
+2016,St Edmund's,Psychological & Behavioural Sciences,International (non-UK),Further Education,Maintained,1,1,1
+2016,St Edmund's,Psychological & Behavioural Sciences,International (non-UK),Independent School,Independent,1,1,1
+2016,St Edmund's,Psychological & Behavioural Sciences,International (non-UK),Other,Other and Overseas,4,0,0
+2016,St Edmund's,"Theology, Religion & Philosophy of Religion",Home,Further Education,Maintained,2,0,0
+2016,St Edmund's,Veterinary Medicine,Home,Independent School,Independent,1,1,0
+2016,St Edmund's,Veterinary Medicine,Home,Other,Other and Overseas,6,2,1
+2016,St Edmund's,Veterinary Medicine,International (non-UK),Other,Other and Overseas,4,0,0
+2016,Wolfson,"Anglo-Saxon, Norse, & Celtic",Home,Further Education,Maintained,2,1,1
+2016,Wolfson,"Anglo-Saxon, Norse, & Celtic",Home,Independent School,Independent,1,0,0
+2016,Wolfson,"Anglo-Saxon, Norse, & Celtic",Home,Sixth Form College,Maintained,1,0,0
+2016,Wolfson,Architecture,Home,Other,Other and Overseas,1,1,1
+2016,Wolfson,Architecture,International (non-UK),Other,Other and Overseas,2,0,0
+2016,Wolfson,Asian & Middle Eastern Studies,Home,Further Education,Maintained,2,0,0
+2016,Wolfson,Chemical Engineering & Biotechnology,Home,Further Education,Maintained,1,0,0
+2016,Wolfson,Chemical Engineering & Biotechnology,International (non-UK),Other,Other and Overseas,1,1,1
+2016,Wolfson,Classics,Home,Other,Other and Overseas,1,1,1
+2016,Wolfson,Classics (4 years),Home,Comprehensive School,Maintained,0,1,0
+2016,Wolfson,Classics (4 years),Home,Further Education,Maintained,1,0,0
+2016,Wolfson,Classics (4 years),Home,Grammar School,Maintained,0,1,1
+2016,Wolfson,Classics (4 years),Home,Other,Other and Overseas,1,0,0
+2016,Wolfson,Computer Science,Home,Comprehensive School,Maintained,1,0,0
+2016,Wolfson,Computer Science,Home,Further Education,Maintained,2,0,0
+2016,Wolfson,Computer Science,Home,Other,Other and Overseas,2,1,0
+2016,Wolfson,Computer Science,International (non-UK),Other,Other and Overseas,1,1,1
+2016,Wolfson,Education,Home,Other,Other and Overseas,1,0,0
+2016,Wolfson,Education,International (non-UK),Other,Other and Overseas,1,0,0
+2016,Wolfson,Engineering,Home,Comprehensive School,Maintained,2,0,0
+2016,Wolfson,Engineering,Home,Further Education,Maintained,2,0,0
+2016,Wolfson,Engineering,Home,Other,Other and Overseas,2,0,0
+2016,Wolfson,Engineering,International (non-UK),Other,Other and Overseas,7,10,5
+2016,Wolfson,English,Home,Further Education,Maintained,2,0,0
+2016,Wolfson,English,Home,Grammar School,Maintained,0,1,1
+2016,Wolfson,English,Home,Independent School,Independent,1,2,1
+2016,Wolfson,English,Home,Other,Other and Overseas,2,1,1
+2016,Wolfson,English,Home,Sixth Form College,Maintained,0,3,3
+2016,Wolfson,English,Home,Tertiary College,Maintained,1,0,0
+2016,Wolfson,English,International (non-UK),Independent School,Independent,1,0,0
+2016,Wolfson,English,International (non-UK),Other,Other and Overseas,3,3,3
+2016,Wolfson,Geography,Home,Further Education,Maintained,1,1,0
+2016,Wolfson,History,Home,Further Education,Maintained,2,1,1
+2016,Wolfson,History,Home,Independent School,Independent,0,1,1
+2016,Wolfson,History,Home,Other,Other and Overseas,0,1,1
+2016,Wolfson,History,International (non-UK),Other,Other and Overseas,0,1,1
+2016,Wolfson,History of Art,Home,Further Education,Maintained,1,0,0
+2016,Wolfson,"Human, Social, & Political Sciences",Home,Comprehensive School,Maintained,1,0,0
+2016,Wolfson,"Human, Social, & Political Sciences",Home,Further Education,Maintained,7,1,1
+2016,Wolfson,"Human, Social, & Political Sciences",Home,Other,Other and Overseas,2,1,0
+2016,Wolfson,"Human, Social, & Political Sciences",Home,Sixth Form College,Maintained,1,2,2
+2016,Wolfson,"Human, Social, & Political Sciences",International (non-UK),Other,Other and Overseas,5,3,3
+2016,Wolfson,Land Economy,Home,Other,Other and Overseas,1,1,0
+2016,Wolfson,Land Economy,International (non-UK),Other,Other and Overseas,1,0,0
+2016,Wolfson,Law,Home,Further Education,Maintained,4,1,0
+2016,Wolfson,Law,Home,Other,Other and Overseas,9,3,2
+2016,Wolfson,Law,International (non-UK),Other,Other and Overseas,16,3,2
+2016,Wolfson,Medicine,Home,Further Education,Maintained,1,0,0
+2016,Wolfson,Medicine,Home,Independent School,Independent,1,0,0
+2016,Wolfson,Medicine,Home,Other,Other and Overseas,14,1,0
+2016,Wolfson,Medicine,International (non-UK),Other,Other and Overseas,24,3,1
+2016,Wolfson,Medicine Graduate Course,Home,Grammar School,Maintained,1,0,0
+2016,Wolfson,Medicine Graduate Course,Home,Independent School,Independent,2,0,0
+2016,Wolfson,Medicine Graduate Course,Home,Other,Other and Overseas,88,8,7
+2016,Wolfson,Medicine Graduate Course,Home,Other Maintained,Maintained,1,0,0
+2016,Wolfson,Medicine Graduate Course,Home,Tertiary College,Maintained,1,0,0
+2016,Wolfson,Medicine Graduate Course,International (non-UK),Other,Other and Overseas,34,1,1
+2016,Wolfson,Modern & Medieval Languages,International (non-UK),Other,Other and Overseas,0,1,1
+2016,Wolfson,Natural Sciences,Home,Further Education,Maintained,3,1,1
+2016,Wolfson,Natural Sciences,Home,Independent School,Independent,0,1,1
+2016,Wolfson,Natural Sciences,Home,Other,Other and Overseas,4,1,1
+2016,Wolfson,Natural Sciences,International (non-UK),Independent School,Independent,0,2,2
+2016,Wolfson,Natural Sciences,International (non-UK),Other,Other and Overseas,8,1,1
+2016,Wolfson,Philosophy,Home,Other,Other and Overseas,1,0,0
+2016,Wolfson,Psychological & Behavioural Sciences,Home,Further Education,Maintained,5,1,1
+2016,Wolfson,Psychological & Behavioural Sciences,Home,Independent School,Independent,1,0,0
+2016,Wolfson,Psychological & Behavioural Sciences,Home,Other,Other and Overseas,2,1,1
+2016,Wolfson,Psychological & Behavioural Sciences,International (non-UK),Other,Other and Overseas,3,1,1
+2016,Wolfson,"Theology, Religion & Philosophy of Religion",Home,Other,Other and Overseas,3,1,0
+2016,Wolfson,Veterinary Medicine,Home,Further Education,Maintained,2,1,0
+2016,Wolfson,Veterinary Medicine,Home,Independent School,Independent,1,1,1
+2016,Wolfson,Veterinary Medicine,Home,Other,Other and Overseas,3,0,0
+2016,Wolfson,Veterinary Medicine,International (non-UK),Other,Other and Overseas,5,0,0
+2017,Hughes Hall,"Anglo-Saxon, Norse, & Celtic",Home,Other,Other and Overseas,1,0,0
+2017,Hughes Hall,Archaeology,International (non-UK),Other,Other and Overseas,2,0,0
+2017,Hughes Hall,Chemical Engineering & Biotechnology,Home,Other,Other and Overseas,1,0,0
+2017,Hughes Hall,Chemical Engineering & Biotechnology,International (non-UK),Other,Other and Overseas,1,0,0
+2017,Hughes Hall,Classics (4 years),International (non-UK),Other,Other and Overseas,0,2,0
+2017,Hughes Hall,Computer Science,Home,Independent School,Independent,0,1,1
+2017,Hughes Hall,Computer Science,Home,Other,Other and Overseas,1,0,0
+2017,Hughes Hall,Computer Science,International (non-UK),Other,Other and Overseas,6,1,1
+2017,Hughes Hall,Economics,Home,Other,Other and Overseas,1,1,0
+2017,Hughes Hall,Economics,International (non-UK),Independent School,Independent,1,1,1
+2017,Hughes Hall,Economics,International (non-UK),Other,Other and Overseas,10,5,4
+2017,Hughes Hall,Education,Home,Other,Other and Overseas,1,1,1
+2017,Hughes Hall,Engineering,Home,Other,Other and Overseas,1,0,0
+2017,Hughes Hall,Engineering,International (non-UK),Other,Other and Overseas,10,4,4
+2017,Hughes Hall,English,Home,Comprehensive School,Maintained,0,1,1
+2017,Hughes Hall,English,Home,Further Education,Maintained,2,2,2
+2017,Hughes Hall,English,Home,Independent School,Independent,0,1,1
+2017,Hughes Hall,English,Home,Other,Other and Overseas,1,0,0
+2017,Hughes Hall,English,Home,Sixth Form College,Maintained,0,1,0
+2017,Hughes Hall,English,International (non-UK),Other,Other and Overseas,1,1,1
+2017,Hughes Hall,Geography,International (non-UK),Other,Other and Overseas,3,0,0
+2017,Hughes Hall,History,Home,Comprehensive School,Maintained,1,0,0
+2017,Hughes Hall,History,Home,Independent School,Independent,0,1,1
+2017,Hughes Hall,History,Home,Tertiary College,Maintained,1,0,0
+2017,Hughes Hall,History,International (non-UK),Other,Other and Overseas,1,0,0
+2017,Hughes Hall,History & Politics,International (non-UK),Other,Other and Overseas,1,1,1
+2017,Hughes Hall,History of Art,International (non-UK),Other,Other and Overseas,1,0,0
+2017,Hughes Hall,"Human, Social, & Political Sciences",Home,Further Education,Maintained,2,2,2
+2017,Hughes Hall,"Human, Social, & Political Sciences",Home,Grammar School,Maintained,1,0,0
+2017,Hughes Hall,"Human, Social, & Political Sciences",Home,Independent School,Independent,0,1,1
+2017,Hughes Hall,"Human, Social, & Political Sciences",Home,Other,Other and Overseas,2,1,1
+2017,Hughes Hall,"Human, Social, & Political Sciences",International (non-UK),Other,Other and Overseas,7,3,3
+2017,Hughes Hall,Land Economy,Home,Grammar School,Maintained,0,1,0
+2017,Hughes Hall,Land Economy,Home,Other,Other and Overseas,2,0,0
+2017,Hughes Hall,Land Economy,International (non-UK),Independent School,Independent,1,2,2
+2017,Hughes Hall,Land Economy,International (non-UK),Other,Other and Overseas,3,0,0
+2017,Hughes Hall,Law,Home,Comprehensive School,Maintained,0,1,1
+2017,Hughes Hall,Law,Home,Further Education,Maintained,4,0,0
+2017,Hughes Hall,Law,Home,Other,Other and Overseas,19,2,1
+2017,Hughes Hall,Law,International (non-UK),Other,Other and Overseas,40,17,13
+2017,Hughes Hall,Linguistics,Home,Other,Other and Overseas,1,0,0
+2017,Hughes Hall,Linguistics,International (non-UK),Other,Other and Overseas,2,0,0
+2017,Hughes Hall,Mathematics,Home,Further Education,Maintained,1,2,0
+2017,Hughes Hall,Mathematics,Home,Independent School,Independent,1,1,0
+2017,Hughes Hall,Mathematics,Home,Other,Other and Overseas,1,0,0
+2017,Hughes Hall,Mathematics,International (non-UK),Further Education,Maintained,1,0,0
+2017,Hughes Hall,Mathematics,International (non-UK),Other,Other and Overseas,5,2,1
+2017,Hughes Hall,Medicine Graduate Course,Home,Further Education,Maintained,1,0,0
+2017,Hughes Hall,Medicine Graduate Course,Home,Other,Other and Overseas,97,10,7
+2017,Hughes Hall,Medicine Graduate Course,Home,Sixth Form College,Maintained,1,0,0
+2017,Hughes Hall,Medicine Graduate Course,International (non-UK),Other,Other and Overseas,32,0,0
+2017,Hughes Hall,Music,Home,Other,Other and Overseas,0,1,0
+2017,Hughes Hall,Natural Sciences,Home,Comprehensive School,Maintained,1,0,0
+2017,Hughes Hall,Natural Sciences,Home,Further Education,Maintained,1,0,0
+2017,Hughes Hall,Natural Sciences,Home,Other,Other and Overseas,5,0,0
+2017,Hughes Hall,Natural Sciences,Home,Sixth Form College,Maintained,1,0,0
+2017,Hughes Hall,Natural Sciences,International (non-UK),Other,Other and Overseas,2,2,2
+2017,Hughes Hall,Philosophy,Home,Further Education,Maintained,1,0,0
+2017,Hughes Hall,Philosophy,Home,Other,Other and Overseas,2,0,0
+2017,Hughes Hall,Psychological & Behavioural Sciences,Home,Comprehensive School,Maintained,1,0,0
+2017,Hughes Hall,Psychological & Behavioural Sciences,Home,Further Education,Maintained,3,0,0
+2017,Hughes Hall,Psychological & Behavioural Sciences,International (non-UK),Other,Other and Overseas,5,2,1
+2017,Hughes Hall,"Theology, Religion & Philosophy of Religion",Home,Further Education,Maintained,1,0,0
+2017,Hughes Hall,"Theology, Religion & Philosophy of Religion",Home,Other,Other and Overseas,2,0,0
+2017,Lucy Cavendish,Architecture,Home,Other,Other and Overseas,1,0,0
+2017,Lucy Cavendish,Architecture,International (non-UK),Other,Other and Overseas,1,0,0
+2017,Lucy Cavendish,Asian & Middle Eastern Studies,Home,Other,Other and Overseas,1,0,0
+2017,Lucy Cavendish,Economics,International (non-UK),Other,Other and Overseas,1,0,0
+2017,Lucy Cavendish,Education,Home,Comprehensive School,Maintained,1,1,0
+2017,Lucy Cavendish,Education,Home,Further Education,Maintained,0,1,1
+2017,Lucy Cavendish,Education,Home,Other,Other and Overseas,1,0,0
+2017,Lucy Cavendish,Engineering,Home,Other,Other and Overseas,1,0,0
+2017,Lucy Cavendish,Engineering,International (non-UK),Other,Other and Overseas,2,0,0
+2017,Lucy Cavendish,English,Home,Further Education,Maintained,3,1,1
+2017,Lucy Cavendish,English,Home,Independent School,Independent,0,2,2
+2017,Lucy Cavendish,English,Home,Other,Other and Overseas,2,2,2
+2017,Lucy Cavendish,English,International (non-UK),Other,Other and Overseas,3,2,2
+2017,Lucy Cavendish,Geography,International (non-UK),Other,Other and Overseas,0,1,1
+2017,Lucy Cavendish,History,Home,Independent School,Independent,2,1,0
+2017,Lucy Cavendish,History,Home,Other,Other and Overseas,2,0,0
+2017,Lucy Cavendish,History of Art,Home,Independent School,Independent,0,1,0
+2017,Lucy Cavendish,"Human, Social, & Political Sciences",Home,Comprehensive School,Maintained,1,0,0
+2017,Lucy Cavendish,"Human, Social, & Political Sciences",Home,Independent School,Independent,1,0,0
+2017,Lucy Cavendish,"Human, Social, & Political Sciences",Home,Other,Other and Overseas,1,1,1
+2017,Lucy Cavendish,"Human, Social, & Political Sciences",International (non-UK),Other,Other and Overseas,5,2,2
+2017,Lucy Cavendish,Land Economy,Home,Comprehensive School,Maintained,1,1,1
+2017,Lucy Cavendish,Land Economy,Home,Other,Other and Overseas,1,0,0
+2017,Lucy Cavendish,Law,Home,Comprehensive School,Maintained,1,1,1
+2017,Lucy Cavendish,Law,Home,Further Education,Maintained,4,0,0
+2017,Lucy Cavendish,Law,Home,Other,Other and Overseas,9,4,4
+2017,Lucy Cavendish,Law,International (non-UK),Other,Other and Overseas,16,4,3
+2017,Lucy Cavendish,Linguistics,International (non-UK),Other,Other and Overseas,0,1,0
+2017,Lucy Cavendish,Mathematics,Home,Other,Other and Overseas,1,0,0
+2017,Lucy Cavendish,Medicine,Home,Further Education,Maintained,2,0,0
+2017,Lucy Cavendish,Medicine,Home,Independent School,Independent,3,0,0
+2017,Lucy Cavendish,Medicine,Home,Other,Other and Overseas,3,1,1
+2017,Lucy Cavendish,Medicine,Home,Tertiary College,Maintained,1,0,0
+2017,Lucy Cavendish,Medicine,International (non-UK),Other,Other and Overseas,8,1,1
+2017,Lucy Cavendish,Medicine Graduate Course,Home,Comprehensive School,Maintained,2,0,0
+2017,Lucy Cavendish,Medicine Graduate Course,Home,Further Education,Maintained,3,0,0
+2017,Lucy Cavendish,Medicine Graduate Course,Home,Independent School,Independent,2,1,1
+2017,Lucy Cavendish,Medicine Graduate Course,Home,Other,Other and Overseas,93,6,7
+2017,Lucy Cavendish,Medicine Graduate Course,International (non-UK),Other,Other and Overseas,33,0,0
+2017,Lucy Cavendish,Modern & Medieval Languages,Home,Other,Other and Overseas,1,0,0
+2017,Lucy Cavendish,Modern & Medieval Languages,International (non-UK),Further Education,Maintained,1,0,0
+2017,Lucy Cavendish,Natural Sciences,Home,Other,Other and Overseas,3,0,0
+2017,Lucy Cavendish,Natural Sciences,International (non-UK),Other,Other and Overseas,2,0,0
+2017,Lucy Cavendish,Philosophy,International (non-UK),Other,Other and Overseas,2,0,0
+2017,Lucy Cavendish,Psychological & Behavioural Sciences,Home,Further Education,Maintained,4,0,0
+2017,Lucy Cavendish,Psychological & Behavioural Sciences,International (non-UK),Other,Other and Overseas,2,2,1
+2017,Lucy Cavendish,Veterinary Medicine,Home,Comprehensive School,Maintained,1,0,0
+2017,Lucy Cavendish,Veterinary Medicine,Home,Further Education,Maintained,1,0,0
+2017,Lucy Cavendish,Veterinary Medicine,Home,Other,Other and Overseas,8,0,0
+2017,Lucy Cavendish,Veterinary Medicine,International (non-UK),Other,Other and Overseas,2,0,0
+2017,St Edmund's,"Anglo-Saxon, Norse, & Celtic",International (non-UK),Other,Other and Overseas,1,0,0
+2017,St Edmund's,Archaeology,International (non-UK),Other,Other and Overseas,1,0,0
+2017,St Edmund's,Architecture,Home,Other,Other and Overseas,2,0,0
+2017,St Edmund's,Architecture,International (non-UK),Other,Other and Overseas,1,0,0
+2017,St Edmund's,Asian & Middle Eastern Studies,Home,Further Education,Maintained,1,0,0
+2017,St Edmund's,Asian & Middle Eastern Studies,International (non-UK),Other,Other and Overseas,1,0,0
+2017,St Edmund's,Chemical Engineering & Biotechnology,Home,Other,Other and Overseas,1,0,0
+2017,St Edmund's,Chemical Engineering & Biotechnology,International (non-UK),Other,Other and Overseas,2,2,2
+2017,St Edmund's,Computer Science,Home,Other,Other and Overseas,1,0,0
+2017,St Edmund's,Computer Science,International (non-UK),Other,Other and Overseas,2,1,0
+2017,St Edmund's,Economics,Home,Further Education,Maintained,1,0,0
+2017,St Edmund's,Economics,International (non-UK),Independent School,Independent,0,1,1
+2017,St Edmund's,Economics,International (non-UK),Other,Other and Overseas,10,0,0
+2017,St Edmund's,Engineering,Home,Further Education,Maintained,3,0,0
+2017,St Edmund's,Engineering,Home,Other,Other and Overseas,1,0,0
+2017,St Edmund's,Engineering,International (non-UK),Other,Other and Overseas,5,3,2
+2017,St Edmund's,English,Home,Further Education,Maintained,3,1,1
+2017,St Edmund's,English,Home,Other,Other and Overseas,2,1,1
+2017,St Edmund's,English,International (non-UK),Other,Other and Overseas,2,3,2
+2017,St Edmund's,History,Home,Further Education,Maintained,1,0,0
+2017,St Edmund's,History,International (non-UK),Other,Other and Overseas,2,0,0
+2017,St Edmund's,History & Politics,International (non-UK),Other,Other and Overseas,1,0,0
+2017,St Edmund's,History of Art,International (non-UK),Other,Other and Overseas,1,0,0
+2017,St Edmund's,"Human, Social, & Political Sciences",Home,Comprehensive School,Maintained,1,0,0
+2017,St Edmund's,"Human, Social, & Political Sciences",Home,Further Education,Maintained,2,2,2
+2017,St Edmund's,"Human, Social, & Political Sciences",Home,Independent School,Independent,1,0,0
+2017,St Edmund's,"Human, Social, & Political Sciences",Home,Other,Other and Overseas,1,0,0
+2017,St Edmund's,"Human, Social, & Political Sciences",International (non-UK),Other,Other and Overseas,6,2,2
+2017,St Edmund's,Land Economy,Home,Further Education,Maintained,1,0,0
+2017,St Edmund's,Land Economy,Home,Other,Other and Overseas,1,0,0
+2017,St Edmund's,Land Economy,International (non-UK),Other,Other and Overseas,1,1,0
+2017,St Edmund's,Law,Home,Further Education,Maintained,1,0,0
+2017,St Edmund's,Law,Home,Other,Other and Overseas,4,2,2
+2017,St Edmund's,Law,International (non-UK),Other,Other and Overseas,20,3,3
+2017,St Edmund's,Mathematics,Home,Comprehensive School,Maintained,1,0,0
+2017,St Edmund's,Mathematics,Home,Independent School,Independent,1,1,1
+2017,St Edmund's,Mathematics,Home,Sixth Form College,Maintained,2,0,0
+2017,St Edmund's,Mathematics,International (non-UK),Independent School,Independent,1,2,2
+2017,St Edmund's,Mathematics,International (non-UK),Other,Other and Overseas,12,5,3
+2017,St Edmund's,Medicine,Home,Further Education,Maintained,2,0,0
+2017,St Edmund's,Medicine,Home,Independent School,Independent,1,0,0
+2017,St Edmund's,Medicine,Home,Other,Other and Overseas,7,0,0
+2017,St Edmund's,Medicine,International (non-UK),Independent School,Independent,1,0,0
+2017,St Edmund's,Medicine,International (non-UK),Other,Other and Overseas,10,2,2
+2017,St Edmund's,Modern & Medieval Languages,International (non-UK),Other,Other and Overseas,1,0,0
+2017,St Edmund's,Music,Home,Independent School,Independent,0,1,1
+2017,St Edmund's,Natural Sciences,Home,Other,Other and Overseas,1,0,0
+2017,St Edmund's,Natural Sciences,International (non-UK),Other,Other and Overseas,8,4,4
+2017,St Edmund's,Philosophy,International (non-UK),Other,Other and Overseas,1,0,0
+2017,St Edmund's,Psychological & Behavioural Sciences,Home,Further Education,Maintained,3,0,0
+2017,St Edmund's,Psychological & Behavioural Sciences,Home,Grammar School,Maintained,1,1,1
+2017,St Edmund's,"Theology, Religion & Philosophy of Religion",Home,Independent School,Independent,1,0,0
+2017,St Edmund's,"Theology, Religion & Philosophy of Religion",Home,Other,Other and Overseas,1,0,0
+2017,St Edmund's,"Theology, Religion & Philosophy of Religion",International (non-UK),Other,Other and Overseas,1,0,0
+2017,St Edmund's,Veterinary Medicine,Home,Further Education,Maintained,1,0,0
+2017,St Edmund's,Veterinary Medicine,Home,Independent School,Independent,2,1,1
+2017,St Edmund's,Veterinary Medicine,Home,Other,Other and Overseas,9,5,2
+2017,St Edmund's,Veterinary Medicine,International (non-UK),Other,Other and Overseas,3,0,0
+2017,Wolfson,"Anglo-Saxon, Norse, & Celtic",International (non-UK),Other,Other and Overseas,1,0,0
+2017,Wolfson,Architecture,International (non-UK),Other,Other and Overseas,4,0,0
+2017,Wolfson,Chemical Engineering & Biotechnology,Home,Further Education,Maintained,1,0,0
+2017,Wolfson,Chemical Engineering & Biotechnology,International (non-UK),Other,Other and Overseas,3,1,1
+2017,Wolfson,Classics (4 years),Home,Sixth Form College,Maintained,1,1,1
+2017,Wolfson,Computer Science,International (non-UK),Other,Other and Overseas,2,3,2
+2017,Wolfson,Education,Home,Other,Other and Overseas,1,1,1
+2017,Wolfson,Engineering,Home,Comprehensive School,Maintained,1,0,0
+2017,Wolfson,Engineering,Home,Further Education,Maintained,1,0,0
+2017,Wolfson,Engineering,Home,Other,Other and Overseas,2,1,1
+2017,Wolfson,Engineering,International (non-UK),Other,Other and Overseas,13,8,8
+2017,Wolfson,English,Home,Comprehensive School,Maintained,1,1,1
+2017,Wolfson,English,Home,Further Education,Maintained,5,4,4
+2017,Wolfson,English,Home,Independent School,Independent,0,1,0
+2017,Wolfson,English,Home,Other,Other and Overseas,3,1,1
+2017,Wolfson,English,International (non-UK),Other,Other and Overseas,2,0,0
+2017,Wolfson,English,International (non-UK),Tertiary College,Maintained,1,0,0
+2017,Wolfson,Geography,Home,Other,Other and Overseas,1,0,0
+2017,Wolfson,History,Home,Further Education,Maintained,2,2,2
+2017,Wolfson,History & Politics,Home,Independent School,Independent,0,1,0
+2017,Wolfson,"Human, Social, & Political Sciences",Home,Comprehensive School,Maintained,0,1,0
+2017,Wolfson,"Human, Social, & Political Sciences",Home,Further Education,Maintained,2,1,1
+2017,Wolfson,"Human, Social, & Political Sciences",Home,Independent School,Independent,1,0,0
+2017,Wolfson,"Human, Social, & Political Sciences",Home,Other,Other and Overseas,4,1,1
+2017,Wolfson,"Human, Social, & Political Sciences",International (non-UK),Other,Other and Overseas,5,3,3
+2017,Wolfson,Land Economy,Home,Further Education,Maintained,1,0,0
+2017,Wolfson,Land Economy,Home,Independent School,Independent,2,0,0
+2017,Wolfson,Land Economy,International (non-UK),Other,Other and Overseas,2,0,0
+2017,Wolfson,Law,Home,Further Education,Maintained,5,0,0
+2017,Wolfson,Law,Home,Grammar School,Maintained,0,1,1
+2017,Wolfson,Law,Home,Independent School,Independent,1,0,0
+2017,Wolfson,Law,Home,Other,Other and Overseas,3,0,0
+2017,Wolfson,Law,International (non-UK),Independent School,Independent,1,1,1
+2017,Wolfson,Law,International (non-UK),Other,Other and Overseas,15,12,12
+2017,Wolfson,Linguistics,Home,Independent School,Independent,1,0,0
+2017,Wolfson,Medicine,Home,Independent School,Independent,3,0,0
+2017,Wolfson,Medicine,Home,Other,Other and Overseas,13,2,2
+2017,Wolfson,Medicine,International (non-UK),Other,Other and Overseas,25,2,1
+2017,Wolfson,Medicine Graduate Course,Home,Comprehensive School,Maintained,1,0,0
+2017,Wolfson,Medicine Graduate Course,Home,Further Education,Maintained,1,0,0
+2017,Wolfson,Medicine Graduate Course,Home,Independent School,Independent,6,0,0
+2017,Wolfson,Medicine Graduate Course,Home,Other,Other and Overseas,89,9,6
+2017,Wolfson,Medicine Graduate Course,International (non-UK),Other,Other and Overseas,36,2,2
+2017,Wolfson,Natural Sciences,Home,Other,Other and Overseas,3,0,0
+2017,Wolfson,Natural Sciences,International (non-UK),Independent School,Independent,0,1,1
+2017,Wolfson,Natural Sciences,International (non-UK),Other,Other and Overseas,4,3,3
+2017,Wolfson,Philosophy,Home,Further Education,Maintained,1,0,0
+2017,Wolfson,Philosophy,Home,Other,Other and Overseas,1,0,0
+2017,Wolfson,Psychological & Behavioural Sciences,Home,Comprehensive School,Maintained,1,0,0
+2017,Wolfson,Psychological & Behavioural Sciences,Home,Further Education,Maintained,1,1,1
+2017,Wolfson,Psychological & Behavioural Sciences,Home,Other,Other and Overseas,2,0,0
+2017,Wolfson,Psychological & Behavioural Sciences,Home,Sixth Form College,Maintained,1,0,0
+2017,Wolfson,Psychological & Behavioural Sciences,International (non-UK),Independent School,Independent,0,1,1
+2017,Wolfson,Psychological & Behavioural Sciences,International (non-UK),Other,Other and Overseas,1,1,1
+2017,Wolfson,"Theology, Religion & Philosophy of Religion",Home,Further Education,Maintained,1,1,1
+2017,Wolfson,"Theology, Religion & Philosophy of Religion",Home,Independent School,Independent,2,1,1
+2017,Wolfson,"Theology, Religion & Philosophy of Religion",Home,Other,Other and Overseas,1,1,1
+2017,Wolfson,"Theology, Religion & Philosophy of Religion",International (non-UK),Other,Other and Overseas,1,0,0
+2017,Wolfson,Veterinary Medicine,Home,Comprehensive School,Maintained,1,1,0
+2017,Wolfson,Veterinary Medicine,Home,Further Education,Maintained,1,0,0
+2017,Wolfson,Veterinary Medicine,Home,Other,Other and Overseas,5,1,1
+2017,Wolfson,Veterinary Medicine,International (non-UK),Other,Other and Overseas,6,0,0
+2018,Hughes Hall,"Anglo-Saxon, Norse, & Celtic",International (non-UK),Other,Other and Overseas,1,0,0
+2018,Hughes Hall,Asian & Middle Eastern Studies,International (non-UK),Other,Other and Overseas,0,1,1
+2018,Hughes Hall,Chemical Engineering & Biotechnology,Home,Further Education,Maintained,1,0,0
+2018,Hughes Hall,Classics,Home,Other,Other and Overseas,1,1,1
+2018,Hughes Hall,Computer Science,Home,Further Education,Maintained,1,0,0
+2018,Hughes Hall,Computer Science,Home,Other,Other and Overseas,4,0,0
+2018,Hughes Hall,Computer Science,International (non-UK),Other,Other and Overseas,6,2,2
+2018,Hughes Hall,Economics,Home,Independent School,Independent,1,0,0
+2018,Hughes Hall,Economics,Home,Other,Other and Overseas,1,1,1
+2018,Hughes Hall,Economics,International (non-UK),Further Education,Maintained,1,0,0
+2018,Hughes Hall,Economics,International (non-UK),Other,Other and Overseas,15,8,8
+2018,Hughes Hall,Education,Home,Independent School,Independent,0,1,1
+2018,Hughes Hall,Education,Home,Other,Other and Overseas,1,0,0
+2018,Hughes Hall,Education,International (non-UK),Other,Other and Overseas,2,1,1
+2018,Hughes Hall,Engineering,Home,Comprehensive School,Maintained,1,0,0
+2018,Hughes Hall,Engineering,Home,Further Education,Maintained,3,0,0
+2018,Hughes Hall,Engineering,Home,Independent School,Independent,0,1,1
+2018,Hughes Hall,Engineering,Home,Other,Other and Overseas,1,0,0
+2018,Hughes Hall,Engineering,International (non-UK),Other,Other and Overseas,6,3,3
+2018,Hughes Hall,English,Home,Comprehensive School,Maintained,0,2,2
+2018,Hughes Hall,English,Home,Further Education,Maintained,1,1,1
+2018,Hughes Hall,English,Home,Independent School,Independent,1,0,0
+2018,Hughes Hall,English,Home,Sixth Form College,Maintained,0,1,1
+2018,Hughes Hall,English,International (non-UK),Other,Other and Overseas,2,0,0
+2018,Hughes Hall,Geography,International (non-UK),Other,Other and Overseas,1,1,1
+2018,Hughes Hall,History,Home,Further Education,Maintained,1,1,0
+2018,Hughes Hall,History,Home,Other,Other and Overseas,2,0,0
+2018,Hughes Hall,History & Politics,Home,Further Education,Maintained,1,1,1
+2018,Hughes Hall,History & Politics,International (non-UK),Other,Other and Overseas,2,0,0
+2018,Hughes Hall,History of Art,International (non-UK),Other,Other and Overseas,0,1,1
+2018,Hughes Hall,"Human, Social, & Political Sciences",Home,Comprehensive School,Maintained,0,1,1
+2018,Hughes Hall,"Human, Social, & Political Sciences",Home,Further Education,Maintained,1,1,1
+2018,Hughes Hall,"Human, Social, & Political Sciences",Home,Independent School,Independent,0,1,1
+2018,Hughes Hall,"Human, Social, & Political Sciences",International (non-UK),Independent School,Independent,1,0,0
+2018,Hughes Hall,"Human, Social, & Political Sciences",International (non-UK),Other,Other and Overseas,8,4,3
+2018,Hughes Hall,Land Economy,Home,Other,Other and Overseas,2,0,0
+2018,Hughes Hall,Land Economy,International (non-UK),Other,Other and Overseas,3,3,2
+2018,Hughes Hall,Law,Home,Comprehensive School,Maintained,2,0,0
+2018,Hughes Hall,Law,Home,Further Education,Maintained,8,1,1
+2018,Hughes Hall,Law,Home,Independent School,Independent,1,0,0
+2018,Hughes Hall,Law,Home,Other,Other and Overseas,28,4,4
+2018,Hughes Hall,Law,International (non-UK),Other,Other and Overseas,67,10,7
+2018,Hughes Hall,Linguistics,Home,Further Education,Maintained,1,0,0
+2018,Hughes Hall,Mathematics,Home,Further Education,Maintained,0,1,1
+2018,Hughes Hall,Mathematics,Home,Sixth Form College,Maintained,0,1,0
+2018,Hughes Hall,Mathematics,International (non-UK),Independent School,Independent,0,0,1
+2018,Hughes Hall,Mathematics,International (non-UK),Other,Other and Overseas,2,11,1
+2018,Hughes Hall,Medicine Graduate Course,Home,Comprehensive School,Maintained,2,2,1
+2018,Hughes Hall,Medicine Graduate Course,Home,Further Education,Maintained,1,0,0
+2018,Hughes Hall,Medicine Graduate Course,Home,Independent School,Independent,1,0,0
+2018,Hughes Hall,Medicine Graduate Course,Home,Other,Other and Overseas,87,11,8
+2018,Hughes Hall,Medicine Graduate Course,International (non-UK),Other,Other and Overseas,30,1,1
+2018,Hughes Hall,Modern & Medieval Languages,Home,Independent School,Independent,0,1,1
+2018,Hughes Hall,Modern & Medieval Languages,Home,Other,Other and Overseas,3,0,0
+2018,Hughes Hall,Modern & Medieval Languages,International (non-UK),Other,Other and Overseas,1,0,0
+2018,Hughes Hall,Music,International (non-UK),Other,Other and Overseas,2,0,0
+2018,Hughes Hall,Natural Sciences,Home,Comprehensive School,Maintained,2,0,0
+2018,Hughes Hall,Natural Sciences,Home,Further Education,Maintained,4,0,0
+2018,Hughes Hall,Natural Sciences,Home,Other,Other and Overseas,1,0,0
+2018,Hughes Hall,Natural Sciences,International (non-UK),Independent School,Independent,1,1,0
+2018,Hughes Hall,Natural Sciences,International (non-UK),Other,Other and Overseas,4,3,3
+2018,Hughes Hall,Philosophy,International (non-UK),Other,Other and Overseas,0,1,1
+2018,Hughes Hall,Psychological & Behavioural Sciences,Home,Further Education,Maintained,5,0,0
+2018,Hughes Hall,Psychological & Behavioural Sciences,Home,Other,Other and Overseas,1,0,0
+2018,Hughes Hall,Psychological & Behavioural Sciences,International (non-UK),Other,Other and Overseas,1,2,2
+2018,Hughes Hall,"Theology, Religion & Philosophy of Religion",Home,Other,Other and Overseas,1,0,0
+2018,Hughes Hall,"Theology, Religion & Philosophy of Religion",International (non-UK),Independent School,Independent,1,0,0
+2018,Hughes Hall,"Theology, Religion & Philosophy of Religion",International (non-UK),Other,Other and Overseas,2,0,0
+2018,Lucy Cavendish,Architecture,Home,Other,Other and Overseas,1,0,0
+2018,Lucy Cavendish,Architecture,International (non-UK),Other,Other and Overseas,0,1,1
+2018,Lucy Cavendish,Classics (4 years),Home,Other,Other and Overseas,1,1,1
+2018,Lucy Cavendish,Computer Science,Home,Further Education,Maintained,1,0,0
+2018,Lucy Cavendish,Computer Science,Home,Sixth Form College,Maintained,1,0,0
+2018,Lucy Cavendish,Computer Science,International (non-UK),Other,Other and Overseas,1,1,1
+2018,Lucy Cavendish,Economics,International (non-UK),Independent School,Independent,1,1,1
+2018,Lucy Cavendish,Economics,International (non-UK),Other,Other and Overseas,4,0,0
+2018,Lucy Cavendish,Education,Home,Further Education,Maintained,1,0,0
+2018,Lucy Cavendish,Education,Home,Independent School,Independent,1,1,0
+2018,Lucy Cavendish,Education,Home,Other,Other and Overseas,2,0,0
+2018,Lucy Cavendish,Engineering,Home,Other,Other and Overseas,2,0,0
+2018,Lucy Cavendish,English,Home,Comprehensive School,Maintained,0,2,1
+2018,Lucy Cavendish,English,Home,Further Education,Maintained,5,1,1
+2018,Lucy Cavendish,English,Home,Independent School,Independent,0,1,0
+2018,Lucy Cavendish,English,Home,Other,Other and Overseas,3,2,1
+2018,Lucy Cavendish,English,Home,Sixth Form College,Maintained,1,1,1
+2018,Lucy Cavendish,English,International (non-UK),Other,Other and Overseas,2,0,0
+2018,Lucy Cavendish,Geography,Home,Other,Other and Overseas,1,0,0
+2018,Lucy Cavendish,History & Modern Languages,Home,Other,Other and Overseas,1,0,0
+2018,Lucy Cavendish,History & Politics,Home,Further Education,Maintained,1,0,0
+2018,Lucy Cavendish,History & Politics,International (non-UK),Other,Other and Overseas,0,1,1
+2018,Lucy Cavendish,"Human, Social, & Political Sciences",Home,Further Education,Maintained,0,1,1
+2018,Lucy Cavendish,"Human, Social, & Political Sciences",Home,Independent School,Independent,1,0,0
+2018,Lucy Cavendish,"Human, Social, & Political Sciences",Home,Other,Other and Overseas,2,1,1
+2018,Lucy Cavendish,"Human, Social, & Political Sciences",International (non-UK),Other,Other and Overseas,4,3,3
+2018,Lucy Cavendish,Land Economy,International (non-UK),Other,Other and Overseas,1,2,1
+2018,Lucy Cavendish,Law,Home,Comprehensive School,Maintained,3,0,0
+2018,Lucy Cavendish,Law,Home,Further Education,Maintained,6,0,0
+2018,Lucy Cavendish,Law,Home,Other,Other and Overseas,5,2,2
+2018,Lucy Cavendish,Law,International (non-UK),Other,Other and Overseas,15,3,3
+2018,Lucy Cavendish,Mathematics,Home,Other,Other and Overseas,3,0,0
+2018,Lucy Cavendish,Mathematics,International (non-UK),Independent School,Independent,1,0,0
+2018,Lucy Cavendish,Mathematics,International (non-UK),Other,Other and Overseas,2,0,0
+2018,Lucy Cavendish,Medicine,Home,Further Education,Maintained,2,0,0
+2018,Lucy Cavendish,Medicine,Home,Other,Other and Overseas,5,1,1
+2018,Lucy Cavendish,Medicine,International (non-UK),Other,Other and Overseas,14,2,1
+2018,Lucy Cavendish,Medicine Graduate Course,Home,Further Education,Maintained,2,0,0
+2018,Lucy Cavendish,Medicine Graduate Course,Home,Independent School,Independent,4,0,0
+2018,Lucy Cavendish,Medicine Graduate Course,Home,Other,Other and Overseas,80,9,7
+2018,Lucy Cavendish,Medicine Graduate Course,International (non-UK),Other,Other and Overseas,27,2,2
+2018,Lucy Cavendish,Modern & Medieval Languages,Home,Independent School,Independent,1,0,0
+2018,Lucy Cavendish,Music,International (non-UK),Other,Other and Overseas,0,1,1
+2018,Lucy Cavendish,Natural Sciences,Home,Further Education,Maintained,1,0,0
+2018,Lucy Cavendish,Natural Sciences,Home,Other,Other and Overseas,1,0,0
+2018,Lucy Cavendish,Natural Sciences,International (non-UK),Other,Other and Overseas,3,1,1
+2018,Lucy Cavendish,Psychological & Behavioural Sciences,Home,Comprehensive School,Maintained,1,0,0
+2018,Lucy Cavendish,Psychological & Behavioural Sciences,Home,Further Education,Maintained,3,1,0
+2018,Lucy Cavendish,Psychological & Behavioural Sciences,Home,Independent School,Independent,1,0,0
+2018,Lucy Cavendish,Psychological & Behavioural Sciences,International (non-UK),Other,Other and Overseas,3,2,2
+2018,Lucy Cavendish,"Theology, Religion & Philosophy of Religion",Home,Further Education,Maintained,1,0,0
+2018,Lucy Cavendish,Veterinary Medicine,Home,Further Education,Maintained,4,2,2
+2018,Lucy Cavendish,Veterinary Medicine,Home,Grammar School,Maintained,0,1,0
+2018,Lucy Cavendish,Veterinary Medicine,Home,Independent School,Independent,1,0,0
+2018,Lucy Cavendish,Veterinary Medicine,Home,Other,Other and Overseas,7,0,0
+2018,Lucy Cavendish,Veterinary Medicine,International (non-UK),Other,Other and Overseas,2,0,0
+2018,St Edmund's,Archaeology,Home,Comprehensive School,Maintained,1,0,0
+2018,St Edmund's,Architecture,International (non-UK),Other,Other and Overseas,3,0,0
+2018,St Edmund's,Asian & Middle Eastern Studies,Home,Further Education,Maintained,1,0,0
+2018,St Edmund's,Chemical Engineering & Biotechnology,Home,Comprehensive School,Maintained,2,1,0
+2018,St Edmund's,Chemical Engineering & Biotechnology,International (non-UK),Other,Other and Overseas,2,0,0
+2018,St Edmund's,Classics (4 years),Home,Other,Other and Overseas,1,0,0
+2018,St Edmund's,Classics (4 years),International (non-UK),Other,Other and Overseas,0,1,0
+2018,St Edmund's,Computer Science,Home,Grammar School,Maintained,1,0,0
+2018,St Edmund's,Computer Science,Home,Other,Other and Overseas,1,0,0
+2018,St Edmund's,Computer Science,International (non-UK),Other,Other and Overseas,2,0,0
+2018,St Edmund's,Economics,Home,Further Education,Maintained,3,0,0
+2018,St Edmund's,Economics,Home,Independent School,Independent,1,0,0
+2018,St Edmund's,Economics,Home,Other,Other and Overseas,1,0,0
+2018,St Edmund's,Economics,Home,Sixth Form College,Maintained,1,0,0
+2018,St Edmund's,Economics,International (non-UK),Other,Other and Overseas,3,5,4
+2018,St Edmund's,Education,Home,Comprehensive School,Maintained,1,1,1
+2018,St Edmund's,Education,Home,Other,Other and Overseas,1,0,0
+2018,St Edmund's,Engineering,Home,Other,Other and Overseas,2,0,0
+2018,St Edmund's,Engineering,International (non-UK),Other,Other and Overseas,5,3,3
+2018,St Edmund's,English,Home,Further Education,Maintained,1,0,0
+2018,St Edmund's,English,Home,Other,Other and Overseas,3,1,1
+2018,St Edmund's,English,Home,Sixth Form College,Maintained,0,1,1
+2018,St Edmund's,English,International (non-UK),Other,Other and Overseas,2,0,0
+2018,St Edmund's,History & Modern Languages,Home,Further Education,Maintained,1,0,0
+2018,St Edmund's,History & Politics,International (non-UK),Other,Other and Overseas,1,0,0
+2018,St Edmund's,"Human, Social, & Political Sciences",Home,Further Education,Maintained,3,0,0
+2018,St Edmund's,"Human, Social, & Political Sciences",Home,Other,Other and Overseas,1,0,0
+2018,St Edmund's,"Human, Social, & Political Sciences",International (non-UK),Other,Other and Overseas,2,1,0
+2018,St Edmund's,Land Economy,International (non-UK),Independent School,Independent,1,1,0
+2018,St Edmund's,Land Economy,International (non-UK),Other,Other and Overseas,2,1,1
+2018,St Edmund's,Law,Home,Further Education,Maintained,3,0,0
+2018,St Edmund's,Law,Home,Other,Other and Overseas,1,0,0
+2018,St Edmund's,Law,International (non-UK),Independent School,Independent,1,0,0
+2018,St Edmund's,Law,International (non-UK),Other,Other and Overseas,13,5,3
+2018,St Edmund's,Mathematics,Home,Comprehensive School,Maintained,1,0,0
+2018,St Edmund's,Mathematics,Home,Further Education,Maintained,2,1,0
+2018,St Edmund's,Mathematics,International (non-UK),Further Education,Maintained,1,1,0
+2018,St Edmund's,Mathematics,International (non-UK),Independent School,Independent,1,1,0
+2018,St Edmund's,Mathematics,International (non-UK),Other,Other and Overseas,6,1,0
+2018,St Edmund's,Medicine,Home,Other,Other and Overseas,10,1,1
+2018,St Edmund's,Medicine,International (non-UK),Other,Other and Overseas,21,4,4
+2018,St Edmund's,Medicine Graduate Course,Home,Further Education,Maintained,2,0,0
+2018,St Edmund's,Medicine Graduate Course,Home,Independent School,Independent,1,0,0
+2018,St Edmund's,Medicine Graduate Course,Home,Other,Other and Overseas,95,8,7
+2018,St Edmund's,Medicine Graduate Course,International (non-UK),Independent School,Independent,1,0,0
+2018,St Edmund's,Medicine Graduate Course,International (non-UK),Other,Other and Overseas,23,2,2
+2018,St Edmund's,Music,Home,Other,Other and Overseas,1,0,0
+2018,St Edmund's,Natural Sciences,Home,Further Education,Maintained,4,0,0
+2018,St Edmund's,Natural Sciences,Home,Other,Other and Overseas,0,1,1
+2018,St Edmund's,Natural Sciences,International (non-UK),Other,Other and Overseas,6,4,2
+2018,St Edmund's,Philosophy,Home,Independent School,Independent,1,0,0
+2018,St Edmund's,Psychological & Behavioural Sciences,Home,Further Education,Maintained,2,0,0
+2018,St Edmund's,Psychological & Behavioural Sciences,International (non-UK),Independent School,Independent,1,0,0
+2018,St Edmund's,Psychological & Behavioural Sciences,International (non-UK),Other,Other and Overseas,4,1,1
+2018,St Edmund's,"Theology, Religion & Philosophy of Religion",Home,Comprehensive School,Maintained,1,0,0
+2018,St Edmund's,"Theology, Religion & Philosophy of Religion",Home,Other,Other and Overseas,0,1,1
+2018,St Edmund's,Veterinary Medicine,Home,Comprehensive School,Maintained,1,0,0
+2018,St Edmund's,Veterinary Medicine,Home,Further Education,Maintained,4,0,0
+2018,St Edmund's,Veterinary Medicine,Home,Other,Other and Overseas,11,5,5
+2018,St Edmund's,Veterinary Medicine,International (non-UK),Other,Other and Overseas,4,0,0
+2018,Wolfson,"Anglo-Saxon, Norse, & Celtic",Home,Comprehensive School,Maintained,1,1,1
+2018,Wolfson,"Anglo-Saxon, Norse, & Celtic",Home,Other,Other and Overseas,2,1,1
+2018,Wolfson,Architecture,International (non-UK),Other,Other and Overseas,2,0,0
+2018,Wolfson,Asian & Middle Eastern Studies,Home,Comprehensive School,Maintained,1,1,1
+2018,Wolfson,Asian & Middle Eastern Studies,International (non-UK),Other,Other and Overseas,1,0,0
+2018,Wolfson,Chemical Engineering & Biotechnology,International (non-UK),Other,Other and Overseas,1,0,0
+2018,Wolfson,Classics (4 years),Home,Further Education,Maintained,1,1,1
+2018,Wolfson,Computer Science,Home,Further Education,Maintained,4,0,0
+2018,Wolfson,Computer Science,Home,Other,Other and Overseas,1,0,0
+2018,Wolfson,Computer Science,International (non-UK),Other,Other and Overseas,9,4,3
+2018,Wolfson,Education,Home,Further Education,Maintained,1,1,1
+2018,Wolfson,Education,International (non-UK),Other,Other and Overseas,4,0,0
+2018,Wolfson,Engineering,Home,Further Education,Maintained,1,0,0
+2018,Wolfson,Engineering,Home,Grammar School,Maintained,1,1,1
+2018,Wolfson,Engineering,Home,Other,Other and Overseas,2,0,0
+2018,Wolfson,Engineering,International (non-UK),Independent School,Independent,1,0,0
+2018,Wolfson,Engineering,International (non-UK),Other,Other and Overseas,10,2,1
+2018,Wolfson,English,Home,Further Education,Maintained,2,2,1
+2018,Wolfson,English,Home,Independent School,Independent,1,1,1
+2018,Wolfson,English,Home,Other,Other and Overseas,3,1,1
+2018,Wolfson,English,International (non-UK),Other,Other and Overseas,1,1,1
+2018,Wolfson,Geography,International (non-UK),Independent School,Independent,1,1,1
+2018,Wolfson,Geography,International (non-UK),Other,Other and Overseas,1,0,0
+2018,Wolfson,History,Home,Further Education,Maintained,1,0,0
+2018,Wolfson,History,Home,Other,Other and Overseas,3,0,0
+2018,Wolfson,History,International (non-UK),Other,Other and Overseas,3,2,1
+2018,Wolfson,History & Politics,Home,Other,Other and Overseas,1,0,0
+2018,Wolfson,History & Politics,International (non-UK),Other,Other and Overseas,1,0,0
+2018,Wolfson,History of Art,Home,Other,Other and Overseas,1,0,0
+2018,Wolfson,"Human, Social, & Political Sciences",Home,Comprehensive School,Maintained,1,0,0
+2018,Wolfson,"Human, Social, & Political Sciences",Home,Further Education,Maintained,5,2,1
+2018,Wolfson,"Human, Social, & Political Sciences",Home,Sixth Form College,Maintained,0,1,1
+2018,Wolfson,"Human, Social, & Political Sciences",International (non-UK),Other,Other and Overseas,5,0,0
+2018,Wolfson,Law,Home,Other,Other and Overseas,9,3,3
+2018,Wolfson,Law,Home,Sixth Form College,Maintained,1,0,0
+2018,Wolfson,Law,International (non-UK),Other,Other and Overseas,29,3,3
+2018,Wolfson,Linguistics,Home,Further Education,Maintained,1,0,0
+2018,Wolfson,Linguistics,Home,Sixth Form College,Maintained,1,1,1
+2018,Wolfson,Medicine,Home,Further Education,Maintained,1,0,0
+2018,Wolfson,Medicine,Home,Other,Other and Overseas,12,1,1
+2018,Wolfson,Medicine,International (non-UK),Independent School,Independent,1,0,0
+2018,Wolfson,Medicine,International (non-UK),Other,Other and Overseas,18,1,0
+2018,Wolfson,Medicine Graduate Course,Home,Comprehensive School,Maintained,3,0,0
+2018,Wolfson,Medicine Graduate Course,Home,Further Education,Maintained,2,1,1
+2018,Wolfson,Medicine Graduate Course,Home,Independent School,Independent,2,0,0
+2018,Wolfson,Medicine Graduate Course,Home,Other,Other and Overseas,92,13,7
+2018,Wolfson,Medicine Graduate Course,International (non-UK),Other,Other and Overseas,22,1,0
+2018,Wolfson,Modern & Medieval Languages,Home,Other,Other and Overseas,1,0,0
+2018,Wolfson,Modern & Medieval Languages,International (non-UK),Other,Other and Overseas,2,1,0
+2018,Wolfson,Natural Sciences,Home,Further Education,Maintained,4,0,0
+2018,Wolfson,Natural Sciences,Home,Independent School,Independent,2,2,2
+2018,Wolfson,Natural Sciences,Home,Other,Other and Overseas,4,0,0
+2018,Wolfson,Natural Sciences,International (non-UK),Other,Other and Overseas,4,2,1
+2018,Wolfson,Philosophy,Home,Further Education,Maintained,2,0,0
+2018,Wolfson,Philosophy,International (non-UK),Other,Other and Overseas,2,0,0
+2018,Wolfson,Psychological & Behavioural Sciences,Home,Comprehensive School,Maintained,1,0,0
+2018,Wolfson,Psychological & Behavioural Sciences,Home,Further Education,Maintained,4,0,0
+2018,Wolfson,Psychological & Behavioural Sciences,Home,Grammar School,Maintained,0,1,1
+2018,Wolfson,Psychological & Behavioural Sciences,Home,Other,Other and Overseas,4,0,0
+2018,Wolfson,Psychological & Behavioural Sciences,International (non-UK),Other,Other and Overseas,1,1,1
+2018,Wolfson,"Theology, Religion & Philosophy of Religion",Home,Other,Other and Overseas,1,0,0
+2018,Wolfson,"Theology, Religion & Philosophy of Religion",International (non-UK),Other,Other and Overseas,1,0,0
+2018,Wolfson,Veterinary Medicine,Home,Further Education,Maintained,3,0,0
+2018,Wolfson,Veterinary Medicine,Home,Grammar School,Maintained,1,0,0
+2018,Wolfson,Veterinary Medicine,Home,Independent School,Independent,1,0,0
+2018,Wolfson,Veterinary Medicine,Home,Other,Other and Overseas,7,2,0
+2018,Wolfson,Veterinary Medicine,International (non-UK),Other,Other and Overseas,2,0,0
+2019,Hughes Hall,"Anglo-Saxon, Norse, & Celtic",Home,Other,Other and Overseas,1,0,0
+2019,Hughes Hall,Archaeology,Home,Further Education,Maintained,1,0,0
+2019,Hughes Hall,Asian & Middle Eastern Studies,Home,Independent School,Independent,0,1,1
+2019,Hughes Hall,Asian & Middle Eastern Studies,Home,Other,Other and Overseas,2,1,1
+2019,Hughes Hall,Chemical Engineering & Biotechnology,International (non-UK),Other,Other and Overseas,2,0,0
+2019,Hughes Hall,Classics (4 years),Home,Other,Other and Overseas,1,0,0
+2019,Hughes Hall,Classics (4 years),Home,Tertiary College,Maintained,1,0,0
+2019,Hughes Hall,Classics (4 years),International (non-UK),Other,Other and Overseas,1,0,0
+2019,Hughes Hall,Computer Science,Home,Further Education,Maintained,3,0,0
+2019,Hughes Hall,Computer Science,Home,Other,Other and Overseas,2,0,0
+2019,Hughes Hall,Computer Science,International (non-UK),Other,Other and Overseas,11,1,0
+2019,Hughes Hall,Economics,Home,Further Education,Maintained,3,1,1
+2019,Hughes Hall,Economics,International (non-UK),Other,Other and Overseas,16,7,5
+2019,Hughes Hall,Education,Home,Further Education,Maintained,1,1,0
+2019,Hughes Hall,Education,Home,Other,Other and Overseas,1,1,1
+2019,Hughes Hall,Engineering,Home,Further Education,Maintained,2,0,0
+2019,Hughes Hall,Engineering,Home,Independent School,Independent,0,1,0
+2019,Hughes Hall,Engineering,Home,Other,Other and Overseas,2,0,0
+2019,Hughes Hall,Engineering,International (non-UK),Other,Other and Overseas,8,2,3
+2019,Hughes Hall,English,Home,Further Education,Maintained,1,0,0
+2019,Hughes Hall,English,Home,Grammar School,Maintained,0,1,1
+2019,Hughes Hall,English,Home,Independent School,Independent,1,0,0
+2019,Hughes Hall,English,International (non-UK),Other,Other and Overseas,1,0,0
+2019,Hughes Hall,Geography,Home,Comprehensive School,Maintained,1,0,0
+2019,Hughes Hall,Geography,Home,Independent School,Independent,0,1,1
+2019,Hughes Hall,Geography,International (non-UK),Other,Other and Overseas,1,1,1
+2019,Hughes Hall,History,Home,Further Education,Maintained,1,1,0
+2019,Hughes Hall,History,Home,Independent School,Independent,0,2,1
+2019,Hughes Hall,History,International (non-UK),Other,Other and Overseas,2,0,0
+2019,Hughes Hall,History & Modern Languages,Home,Further Education,Maintained,1,0,0
+2019,Hughes Hall,History & Politics,Home,Further Education,Maintained,1,0,0
+2019,Hughes Hall,History & Politics,Home,Other,Other and Overseas,1,0,0
+2019,Hughes Hall,History & Politics,International (non-UK),Other,Other and Overseas,2,0,0
+2019,Hughes Hall,History of Art,Home,Other,Other and Overseas,1,0,0
+2019,Hughes Hall,"Human, Social, & Political Sciences",Home,Comprehensive School,Maintained,0,1,1
+2019,Hughes Hall,"Human, Social, & Political Sciences",Home,Further Education,Maintained,2,0,0
+2019,Hughes Hall,"Human, Social, & Political Sciences",Home,Grammar School,Maintained,0,1,1
+2019,Hughes Hall,"Human, Social, & Political Sciences",Home,Independent School,Independent,0,1,1
+2019,Hughes Hall,"Human, Social, & Political Sciences",Home,Other,Other and Overseas,2,0,0
+2019,Hughes Hall,"Human, Social, & Political Sciences",International (non-UK),Comprehensive School,Maintained,1,0,0
+2019,Hughes Hall,"Human, Social, & Political Sciences",International (non-UK),Independent School,Independent,0,1,1
+2019,Hughes Hall,"Human, Social, & Political Sciences",International (non-UK),Other,Other and Overseas,5,3,3
+2019,Hughes Hall,Land Economy,International (non-UK),Other,Other and Overseas,1,3,1
+2019,Hughes Hall,Law,Home,Comprehensive School,Maintained,1,0,0
+2019,Hughes Hall,Law,Home,Further Education,Maintained,9,1,1
+2019,Hughes Hall,Law,Home,Other,Other and Overseas,18,6,4
+2019,Hughes Hall,Law,Home,Sixth Form College,Maintained,0,1,0
+2019,Hughes Hall,Law,International (non-UK),Other,Other and Overseas,51,10,6
+2019,Hughes Hall,Linguistics,Home,Other,Other and Overseas,1,0,0
+2019,Hughes Hall,Linguistics,International (non-UK),Other,Other and Overseas,1,0,0
+2019,Hughes Hall,Mathematics,Home,Further Education,Maintained,1,0,0
+2019,Hughes Hall,Mathematics,Home,Grammar School,Maintained,0,1,0
+2019,Hughes Hall,Mathematics,Home,Independent School,Independent,1,0,0
+2019,Hughes Hall,Mathematics,Home,Other,Other and Overseas,0,1,1
+2019,Hughes Hall,Mathematics,International (non-UK),Further Education,Maintained,1,0,0
+2019,Hughes Hall,Mathematics,International (non-UK),Independent School,Independent,1,0,0
+2019,Hughes Hall,Mathematics,International (non-UK),Other,Other and Overseas,3,8,4
+2019,Hughes Hall,Medicine Graduate Course,Home,Comprehensive School,Maintained,1,0,0
+2019,Hughes Hall,Medicine Graduate Course,Home,Grammar School,Maintained,1,1,1
+2019,Hughes Hall,Medicine Graduate Course,Home,Independent School,Independent,4,1,1
+2019,Hughes Hall,Medicine Graduate Course,Home,Other,Other and Overseas,119,12,8
+2019,Hughes Hall,Medicine Graduate Course,International (non-UK),Other,Other and Overseas,17,0,0
+2019,Hughes Hall,Modern & Medieval Languages,International (non-UK),Other,Other and Overseas,2,0,0
+2019,Hughes Hall,Natural Sciences,Home,Comprehensive School,Maintained,1,0,0
+2019,Hughes Hall,Natural Sciences,Home,Further Education,Maintained,1,0,0
+2019,Hughes Hall,Natural Sciences,Home,Other,Other and Overseas,1,0,0
+2019,Hughes Hall,Natural Sciences,International (non-UK),Other,Other and Overseas,3,5,3
+2019,Hughes Hall,Philosophy,Home,Comprehensive School,Maintained,0,1,0
+2019,Hughes Hall,Philosophy,International (non-UK),Other,Other and Overseas,2,0,0
+2019,Hughes Hall,Psychological & Behavioural Sciences,Home,Comprehensive School,Maintained,1,1,0
+2019,Hughes Hall,Psychological & Behavioural Sciences,Home,Further Education,Maintained,4,1,0
+2019,Hughes Hall,Psychological & Behavioural Sciences,Home,Independent School,Independent,1,0,0
+2019,Hughes Hall,Psychological & Behavioural Sciences,Home,Other,Other and Overseas,2,0,0
+2019,Hughes Hall,Psychological & Behavioural Sciences,International (non-UK),Other,Other and Overseas,1,0,0
+2019,Hughes Hall,"Theology, Religion & Philosophy of Religion",International (non-UK),Other,Other and Overseas,1,0,0
+2019,Lucy Cavendish,"Anglo-Saxon, Norse, & Celtic",Home,Other,Other and Overseas,1,0,0
+2019,Lucy Cavendish,Archaeology,International (non-UK),Other,Other and Overseas,1,0,0
+2019,Lucy Cavendish,Architecture,Home,Other,Other and Overseas,1,0,0
+2019,Lucy Cavendish,Architecture,International (non-UK),Other,Other and Overseas,2,1,1
+2019,Lucy Cavendish,Asian & Middle Eastern Studies,Home,Other,Other and Overseas,1,0,0
+2019,Lucy Cavendish,Classics (4 years),Home,Other,Other and Overseas,1,0,0
+2019,Lucy Cavendish,Computer Science,International (non-UK),Other,Other and Overseas,2,0,0
+2019,Lucy Cavendish,Economics,International (non-UK),Other,Other and Overseas,1,0,0
+2019,Lucy Cavendish,English,Home,Further Education,Maintained,1,0,0
+2019,Lucy Cavendish,English,Home,Independent School,Independent,2,2,2
+2019,Lucy Cavendish,English,Home,Other,Other and Overseas,3,2,2
+2019,Lucy Cavendish,English,Home,Sixth Form College,Maintained,0,1,1
+2019,Lucy Cavendish,English,International (non-UK),Other,Other and Overseas,1,2,2
+2019,Lucy Cavendish,Geography,Home,Other,Other and Overseas,1,0,0
+2019,Lucy Cavendish,Geography,International (non-UK),Other,Other and Overseas,0,1,1
+2019,Lucy Cavendish,History,Home,Comprehensive School,Maintained,1,1,1
+2019,Lucy Cavendish,History,Home,Further Education,Maintained,1,0,0
+2019,Lucy Cavendish,History,Home,Independent School,Independent,0,1,0
+2019,Lucy Cavendish,History,Home,Other,Other and Overseas,2,0,0
+2019,Lucy Cavendish,History,International (non-UK),Other,Other and Overseas,1,1,1
+2019,Lucy Cavendish,History & Politics,Home,Other,Other and Overseas,1,0,0
+2019,Lucy Cavendish,"Human, Social, & Political Sciences",Home,Further Education,Maintained,2,1,1
+2019,Lucy Cavendish,"Human, Social, & Political Sciences",Home,Independent School,Independent,1,0,0
+2019,Lucy Cavendish,"Human, Social, & Political Sciences",Home,Other,Other and Overseas,0,1,0
+2019,Lucy Cavendish,"Human, Social, & Political Sciences",International (non-UK),Independent School,Independent,0,1,1
+2019,Lucy Cavendish,"Human, Social, & Political Sciences",International (non-UK),Other,Other and Overseas,2,2,2
+2019,Lucy Cavendish,Land Economy,International (non-UK),Other,Other and Overseas,1,0,0
+2019,Lucy Cavendish,Law,Home,Further Education,Maintained,5,4,1
+2019,Lucy Cavendish,Law,Home,Grammar School,Maintained,0,1,1
+2019,Lucy Cavendish,Law,Home,Independent School,Independent,1,1,1
+2019,Lucy Cavendish,Law,Home,Other,Other and Overseas,9,4,3
+2019,Lucy Cavendish,Law,International (non-UK),Other,Other and Overseas,18,10,6
+2019,Lucy Cavendish,Mathematics,Home,Other,Other and Overseas,2,1,0
+2019,Lucy Cavendish,Mathematics,International (non-UK),Other,Other and Overseas,2,3,1
+2019,Lucy Cavendish,Medicine,Home,Further Education,Maintained,1,1,1
+2019,Lucy Cavendish,Medicine,Home,Independent School,Independent,1,0,0
+2019,Lucy Cavendish,Medicine,Home,Other,Other and Overseas,6,2,2
+2019,Lucy Cavendish,Medicine,International (non-UK),Other,Other and Overseas,9,1,1
+2019,Lucy Cavendish,Medicine Graduate Course,Home,Comprehensive School,Maintained,1,0,0
+2019,Lucy Cavendish,Medicine Graduate Course,Home,Further Education,Maintained,4,0,0
+2019,Lucy Cavendish,Medicine Graduate Course,Home,Grammar School,Maintained,1,0,0
+2019,Lucy Cavendish,Medicine Graduate Course,Home,Independent School,Independent,5,1,0
+2019,Lucy Cavendish,Medicine Graduate Course,Home,Other,Other and Overseas,94,11,11
+2019,Lucy Cavendish,Medicine Graduate Course,International (non-UK),Other,Other and Overseas,36,0,0
+2019,Lucy Cavendish,Modern & Medieval Languages,Home,Other,Other and Overseas,1,1,1
+2019,Lucy Cavendish,Music,Home,Other,Other and Overseas,1,1,1
+2019,Lucy Cavendish,Natural Sciences,Home,Grammar School,Maintained,1,1,1
+2019,Lucy Cavendish,Natural Sciences,Home,Other,Other and Overseas,1,0,0
+2019,Lucy Cavendish,Natural Sciences,International (non-UK),Other,Other and Overseas,1,2,1
+2019,Lucy Cavendish,Psychological & Behavioural Sciences,Home,Comprehensive School,Maintained,1,1,0
+2019,Lucy Cavendish,Psychological & Behavioural Sciences,Home,Further Education,Maintained,2,1,1
+2019,Lucy Cavendish,Psychological & Behavioural Sciences,Home,Independent School,Independent,0,2,1
+2019,Lucy Cavendish,Psychological & Behavioural Sciences,Home,Other,Other and Overseas,4,0,0
+2019,Lucy Cavendish,Psychological & Behavioural Sciences,International (non-UK),Other,Other and Overseas,2,2,2
+2019,Lucy Cavendish,"Theology, Religion & Philosophy of Religion",Home,Further Education,Maintained,0,1,1
+2019,Lucy Cavendish,"Theology, Religion & Philosophy of Religion",Home,Other,Other and Overseas,2,0,0
+2019,Lucy Cavendish,Veterinary Medicine,Home,Further Education,Maintained,3,0,0
+2019,Lucy Cavendish,Veterinary Medicine,Home,Grammar School,Maintained,1,1,0
+2019,Lucy Cavendish,Veterinary Medicine,Home,Independent School,Independent,1,1,1
+2019,Lucy Cavendish,Veterinary Medicine,Home,Other,Other and Overseas,6,2,2
+2019,Lucy Cavendish,Veterinary Medicine,International (non-UK),Independent School,Independent,0,1,0
+2019,Lucy Cavendish,Veterinary Medicine,International (non-UK),Other,Other and Overseas,2,0,0
+2019,St Edmund's,"Anglo-Saxon, Norse, & Celtic",Home,Further Education,Maintained,1,0,0
+2019,St Edmund's,"Anglo-Saxon, Norse, & Celtic",Home,Other,Other and Overseas,1,0,0
+2019,St Edmund's,Archaeology,Home,Other,Other and Overseas,1,0,0
+2019,St Edmund's,Archaeology,International (non-UK),Other,Other and Overseas,3,0,0
+2019,St Edmund's,Architecture,Home,Further Education,Maintained,1,0,0
+2019,St Edmund's,Architecture,Home,Other,Other and Overseas,1,0,0
+2019,St Edmund's,Architecture,International (non-UK),Other,Other and Overseas,2,0,0
+2019,St Edmund's,Chemical Engineering & Biotechnology,International (non-UK),Other,Other and Overseas,2,0,0
+2019,St Edmund's,Classics (4 years),International (non-UK),Other,Other and Overseas,1,0,0
+2019,St Edmund's,Computer Science,Home,Independent School,Independent,0,1,1
+2019,St Edmund's,Computer Science,International (non-UK),Independent School,Independent,1,0,0
+2019,St Edmund's,Computer Science,International (non-UK),Other,Other and Overseas,4,1,1
+2019,St Edmund's,Economics,Home,Comprehensive School,Maintained,1,0,0
+2019,St Edmund's,Economics,Home,Grammar School,Maintained,1,0,0
+2019,St Edmund's,Economics,Home,Other,Other and Overseas,2,0,0
+2019,St Edmund's,Economics,International (non-UK),Independent School,Independent,1,0,0
+2019,St Edmund's,Economics,International (non-UK),Other,Other and Overseas,8,1,1
+2019,St Edmund's,Education,Home,Other,Other and Overseas,1,2,1
+2019,St Edmund's,Education,International (non-UK),Other,Other and Overseas,1,0,0
+2019,St Edmund's,Engineering,Home,Further Education,Maintained,1,0,0
+2019,St Edmund's,Engineering,Home,Other,Other and Overseas,1,1,1
+2019,St Edmund's,Engineering,International (non-UK),Independent School,Independent,1,0,0
+2019,St Edmund's,Engineering,International (non-UK),Other,Other and Overseas,5,3,2
+2019,St Edmund's,English,Home,Comprehensive School,Maintained,0,1,1
+2019,St Edmund's,English,Home,Further Education,Maintained,1,0,0
+2019,St Edmund's,English,International (non-UK),Other,Other and Overseas,3,1,1
+2019,St Edmund's,History,Home,Further Education,Maintained,1,0,0
+2019,St Edmund's,History & Politics,International (non-UK),Other,Other and Overseas,1,1,0
+2019,St Edmund's,History of Art,International (non-UK),Other,Other and Overseas,1,0,0
+2019,St Edmund's,"Human, Social, & Political Sciences",Home,Further Education,Maintained,2,2,2
+2019,St Edmund's,"Human, Social, & Political Sciences",Home,Grammar School,Maintained,1,1,1
+2019,St Edmund's,"Human, Social, & Political Sciences",International (non-UK),Other,Other and Overseas,4,2,1
+2019,St Edmund's,Land Economy,Home,Other,Other and Overseas,1,0,0
+2019,St Edmund's,Land Economy,International (non-UK),Other,Other and Overseas,3,1,1
+2019,St Edmund's,Law,Home,Other,Other and Overseas,2,1,1
+2019,St Edmund's,Law,International (non-UK),Other,Other and Overseas,12,6,6
+2019,St Edmund's,Mathematics,Home,Independent School,Independent,1,0,0
+2019,St Edmund's,Mathematics,Home,Other,Other and Overseas,2,0,0
+2019,St Edmund's,Mathematics,International (non-UK),Independent School,Independent,2,1,0
+2019,St Edmund's,Mathematics,International (non-UK),Other,Other and Overseas,7,3,0
+2019,St Edmund's,Medicine,Home,Further Education,Maintained,2,0,0
+2019,St Edmund's,Medicine,Home,Independent School,Independent,3,0,0
+2019,St Edmund's,Medicine,Home,Other,Other and Overseas,8,2,2
+2019,St Edmund's,Medicine,International (non-UK),Other,Other and Overseas,15,3,2
+2019,St Edmund's,Medicine Graduate Course,Home,Independent School,Independent,3,0,0
+2019,St Edmund's,Medicine Graduate Course,Home,Other,Other and Overseas,108,13,10
+2019,St Edmund's,Medicine Graduate Course,International (non-UK),Other,Other and Overseas,26,2,2
+2019,St Edmund's,Modern & Medieval Languages,Home,Other,Other and Overseas,1,1,1
+2019,St Edmund's,Music,Home,Other,Other and Overseas,1,0,0
+2019,St Edmund's,Natural Sciences,Home,Independent School,Independent,1,0,0
+2019,St Edmund's,Natural Sciences,Home,Other,Other and Overseas,2,0,0
+2019,St Edmund's,Natural Sciences,International (non-UK),Independent School,Independent,1,1,1
+2019,St Edmund's,Natural Sciences,International (non-UK),Other,Other and Overseas,7,5,5
+2019,St Edmund's,Philosophy,Home,Further Education,Maintained,3,0,0
+2019,St Edmund's,Philosophy,International (non-UK),Independent School,Independent,0,1,1
+2019,St Edmund's,Psychological & Behavioural Sciences,Home,Further Education,Maintained,1,1,1
+2019,St Edmund's,Psychological & Behavioural Sciences,Home,Other,Other and Overseas,2,0,0
+2019,St Edmund's,Psychological & Behavioural Sciences,Home,Tertiary College,Maintained,1,0,0
+2019,St Edmund's,Psychological & Behavioural Sciences,International (non-UK),Other,Other and Overseas,3,0,0
+2019,St Edmund's,Veterinary Medicine,Home,Further Education,Maintained,2,0,0
+2019,St Edmund's,Veterinary Medicine,Home,Independent School,Independent,1,0,0
+2019,St Edmund's,Veterinary Medicine,Home,Other,Other and Overseas,7,1,1
+2019,St Edmund's,Veterinary Medicine,International (non-UK),Other,Other and Overseas,2,0,0
+2019,Wolfson,"Anglo-Saxon, Norse, & Celtic",Home,Further Education,Maintained,1,0,0
+2019,Wolfson,"Anglo-Saxon, Norse, & Celtic",International (non-UK),Other,Other and Overseas,0,1,0
+2019,Wolfson,Architecture,Home,Further Education,Maintained,1,0,0
+2019,Wolfson,Architecture,International (non-UK),Other,Other and Overseas,5,0,0
+2019,Wolfson,Asian & Middle Eastern Studies,Home,Further Education,Maintained,0,1,1
+2019,Wolfson,Asian & Middle Eastern Studies,Home,Other,Other and Overseas,1,0,0
+2019,Wolfson,Asian & Middle Eastern Studies,International (non-UK),Other,Other and Overseas,1,1,0
+2019,Wolfson,Chemical Engineering & Biotechnology,Home,Independent School,Independent,1,0,0
+2019,Wolfson,Classics,Home,Independent School,Independent,1,1,1
+2019,Wolfson,Computer Science,Home,Further Education,Maintained,1,0,0
+2019,Wolfson,Computer Science,Home,Other,Other and Overseas,3,0,0
+2019,Wolfson,Computer Science,International (non-UK),Other,Other and Overseas,11,3,2
+2019,Wolfson,Education,Home,Further Education,Maintained,1,0,0
+2019,Wolfson,Education,Home,Other,Other and Overseas,1,1,1
+2019,Wolfson,Engineering,Home,Further Education,Maintained,3,1,0
+2019,Wolfson,Engineering,Home,Independent School,Independent,1,1,0
+2019,Wolfson,Engineering,Home,Other,Other and Overseas,2,0,0
+2019,Wolfson,Engineering,International (non-UK),Further Education,Maintained,1,0,0
+2019,Wolfson,Engineering,International (non-UK),Other,Other and Overseas,8,1,1
+2019,Wolfson,English,Home,Further Education,Maintained,2,0,0
+2019,Wolfson,English,Home,Grammar School,Maintained,0,1,1
+2019,Wolfson,English,Home,Independent School,Independent,1,3,3
+2019,Wolfson,English,Home,Other,Other and Overseas,1,1,1
+2019,Wolfson,English,Home,Sixth Form College,Maintained,0,1,1
+2019,Wolfson,English,International (non-UK),Other,Other and Overseas,1,0,0
+2019,Wolfson,Geography,International (non-UK),Other,Other and Overseas,1,0,0
+2019,Wolfson,History,Home,Further Education,Maintained,1,0,0
+2019,Wolfson,History,Home,Independent School,Independent,0,1,1
+2019,Wolfson,History,Home,Other,Other and Overseas,2,1,1
+2019,Wolfson,History,International (non-UK),Other,Other and Overseas,2,1,1
+2019,Wolfson,History & Politics,Home,Other,Other and Overseas,1,0,0
+2019,Wolfson,History & Politics,International (non-UK),Other,Other and Overseas,1,0,0
+2019,Wolfson,History of Art,Home,Other,Other and Overseas,3,0,0
+2019,Wolfson,"Human, Social, & Political Sciences",Home,Comprehensive School,Maintained,1,0,0
+2019,Wolfson,"Human, Social, & Political Sciences",Home,Further Education,Maintained,3,0,0
+2019,Wolfson,"Human, Social, & Political Sciences",Home,Other,Other and Overseas,4,3,3
+2019,Wolfson,"Human, Social, & Political Sciences",International (non-UK),Other,Other and Overseas,5,3,3
+2019,Wolfson,Land Economy,Home,Independent School,Independent,1,0,0
+2019,Wolfson,Land Economy,Home,Other,Other and Overseas,1,0,0
+2019,Wolfson,Land Economy,International (non-UK),Other,Other and Overseas,1,1,1
+2019,Wolfson,Law,Home,Further Education,Maintained,1,0,0
+2019,Wolfson,Law,Home,Other,Other and Overseas,7,2,1
+2019,Wolfson,Law,Home,Tertiary College,Maintained,1,0,0
+2019,Wolfson,Law,International (non-UK),Other,Other and Overseas,20,9,9
+2019,Wolfson,Linguistics,Home,Independent School,Independent,0,1,1
+2019,Wolfson,Medicine,Home,Independent School,Independent,1,0,0
+2019,Wolfson,Medicine,Home,Other,Other and Overseas,6,3,3
+2019,Wolfson,Medicine,International (non-UK),Other,Other and Overseas,16,3,2
+2019,Wolfson,Medicine Graduate Course,Home,Independent School,Independent,3,1,0
+2019,Wolfson,Medicine Graduate Course,Home,Other,Other and Overseas,110,11,8
+2019,Wolfson,Medicine Graduate Course,International (non-UK),Other,Other and Overseas,19,2,2
+2019,Wolfson,Modern & Medieval Languages,Home,Independent School,Independent,1,0,0
+2019,Wolfson,Modern & Medieval Languages,Home,Other,Other and Overseas,1,1,1
+2019,Wolfson,Modern & Medieval Languages,International (non-UK),Independent School,Independent,0,1,1
+2019,Wolfson,Modern & Medieval Languages,International (non-UK),Other,Other and Overseas,1,0,0
+2019,Wolfson,Music,Home,Other,Other and Overseas,0,1,1
+2019,Wolfson,Music,International (non-UK),Other,Other and Overseas,1,0,0
+2019,Wolfson,Natural Sciences,Home,Independent School,Independent,1,0,0
+2019,Wolfson,Natural Sciences,Home,Other,Other and Overseas,6,2,1
+2019,Wolfson,Natural Sciences,International (non-UK),Other,Other and Overseas,3,3,3
+2019,Wolfson,Philosophy,Home,Comprehensive School,Maintained,1,0,0
+2019,Wolfson,Philosophy,Home,Independent School,Independent,1,1,1
+2019,Wolfson,Philosophy,Home,Other,Other and Overseas,2,0,0
+2019,Wolfson,Philosophy,Home,Tertiary College,Maintained,1,0,0
+2019,Wolfson,Philosophy,International (non-UK),Other,Other and Overseas,2,1,1
+2019,Wolfson,Psychological & Behavioural Sciences,Home,Comprehensive School,Maintained,1,0,0
+2019,Wolfson,Psychological & Behavioural Sciences,Home,Further Education,Maintained,6,0,0
+2019,Wolfson,Psychological & Behavioural Sciences,Home,Independent School,Independent,1,1,1
+2019,Wolfson,Psychological & Behavioural Sciences,Home,Other,Other and Overseas,1,0,0
+2019,Wolfson,Psychological & Behavioural Sciences,International (non-UK),Other,Other and Overseas,3,3,3
+2019,Wolfson,"Theology, Religion & Philosophy of Religion",Home,Further Education,Maintained,1,0,0
+2019,Wolfson,"Theology, Religion & Philosophy of Religion",Home,Independent School,Independent,1,0,0
+2019,Wolfson,"Theology, Religion & Philosophy of Religion",Home,Other,Other and Overseas,1,0,0
+2019,Wolfson,"Theology, Religion & Philosophy of Religion",Home,Sixth Form College,Maintained,1,0,0
+2019,Wolfson,Veterinary Medicine,Home,Further Education,Maintained,1,0,0
+2019,Wolfson,Veterinary Medicine,Home,Independent School,Independent,1,1,0
+2019,Wolfson,Veterinary Medicine,Home,Other,Other and Overseas,7,1,1
+2019,Wolfson,Veterinary Medicine,International (non-UK),Other,Other and Overseas,3,0,0
+2020,Hughes Hall,"Anglo-Saxon, Norse, & Celtic",International (non-UK),Other,Other and Overseas,2,0,0
+2020,Hughes Hall,Asian & Middle Eastern Studies,Home,Further Education,Maintained,2,0,0
+2020,Hughes Hall,Asian & Middle Eastern Studies,Home,Other,Other and Overseas,2,0,0
+2020,Hughes Hall,Asian & Middle Eastern Studies,International (non-UK),Other,Other and Overseas,1,0,0
+2020,Hughes Hall,Chemical Engineering & Biotechnology,Home,Further Education,Maintained,1,0,0
+2020,Hughes Hall,Chemical Engineering & Biotechnology,Home,Independent School,Independent,1,0,0
+2020,Hughes Hall,Classics,Home,Other,Other and Overseas,0,1,0
+2020,Hughes Hall,Classics,International (non-UK),Other,Other and Overseas,0,1,1
+2020,Hughes Hall,Classics (4 years),Home,Other,Other and Overseas,1,0,0
+2020,Hughes Hall,Computer Science,Home,Further Education,Maintained,3,0,0
+2020,Hughes Hall,Computer Science,Home,Other,Other and Overseas,2,0,0
+2020,Hughes Hall,Computer Science,International (non-UK),Other,Other and Overseas,12,2,2
+2020,Hughes Hall,Economics,Home,Further Education,Maintained,1,0,0
+2020,Hughes Hall,Economics,Home,Independent School,Independent,1,0,0
+2020,Hughes Hall,Economics,Home,Other,Other and Overseas,2,0,0
+2020,Hughes Hall,Economics,International (non-UK),Other,Other and Overseas,12,7,4
+2020,Hughes Hall,Education,Home,Grammar School,Maintained,0,1,1
+2020,Hughes Hall,Education,Home,Other,Other and Overseas,1,2,2
+2020,Hughes Hall,Engineering,Home,Comprehensive School,Maintained,1,0,0
+2020,Hughes Hall,Engineering,Home,Other,Other and Overseas,1,0,0
+2020,Hughes Hall,Engineering,International (non-UK),Independent School,Independent,0,1,0
+2020,Hughes Hall,Engineering,International (non-UK),Other,Other and Overseas,9,3,2
+2020,Hughes Hall,English,Home,Comprehensive School,Maintained,1,0,0
+2020,Hughes Hall,English,Home,Further Education,Maintained,2,2,2
+2020,Hughes Hall,English,Home,Grammar School,Maintained,1,0,0
+2020,Hughes Hall,English,International (non-UK),Other,Other and Overseas,2,2,2
+2020,Hughes Hall,Geography,Home,Other,Other and Overseas,1,0,0
+2020,Hughes Hall,Geography,International (non-UK),Other,Other and Overseas,1,1,1
+2020,Hughes Hall,History,Home,Comprehensive School,Maintained,1,0,0
+2020,Hughes Hall,History,Home,Further Education,Maintained,1,1,1
+2020,Hughes Hall,History,Home,Independent School,Independent,1,1,1
+2020,Hughes Hall,History,Home,Other,Other and Overseas,1,1,1
+2020,Hughes Hall,History,International (non-UK),Other,Other and Overseas,1,0,0
+2020,Hughes Hall,History & Modern Languages,Home,Further Education,Maintained,1,0,0
+2020,Hughes Hall,History & Politics,International (non-UK),Other,Other and Overseas,0,1,0
+2020,Hughes Hall,History of Art,International (non-UK),Other,Other and Overseas,1,0,0
+2020,Hughes Hall,"Human, Social, & Political Sciences",Home,Comprehensive School,Maintained,1,2,1
+2020,Hughes Hall,"Human, Social, & Political Sciences",Home,Further Education,Maintained,1,0,0
+2020,Hughes Hall,"Human, Social, & Political Sciences",Home,Independent School,Independent,0,1,1
+2020,Hughes Hall,"Human, Social, & Political Sciences",Home,Other,Other and Overseas,5,2,2
+2020,Hughes Hall,"Human, Social, & Political Sciences",International (non-UK),Other,Other and Overseas,5,2,2
+2020,Hughes Hall,Land Economy,Home,Comprehensive School,Maintained,1,0,0
+2020,Hughes Hall,Land Economy,Home,Grammar School,Maintained,0,1,1
+2020,Hughes Hall,Land Economy,International (non-UK),Other,Other and Overseas,5,2,2
+2020,Hughes Hall,Law,Home,Comprehensive School,Maintained,1,1,1
+2020,Hughes Hall,Law,Home,Further Education,Maintained,6,0,0
+2020,Hughes Hall,Law,Home,Independent School,Independent,1,0,0
+2020,Hughes Hall,Law,Home,Other,Other and Overseas,18,6,5
+2020,Hughes Hall,Law,International (non-UK),Other,Other and Overseas,53,11,10
+2020,Hughes Hall,Linguistics,International (non-UK),Other,Other and Overseas,2,0,0
+2020,Hughes Hall,Mathematics,Home,Comprehensive School,Maintained,0,1,0
+2020,Hughes Hall,Mathematics,Home,Other,Other and Overseas,1,0,0
+2020,Hughes Hall,Mathematics,International (non-UK),Independent School,Independent,1,4,1
+2020,Hughes Hall,Mathematics,International (non-UK),Other,Other and Overseas,9,13,4
+2020,Hughes Hall,Medicine Graduate Course,Home,Comprehensive School,Maintained,4,0,0
+2020,Hughes Hall,Medicine Graduate Course,Home,Independent School,Independent,5,1,1
+2020,Hughes Hall,Medicine Graduate Course,Home,Other,Other and Overseas,88,11,9
+2020,Hughes Hall,Medicine Graduate Course,International (non-UK),Other,Other and Overseas,21,0,0
+2020,Hughes Hall,Natural Sciences,Home,Further Education,Maintained,1,0,0
+2020,Hughes Hall,Natural Sciences,Home,Independent School,Independent,1,1,1
+2020,Hughes Hall,Natural Sciences,Home,Other,Other and Overseas,2,1,1
+2020,Hughes Hall,Natural Sciences,International (non-UK),Other,Other and Overseas,5,5,5
+2020,Hughes Hall,Philosophy,Home,Comprehensive School,Maintained,0,1,1
+2020,Hughes Hall,Philosophy,Home,Grammar School,Maintained,1,0,0
+2020,Hughes Hall,Psychological & Behavioural Sciences,Home,Further Education,Maintained,3,1,1
+2020,Hughes Hall,Psychological & Behavioural Sciences,Home,Other,Other and Overseas,3,0,0
+2020,Hughes Hall,Psychological & Behavioural Sciences,International (non-UK),Other,Other and Overseas,3,1,1
+2020,Lucy Cavendish,"Anglo-Saxon, Norse, & Celtic",Home,Sixth Form College,Maintained,0,0,1
+2020,Lucy Cavendish,Archaeology,Home,Other,Other and Overseas,1,0,0
+2020,Lucy Cavendish,Archaeology,International (non-UK),Other,Other and Overseas,1,0,0
+2020,Lucy Cavendish,Architecture,Home,Other,Other and Overseas,0,1,1
+2020,Lucy Cavendish,Architecture,International (non-UK),Other,Other and Overseas,0,0,1
+2020,Lucy Cavendish,Asian & Middle Eastern Studies,Home,Comprehensive School,Maintained,0,1,0
+2020,Lucy Cavendish,Asian & Middle Eastern Studies,Home,Further Education,Maintained,1,1,0
+2020,Lucy Cavendish,Asian & Middle Eastern Studies,Home,Independent School,Independent,0,0,1
+2020,Lucy Cavendish,Asian & Middle Eastern Studies,Home,Other,Other and Overseas,0,1,1
+2020,Lucy Cavendish,Chemical Engineering & Biotechnology,Home,Independent School,Independent,0,0,1
+2020,Lucy Cavendish,Classics,Home,Comprehensive School,Maintained,0,0,1
+2020,Lucy Cavendish,Classics,Home,Independent School,Independent,1,0,0
+2020,Lucy Cavendish,Classics (4 years),Home,Grammar School,Maintained,0,1,1
+2020,Lucy Cavendish,Computer Science,Home,Other,Other and Overseas,1,0,0
+2020,Lucy Cavendish,Computer Science,International (non-UK),Other,Other and Overseas,0,1,1
+2020,Lucy Cavendish,Economics,International (non-UK),Other,Other and Overseas,2,0,2
+2020,Lucy Cavendish,Education,Home,Further Education,Maintained,1,0,0
+2020,Lucy Cavendish,Education,Home,Independent School,Independent,0,1,1
+2020,Lucy Cavendish,Education,Home,Other,Other and Overseas,1,0,0
+2020,Lucy Cavendish,Education,International (non-UK),Other,Other and Overseas,2,0,1
+2020,Lucy Cavendish,Engineering,Home,Other,Other and Overseas,2,0,0
+2020,Lucy Cavendish,Engineering,International (non-UK),Independent School,Independent,0,0,1
+2020,Lucy Cavendish,Engineering,International (non-UK),Other,Other and Overseas,1,3,1
+2020,Lucy Cavendish,English,Home,Comprehensive School,Maintained,0,2,3
+2020,Lucy Cavendish,English,Home,Further Education,Maintained,1,2,1
+2020,Lucy Cavendish,English,Home,Grammar School,Maintained,0,1,0
+2020,Lucy Cavendish,English,Home,Independent School,Independent,1,0,0
+2020,Lucy Cavendish,English,Home,Other,Other and Overseas,2,1,1
+2020,Lucy Cavendish,English,International (non-UK),Other,Other and Overseas,0,2,1
+2020,Lucy Cavendish,Geography,Home,Comprehensive School,Maintained,0,1,1
+2020,Lucy Cavendish,Geography,Home,Independent School,Independent,0,1,1
+2020,Lucy Cavendish,History,Home,Comprehensive School,Maintained,0,0,2
+2020,Lucy Cavendish,History,Home,Further Education,Maintained,1,0,0
+2020,Lucy Cavendish,History,Home,Independent School,Independent,0,0,3
+2020,Lucy Cavendish,History & Modern Languages,International (non-UK),Other,Other and Overseas,1,0,0
+2020,Lucy Cavendish,History & Politics,Home,Other,Other and Overseas,2,0,0
+2020,Lucy Cavendish,"Human, Social, & Political Sciences",Home,Comprehensive School,Maintained,0,1,5
+2020,Lucy Cavendish,"Human, Social, & Political Sciences",Home,Further Education,Maintained,1,0,0
+2020,Lucy Cavendish,"Human, Social, & Political Sciences",Home,Independent School,Independent,0,1,1
+2020,Lucy Cavendish,"Human, Social, & Political Sciences",Home,Other,Other and Overseas,2,1,1
+2020,Lucy Cavendish,"Human, Social, & Political Sciences",International (non-UK),Independent School,Independent,0,1,1
+2020,Lucy Cavendish,"Human, Social, & Political Sciences",International (non-UK),Other,Other and Overseas,3,2,2
+2020,Lucy Cavendish,Land Economy,Home,Grammar School,Maintained,0,1,0
+2020,Lucy Cavendish,Land Economy,Home,Independent School,Independent,0,1,0
+2020,Lucy Cavendish,Land Economy,International (non-UK),Independent School,Independent,0,0,1
+2020,Lucy Cavendish,Land Economy,International (non-UK),Other,Other and Overseas,0,2,1
+2020,Lucy Cavendish,Law,Home,Comprehensive School,Maintained,2,1,1
+2020,Lucy Cavendish,Law,Home,Further Education,Maintained,2,1,2
+2020,Lucy Cavendish,Law,Home,Other,Other and Overseas,14,6,4
+2020,Lucy Cavendish,Law,Home,Sixth Form College,Maintained,0,1,1
+2020,Lucy Cavendish,Law,International (non-UK),Other,Other and Overseas,17,5,5
+2020,Lucy Cavendish,Mathematics,Home,Further Education,Maintained,2,1,0
+2020,Lucy Cavendish,Mathematics,Home,Other,Other and Overseas,1,0,0
+2020,Lucy Cavendish,Mathematics,International (non-UK),Other,Other and Overseas,1,3,0
+2020,Lucy Cavendish,Medicine,Home,Comprehensive School,Maintained,0,2,1
+2020,Lucy Cavendish,Medicine,Home,Independent School,Independent,0,0,1
+2020,Lucy Cavendish,Medicine,Home,Other,Other and Overseas,12,0,0
+2020,Lucy Cavendish,Medicine,International (non-UK),Other,Other and Overseas,8,2,2
+2020,Lucy Cavendish,Medicine Graduate Course,Home,Comprehensive School,Maintained,4,0,0
+2020,Lucy Cavendish,Medicine Graduate Course,Home,Further Education,Maintained,1,0,0
+2020,Lucy Cavendish,Medicine Graduate Course,Home,Independent School,Independent,3,0,0
+2020,Lucy Cavendish,Medicine Graduate Course,Home,Other,Other and Overseas,89,11,10
+2020,Lucy Cavendish,Medicine Graduate Course,International (non-UK),Other,Other and Overseas,24,0,0
+2020,Lucy Cavendish,Modern & Medieval Languages,Home,Comprehensive School,Maintained,1,0,0
+2020,Lucy Cavendish,Modern & Medieval Languages,Home,Further Education,Maintained,1,0,0
+2020,Lucy Cavendish,Modern & Medieval Languages,Home,Grammar School,Maintained,1,0,0
+2020,Lucy Cavendish,Modern & Medieval Languages,Home,Independent School,Independent,0,0,1
+2020,Lucy Cavendish,Natural Sciences,Home,Comprehensive School,Maintained,0,2,2
+2020,Lucy Cavendish,Natural Sciences,Home,Further Education,Maintained,1,1,1
+2020,Lucy Cavendish,Natural Sciences,Home,Independent School,Independent,0,1,3
+2020,Lucy Cavendish,Natural Sciences,International (non-UK),Other,Other and Overseas,3,3,3
+2020,Lucy Cavendish,Philosophy,Home,Comprehensive School,Maintained,0,0,1
+2020,Lucy Cavendish,Psychological & Behavioural Sciences,Home,Comprehensive School,Maintained,1,4,6
+2020,Lucy Cavendish,Psychological & Behavioural Sciences,Home,Further Education,Maintained,3,0,0
+2020,Lucy Cavendish,Psychological & Behavioural Sciences,Home,Independent School,Independent,0,1,1
+2020,Lucy Cavendish,Psychological & Behavioural Sciences,Home,Other,Other and Overseas,2,0,0
+2020,Lucy Cavendish,Psychological & Behavioural Sciences,International (non-UK),Other,Other and Overseas,1,1,1
+2020,Lucy Cavendish,"Theology, Religion & Philosophy of Religion",Home,Comprehensive School,Maintained,0,0,1
+2020,Lucy Cavendish,"Theology, Religion & Philosophy of Religion",Home,Further Education,Maintained,2,1,1
+2020,Lucy Cavendish,"Theology, Religion & Philosophy of Religion",Home,Independent School,Independent,0,1,1
+2020,Lucy Cavendish,"Theology, Religion & Philosophy of Religion",Home,Other,Other and Overseas,1,0,0
+2020,Lucy Cavendish,Veterinary Medicine,Home,Further Education,Maintained,3,0,0
+2020,Lucy Cavendish,Veterinary Medicine,Home,Grammar School,Maintained,1,1,1
+2020,Lucy Cavendish,Veterinary Medicine,Home,Other,Other and Overseas,9,1,1
+2020,Lucy Cavendish,Veterinary Medicine,International (non-UK),Other,Other and Overseas,6,2,2
+2020,St Edmund's,"Anglo-Saxon, Norse, & Celtic",Home,Independent School,Independent,0,1,1
+2020,St Edmund's,Architecture,Home,Grammar School,Maintained,1,1,0
+2020,St Edmund's,Architecture,International (non-UK),Other,Other and Overseas,2,0,0
+2020,St Edmund's,Asian & Middle Eastern Studies,Home,Other,Other and Overseas,1,1,1
+2020,St Edmund's,Asian & Middle Eastern Studies,International (non-UK),Other,Other and Overseas,1,1,1
+2020,St Edmund's,Computer Science,Home,Further Education,Maintained,2,0,0
+2020,St Edmund's,Computer Science,Home,Other,Other and Overseas,2,0,0
+2020,St Edmund's,Computer Science,International (non-UK),Other,Other and Overseas,4,3,1
+2020,St Edmund's,Economics,Home,Comprehensive School,Maintained,1,0,0
+2020,St Edmund's,Economics,Home,Grammar School,Maintained,1,1,1
+2020,St Edmund's,Economics,Home,Other,Other and Overseas,3,0,0
+2020,St Edmund's,Economics,International (non-UK),Independent School,Independent,1,1,0
+2020,St Edmund's,Economics,International (non-UK),Other,Other and Overseas,4,3,1
+2020,St Edmund's,Education,Home,Further Education,Maintained,1,0,0
+2020,St Edmund's,Education,Home,Independent School,Independent,1,1,1
+2020,St Edmund's,Engineering,Home,Comprehensive School,Maintained,1,0,0
+2020,St Edmund's,Engineering,Home,Further Education,Maintained,1,1,1
+2020,St Edmund's,Engineering,International (non-UK),Other,Other and Overseas,7,4,3
+2020,St Edmund's,English,Home,Independent School,Independent,0,1,1
+2020,St Edmund's,English,Home,Other,Other and Overseas,1,1,1
+2020,St Edmund's,English,International (non-UK),Other,Other and Overseas,1,0,0
+2020,St Edmund's,Geography,Home,Other,Other and Overseas,1,0,0
+2020,St Edmund's,History,Home,Further Education,Maintained,1,1,1
+2020,St Edmund's,History,Home,Grammar School,Maintained,0,1,1
+2020,St Edmund's,History,Home,Other,Other and Overseas,1,1,1
+2020,St Edmund's,History,Home,Tertiary College,Maintained,1,0,0
+2020,St Edmund's,History & Modern Languages,International (non-UK),Other,Other and Overseas,1,0,0
+2020,St Edmund's,History & Politics,Home,Other,Other and Overseas,3,0,0
+2020,St Edmund's,"Human, Social, & Political Sciences",Home,Further Education,Maintained,1,1,0
+2020,St Edmund's,"Human, Social, & Political Sciences",International (non-UK),Other,Other and Overseas,3,3,3
+2020,St Edmund's,Land Economy,Home,Independent School,Independent,1,0,0
+2020,St Edmund's,Land Economy,International (non-UK),Other,Other and Overseas,2,0,0
+2020,St Edmund's,Law,Home,Other,Other and Overseas,1,1,1
+2020,St Edmund's,Law,Home,Sixth Form College,Maintained,0,1,1
+2020,St Edmund's,Law,International (non-UK),Other,Other and Overseas,12,5,5
+2020,St Edmund's,Linguistics,Home,Other,Other and Overseas,1,0,0
+2020,St Edmund's,Mathematics,Home,Other,Other and Overseas,3,0,0
+2020,St Edmund's,Mathematics,Home,Sixth Form College,Maintained,1,0,0
+2020,St Edmund's,Mathematics,International (non-UK),Independent School,Independent,1,1,0
+2020,St Edmund's,Mathematics,International (non-UK),Other,Other and Overseas,6,2,0
+2020,St Edmund's,Medicine,Home,Comprehensive School,Maintained,1,0,0
+2020,St Edmund's,Medicine,Home,Further Education,Maintained,4,0,0
+2020,St Edmund's,Medicine,Home,Other,Other and Overseas,8,2,1
+2020,St Edmund's,Medicine,International (non-UK),Other,Other and Overseas,14,1,1
+2020,St Edmund's,Medicine Graduate Course,Home,Comprehensive School,Maintained,1,0,0
+2020,St Edmund's,Medicine Graduate Course,Home,Further Education,Maintained,1,0,0
+2020,St Edmund's,Medicine Graduate Course,Home,Independent School,Independent,1,0,0
+2020,St Edmund's,Medicine Graduate Course,Home,Other,Other and Overseas,96,10,7
+2020,St Edmund's,Medicine Graduate Course,Home,Sixth Form College,Maintained,1,0,0
+2020,St Edmund's,Medicine Graduate Course,International (non-UK),Other,Other and Overseas,25,1,1
+2020,St Edmund's,Natural Sciences,Home,Further Education,Maintained,2,0,0
+2020,St Edmund's,Natural Sciences,Home,Grammar School,Maintained,1,0,0
+2020,St Edmund's,Natural Sciences,Home,Independent School,Independent,1,0,0
+2020,St Edmund's,Natural Sciences,Home,Other,Other and Overseas,1,0,0
+2020,St Edmund's,Natural Sciences,International (non-UK),Other,Other and Overseas,7,8,7
+2020,St Edmund's,Philosophy,International (non-UK),Other,Other and Overseas,1,0,0
+2020,St Edmund's,Psychological & Behavioural Sciences,Home,Comprehensive School,Maintained,0,1,1
+2020,St Edmund's,Psychological & Behavioural Sciences,Home,Further Education,Maintained,2,1,1
+2020,St Edmund's,Psychological & Behavioural Sciences,Home,Other,Other and Overseas,1,0,0
+2020,St Edmund's,Psychological & Behavioural Sciences,International (non-UK),Other,Other and Overseas,0,1,1
+2020,St Edmund's,"Theology, Religion & Philosophy of Religion",Home,Other,Other and Overseas,0,1,1
+2020,St Edmund's,Veterinary Medicine,Home,Comprehensive School,Maintained,1,1,1
+2020,St Edmund's,Veterinary Medicine,Home,Further Education,Maintained,1,0,0
+2020,St Edmund's,Veterinary Medicine,Home,Other,Other and Overseas,7,0,0
+2020,St Edmund's,Veterinary Medicine,International (non-UK),Other,Other and Overseas,10,0,0
+2020,Wolfson,"Anglo-Saxon, Norse, & Celtic",Home,Other,Other and Overseas,1,0,0
+2020,Wolfson,Archaeology,Home,Further Education,Maintained,1,0,0
+2020,Wolfson,Archaeology,Home,Other,Other and Overseas,1,1,1
+2020,Wolfson,Architecture,International (non-UK),Other,Other and Overseas,5,2,1
+2020,Wolfson,Asian & Middle Eastern Studies,Home,Comprehensive School,Maintained,1,1,1
+2020,Wolfson,Asian & Middle Eastern Studies,Home,Other,Other and Overseas,2,0,0
+2020,Wolfson,Asian & Middle Eastern Studies,International (non-UK),Other,Other and Overseas,0,1,1
+2020,Wolfson,Chemical Engineering & Biotechnology,International (non-UK),Other,Other and Overseas,1,0,0
+2020,Wolfson,Classics (4 years),Home,Further Education,Maintained,1,1,1
+2020,Wolfson,Computer Science,Home,Independent School,Independent,1,0,0
+2020,Wolfson,Computer Science,Home,Other,Other and Overseas,2,0,0
+2020,Wolfson,Computer Science,International (non-UK),Other,Other and Overseas,7,3,2
+2020,Wolfson,Education,Home,Comprehensive School,Maintained,1,1,0
+2020,Wolfson,Education,Home,Further Education,Maintained,1,0,0
+2020,Wolfson,Education,International (non-UK),Other,Other and Overseas,1,1,1
+2020,Wolfson,Engineering,Home,Comprehensive School,Maintained,1,1,1
+2020,Wolfson,Engineering,Home,Further Education,Maintained,5,3,2
+2020,Wolfson,Engineering,International (non-UK),Other,Other and Overseas,3,1,1
+2020,Wolfson,English,Home,Comprehensive School,Maintained,2,1,1
+2020,Wolfson,English,Home,Further Education,Maintained,2,1,1
+2020,Wolfson,English,Home,Independent School,Independent,0,1,1
+2020,Wolfson,English,Home,Other,Other and Overseas,1,1,1
+2020,Wolfson,English,International (non-UK),Other,Other and Overseas,1,2,2
+2020,Wolfson,Geography,Home,Other,Other and Overseas,1,0,0
+2020,Wolfson,History,Home,Comprehensive School,Maintained,1,0,0
+2020,Wolfson,History,Home,Further Education,Maintained,3,1,1
+2020,Wolfson,History,Home,Other,Other and Overseas,3,1,1
+2020,Wolfson,History,International (non-UK),Other,Other and Overseas,1,1,0
+2020,Wolfson,History & Modern Languages,International (non-UK),Other,Other and Overseas,0,0,1
+2020,Wolfson,History & Politics,Home,Further Education,Maintained,2,1,1
+2020,Wolfson,History & Politics,Home,Other,Other and Overseas,1,0,0
+2020,Wolfson,History & Politics,International (non-UK),Other,Other and Overseas,1,2,1
+2020,Wolfson,History of Art,Home,Other,Other and Overseas,1,1,1
+2020,Wolfson,"Human, Social, & Political Sciences",Home,Comprehensive School,Maintained,1,1,1
+2020,Wolfson,"Human, Social, & Political Sciences",Home,Further Education,Maintained,4,2,2
+2020,Wolfson,"Human, Social, & Political Sciences",Home,Other,Other and Overseas,2,1,1
+2020,Wolfson,"Human, Social, & Political Sciences",International (non-UK),Other,Other and Overseas,2,3,2
+2020,Wolfson,Land Economy,Home,Further Education,Maintained,1,0,0
+2020,Wolfson,Land Economy,Home,Other,Other and Overseas,1,0,0
+2020,Wolfson,Land Economy,International (non-UK),Other,Other and Overseas,1,0,0
+2020,Wolfson,Law,Home,Further Education,Maintained,1,0,0
+2020,Wolfson,Law,Home,Grammar School,Maintained,1,0,0
+2020,Wolfson,Law,Home,Independent School,Independent,1,2,2
+2020,Wolfson,Law,Home,Other,Other and Overseas,6,1,1
+2020,Wolfson,Law,International (non-UK),Independent School,Independent,1,0,0
+2020,Wolfson,Law,International (non-UK),Other,Other and Overseas,12,7,7
+2020,Wolfson,Medicine,Home,Comprehensive School,Maintained,1,0,0
+2020,Wolfson,Medicine,Home,Further Education,Maintained,2,1,1
+2020,Wolfson,Medicine,Home,Independent School,Independent,3,1,0
+2020,Wolfson,Medicine,Home,Other,Other and Overseas,11,1,1
+2020,Wolfson,Medicine,International (non-UK),Other,Other and Overseas,18,0,0
+2020,Wolfson,Medicine Graduate Course,Home,Comprehensive School,Maintained,2,0,0
+2020,Wolfson,Medicine Graduate Course,Home,Further Education,Maintained,1,0,0
+2020,Wolfson,Medicine Graduate Course,Home,Grammar School,Maintained,1,0,0
+2020,Wolfson,Medicine Graduate Course,Home,Independent School,Independent,3,0,0
+2020,Wolfson,Medicine Graduate Course,Home,Other,Other and Overseas,92,11,8
+2020,Wolfson,Medicine Graduate Course,International (non-UK),Other,Other and Overseas,22,1,1
+2020,Wolfson,Modern & Medieval Languages,Home,Other,Other and Overseas,1,0,0
+2020,Wolfson,Modern & Medieval Languages,International (non-UK),Other,Other and Overseas,1,0,0
+2020,Wolfson,Music,Home,Comprehensive School,Maintained,0,1,1
+2020,Wolfson,Natural Sciences,Home,Comprehensive School,Maintained,0,1,1
+2020,Wolfson,Natural Sciences,Home,Further Education,Maintained,1,0,0
+2020,Wolfson,Natural Sciences,Home,Other,Other and Overseas,4,0,0
+2020,Wolfson,Natural Sciences,International (non-UK),Other,Other and Overseas,6,8,6
+2020,Wolfson,Philosophy,Home,Further Education,Maintained,1,0,0
+2020,Wolfson,Philosophy,Home,Grammar School,Maintained,1,0,0
+2020,Wolfson,Philosophy,International (non-UK),Other,Other and Overseas,1,1,1
+2020,Wolfson,Psychological & Behavioural Sciences,Home,Further Education,Maintained,2,0,0
+2020,Wolfson,Psychological & Behavioural Sciences,Home,Independent School,Independent,1,1,1
+2020,Wolfson,Psychological & Behavioural Sciences,Home,Other,Other and Overseas,1,1,1
+2020,Wolfson,Psychological & Behavioural Sciences,International (non-UK),Other,Other and Overseas,3,0,0
+2020,Wolfson,"Theology, Religion & Philosophy of Religion",Home,Comprehensive School,Maintained,1,0,0
+2020,Wolfson,"Theology, Religion & Philosophy of Religion",Home,Independent School,Independent,0,1,1
+2020,Wolfson,"Theology, Religion & Philosophy of Religion",Home,Sixth Form College,Maintained,1,0,0
+2020,Wolfson,"Theology, Religion & Philosophy of Religion",International (non-UK),Other,Other and Overseas,1,0,0
+2020,Wolfson,Veterinary Medicine,Home,Comprehensive School,Maintained,1,0,0
+2020,Wolfson,Veterinary Medicine,Home,Further Education,Maintained,1,0,0
+2020,Wolfson,Veterinary Medicine,Home,Independent School,Independent,1,1,1
+2020,Wolfson,Veterinary Medicine,Home,Other,Other and Overseas,12,3,2
+2020,Wolfson,Veterinary Medicine,Home,Sixth Form College,Maintained,1,0,0
+2020,Wolfson,Veterinary Medicine,International (non-UK),Other,Other and Overseas,4,0,0

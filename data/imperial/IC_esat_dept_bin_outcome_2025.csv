@@ -1,0 +1,160 @@
+﻿department,esat_bin,outcome,applications
+Aeronautics,0,Successful in achieving an offer,7
+Aeronautics,0,Unsuccessful - Interviewed,1
+Aeronautics,0,Unsuccessful - Not Interviewed,261
+Aeronautics,12,Successful in achieving an offer,74
+Aeronautics,12,Unsuccessful - Interviewed,61
+Aeronautics,12,Unsuccessful - Not Interviewed,263
+Aeronautics,15,Successful in achieving an offer,124
+Aeronautics,15,Unsuccessful - Interviewed,83
+Aeronautics,15,Unsuccessful - Not Interviewed,15
+Aeronautics,18,Successful in achieving an offer,71
+Aeronautics,18,Unsuccessful - Interviewed,18
+Aeronautics,18,Unsuccessful - Not Interviewed,3
+Aeronautics,21,Successful in achieving an offer,47
+Aeronautics,21,Unsuccessful - Interviewed,3
+Aeronautics,21,Unsuccessful - Not Interviewed,1
+Aeronautics,24,27,0
+Aeronautics,24,Successful in achieving an offer,19
+Aeronautics,24,Unsuccessful - Interviewed,1
+Aeronautics,3,Unsuccessful - Interviewed,1
+Aeronautics,3,Unsuccessful - Not Interviewed,42
+Aeronautics,6,Unsuccessful - Interviewed,1
+Aeronautics,6,Unsuccessful - Not Interviewed,201
+Aeronautics,9,Successful in achieving an offer,2
+Aeronautics,9,Unsuccessful - Interviewed,5
+Aeronautics,9,Unsuccessful - Not Interviewed,394
+Business School,0,Successful in achieving an offer,338
+Business School,0,Unsuccessful - Interviewed,232
+Business School,0,Unsuccessful - Not Interviewed,1707
+Chemical Engineering,0,Successful in achieving an offer,19
+Chemical Engineering,0,Unsuccessful - Not Interviewed,180
+Chemical Engineering,12,Successful in achieving an offer,134
+Chemical Engineering,12,Unsuccessful - Interviewed,28
+Chemical Engineering,12,Unsuccessful - Not Interviewed,52
+Chemical Engineering,15,Successful in achieving an offer,113
+Chemical Engineering,15,Unsuccessful - Interviewed,17
+Chemical Engineering,18,Successful in achieving an offer,38
+Chemical Engineering,18,Unsuccessful - Interviewed,10
+Chemical Engineering,21,Successful in achieving an offer,22
+Chemical Engineering,21,Unsuccessful - Interviewed,5
+Chemical Engineering,21,Unsuccessful - Not Interviewed,1
+Chemical Engineering,24,Successful in achieving an offer,9
+Chemical Engineering,24,Unsuccessful - Interviewed,2
+Chemical Engineering,3,Successful in achieving an offer,4
+Chemical Engineering,3,Unsuccessful - Not Interviewed,28
+Chemical Engineering,6,Successful in achieving an offer,6
+Chemical Engineering,6,Unsuccessful - Interviewed,1
+Chemical Engineering,6,Unsuccessful - Not Interviewed,100
+Chemical Engineering,9,Successful in achieving an offer,82
+Chemical Engineering,9,Unsuccessful - Interviewed,25
+Chemical Engineering,9,Unsuccessful - Not Interviewed,85
+Civil and Environmental Engineering,0,Successful in achieving an offer,7
+Civil and Environmental Engineering,0,Unsuccessful - Not Interviewed,145
+Civil and Environmental Engineering,12,Successful in achieving an offer,90
+Civil and Environmental Engineering,12,Unsuccessful - Not Interviewed,10
+Civil and Environmental Engineering,15,Successful in achieving an offer,49
+Civil and Environmental Engineering,15,Unsuccessful - Not Interviewed,7
+Civil and Environmental Engineering,18,21,3
+Civil and Environmental Engineering,18,24,0
+Civil and Environmental Engineering,18,Successful in achieving an offer,19
+Civil and Environmental Engineering,18,Unsuccessful - Not Interviewed,1
+Civil and Environmental Engineering,3,Successful in achieving an offer,5
+Civil and Environmental Engineering,3,Unsuccessful - Not Interviewed,9
+Civil and Environmental Engineering,6,Successful in achieving an offer,27
+Civil and Environmental Engineering,6,Unsuccessful - Not Interviewed,23
+Civil and Environmental Engineering,9,Successful in achieving an offer,86
+Civil and Environmental Engineering,9,Unsuccessful - Not Interviewed,13
+Computing,0,Successful in achieving an offer,504
+Computing,0,Unsuccessful - Not Interviewed,2804
+Design Engineering,0,Successful in achieving an offer,11
+Design Engineering,0,Unsuccessful - Not Interviewed,95
+Design Engineering,12,Successful in achieving an offer,15
+Design Engineering,12,Unsuccessful - Interviewed,27
+Design Engineering,12,Unsuccessful - Not Interviewed,46
+Design Engineering,15,Successful in achieving an offer,14
+Design Engineering,15,Unsuccessful - Interviewed,19
+Design Engineering,15,Unsuccessful - Not Interviewed,18
+Design Engineering,18,Successful in achieving an offer,2
+Design Engineering,3,Successful in achieving an offer,18
+Design Engineering,3,Unsuccessful - Interviewed,6
+Design Engineering,3,Unsuccessful - Not Interviewed,61
+Design Engineering,6,Successful in achieving an offer,75
+Design Engineering,6,Unsuccessful - Interviewed,21
+Design Engineering,6,Unsuccessful - Not Interviewed,150
+Design Engineering,9,Successful in achieving an offer,61
+Design Engineering,9,Unsuccessful - Interviewed,37
+Design Engineering,9,Unsuccessful - Not Interviewed,124
+Electrical and Electronic Engineering,0,Successful in achieving an offer,23
+Electrical and Electronic Engineering,0,Unsuccessful - Not Interviewed,277
+Electrical and Electronic Engineering,12,Successful in achieving an offer,85
+Electrical and Electronic Engineering,12,Unsuccessful - Interviewed,29
+Electrical and Electronic Engineering,12,Unsuccessful - Not Interviewed,238
+Electrical and Electronic Engineering,15,Successful in achieving an offer,100
+Electrical and Electronic Engineering,15,Unsuccessful - Interviewed,11
+Electrical and Electronic Engineering,15,Unsuccessful - Not Interviewed,243
+Electrical and Electronic Engineering,18,Successful in achieving an offer,57
+Electrical and Electronic Engineering,18,Unsuccessful - Interviewed,4
+Electrical and Electronic Engineering,18,Unsuccessful - Not Interviewed,120
+Electrical and Electronic Engineering,21,Successful in achieving an offer,54
+Electrical and Electronic Engineering,21,Unsuccessful - Interviewed,2
+Electrical and Electronic Engineering,21,Unsuccessful - Not Interviewed,55
+Electrical and Electronic Engineering,24,Successful in achieving an offer,66
+Electrical and Electronic Engineering,24,Unsuccessful - Interviewed,2
+Electrical and Electronic Engineering,24,Unsuccessful - Not Interviewed,3
+Electrical and Electronic Engineering,27,Successful in achieving an offer,4
+Electrical and Electronic Engineering,3,Successful in achieving an offer,2
+Electrical and Electronic Engineering,3,Unsuccessful - Interviewed,1
+Electrical and Electronic Engineering,3,Unsuccessful - Not Interviewed,13
+Electrical and Electronic Engineering,6,Successful in achieving an offer,16
+Electrical and Electronic Engineering,6,Unsuccessful - Interviewed,25
+Electrical and Electronic Engineering,6,Unsuccessful - Not Interviewed,55
+Electrical and Electronic Engineering,9,Successful in achieving an offer,48
+Electrical and Electronic Engineering,9,Unsuccessful - Interviewed,54
+Electrical and Electronic Engineering,9,Unsuccessful - Not Interviewed,145
+Joint Maths and Computing (JMC),0,Successful in achieving an offer,144
+Joint Maths and Computing (JMC),0,Unsuccessful - Not Interviewed,915
+Mathematics,0,Successful in achieving an offer,743
+Mathematics,0,Unsuccessful - Not Interviewed,3213
+Mechanical Engineering,0,3,53
+Mechanical Engineering,0,Successful in achieving an offer,22
+Mechanical Engineering,0,Unsuccessful - Not Interviewed,393
+Mechanical Engineering,12,Successful in achieving an offer,152
+Mechanical Engineering,12,Unsuccessful - Interviewed,90
+Mechanical Engineering,12,Unsuccessful - Not Interviewed,465
+Mechanical Engineering,15,Successful in achieving an offer,137
+Mechanical Engineering,15,Unsuccessful - Interviewed,51
+Mechanical Engineering,15,Unsuccessful - Not Interviewed,233
+Mechanical Engineering,18,Successful in achieving an offer,58
+Mechanical Engineering,18,Unsuccessful - Interviewed,25
+Mechanical Engineering,18,Unsuccessful - Not Interviewed,97
+Mechanical Engineering,21,Successful in achieving an offer,35
+Mechanical Engineering,21,Unsuccessful - Interviewed,12
+Mechanical Engineering,21,Unsuccessful - Not Interviewed,37
+Mechanical Engineering,24,Successful in achieving an offer,24
+Mechanical Engineering,24,Unsuccessful - Interviewed,9
+Mechanical Engineering,24,Unsuccessful - Not Interviewed,13
+Mechanical Engineering,27,Unsuccessful - Interviewed,1
+Mechanical Engineering,6,Unsuccessful - Interviewed,2
+Mechanical Engineering,6,Unsuccessful - Not Interviewed,243
+Mechanical Engineering,9,Successful in achieving an offer,22
+Mechanical Engineering,9,Unsuccessful - Interviewed,38
+Mechanical Engineering,9,Unsuccessful - Not Interviewed,496
+Physics,0,3,28
+Physics,0,6,113
+Physics,0,Successful in achieving an offer,16
+Physics,0,Unsuccessful - Not Interviewed,267
+Physics,12,Successful in achieving an offer,180
+Physics,12,Unsuccessful - Not Interviewed,283
+Physics,15,Successful in achieving an offer,238
+Physics,15,Unsuccessful - Not Interviewed,165
+Physics,18,Successful in achieving an offer,129
+Physics,18,Unsuccessful - Not Interviewed,83
+Physics,21,Successful in achieving an offer,87
+Physics,21,Unsuccessful - Not Interviewed,31
+Physics,24,Successful in achieving an offer,73
+Physics,24,Unsuccessful - Not Interviewed,18
+Physics,27,Successful in achieving an offer,5
+Physics,27,Unsuccessful - Not Interviewed,1
+Physics,9,Successful in achieving an offer,16
+Physics,9,Unsuccessful - Not Interviewed,273

@@ -1,0 +1,195 @@
+﻿table,cycle,domicile,course,college,cohort,applications,offers,admitted,offer_rate_pct,admit_rate_pct,offer_to_admit_pct
+T1.1,2025,ALL,,,,23329,3891,3302,16.68,14.15,84.86
+T1.1,2024,ALL,,,,23061,3793,3245,16.45,14.07,85.55
+T1.1,2023,ALL,,,,23211,3721,3219,16.03,13.87,86.51
+T1.1,2022,ALL,,,,23819,3645,3271,15.3,13.73,89.74
+T1.1,2021,ALL,,,,24338,3555,3298,14.61,13.55,92.77
+T1.3,2025,UK,,,,14340,3006,2609,20.96,18.19,86.79
+T1.3,2024,UK,,,,14694,2996,2612,20.39,17.78,87.18
+T1.3,2023,UK,,,,14636,2905,2560,19.85,17.49,88.12
+T1.3,2022,UK,,,,14569,2806,2596,19.26,17.82,92.52
+T1.3,2021,UK,,,,14401,2781,2691,19.31,18.69,96.76
+T1.3,2025,EU,,,,1389,101,82,7.27,5.9,81.19
+T1.3,2024,EU,,,,1492,125,103,8.38,6.9,82.4
+T1.3,2023,EU,,,,1572,150,119,9.54,7.57,79.33
+T1.3,2022,EU,,,,1787,163,124,9.12,6.94,76.07
+T1.3,2021,EU,,,,2136,166,128,7.77,5.99,77.11
+T1.3,2025,NON-EU,,,,7600,784,611,10.32,8.04,77.93
+T1.3,2024,NON-EU,,,,6875,672,530,9.77,7.71,78.87
+T1.3,2023,NON-EU,,,,7003,666,540,9.51,7.71,81.08
+T1.3,2022,NON-EU,,,,7463,676,551,9.06,7.38,81.51
+T1.3,2021,NON-EU,,,,7801,608,479,7.79,6.14,78.78
+T1.4,2023-2025,country,,,UK,43670,,7781,,17.82,
+T1.4,2023-2025,country,,,China,6025,,559,,9.28,
+T1.4,2023-2025,country,,,United States of America,2891,,202,,6.99,
+T1.4,2023-2025,country,,,Singapore,1821,,252,,13.84,
+T1.4,2023-2025,country,,,India,1719,,70,,4.07,
+T1.4,2023-2025,country,,,Hong Kong,1267,,150,,11.84,
+T1.4,2023-2025,country,,,Canada,864,,52,,6.02,
+T1.4,2023-2025,country,,,Germany,752,,51,,6.78,
+T1.4,2023-2025,country,,,Malaysia,593,,37,,6.24,
+T1.4,2023-2025,country,,,France,560,,40,,7.14,
+T1.4,2023-2025,country,,,Spain,490,,,,,
+T1.4,2023-2025,country,,,Australia,,,62,,,
+T4.2_school_type,2023-2025,UK,Biochemistry,,state,1037,208,185,20.06,17.84,88.94
+T4.2_school_type,2023-2025,UK,Biochemistry,,independent,368,78,68,21.2,18.48,87.18
+T4.2_school_type,2023-2025,UK,Biology,,state,783,228,200,29.12,25.54,87.72
+T4.2_school_type,2023-2025,UK,Biology,,independent,333,108,94,32.43,28.23,87.04
+T4.2_school_type,2023-2025,UK,Biomedical Sciences,,state,670,71,68,10.6,10.15,95.77
+T4.2_school_type,2023-2025,UK,Biomedical Sciences,,independent,191,25,24,13.09,12.57,96.0
+T4.2_school_type,2023-2025,UK,Chemistry,,state,1227,292,236,23.8,19.23,80.82
+T4.2_school_type,2023-2025,UK,Chemistry,,independent,574,189,178,32.93,31.01,94.18
+T4.2_school_type,2023-2025,UK,Classics,,state,347,146,113,42.07,32.56,77.4
+T4.2_school_type,2023-2025,UK,Classics,,independent,423,174,157,41.13,37.12,90.23
+T4.2_school_type,2023-2025,UK,Computer Science,,state,1123,89,85,7.93,7.57,95.51
+T4.2_school_type,2023-2025,UK,Computer Science,,independent,228,33,32,14.47,14.04,96.97
+T4.2_school_type,2023-2025,UK,Economics & Management,,state,1613,119,105,7.38,6.51,88.24
+T4.2_school_type,2023-2025,UK,Economics & Management,,independent,731,62,55,8.48,7.52,88.71
+T4.2_school_type,2023-2025,UK,Engineering Science,,state,1153,244,208,21.16,18.04,85.25
+T4.2_school_type,2023-2025,UK,Engineering Science,,independent,467,130,114,27.84,24.41,87.69
+T4.2_school_type,2023-2025,UK,English Language & Literature,,state,1490,430,359,28.86,24.09,83.49
+T4.2_school_type,2023-2025,UK,English Language & Literature,,independent,646,208,194,32.2,30.03,93.27
+T4.2_school_type,2023-2025,UK,Experimental Psychology,,state,618,120,89,19.42,14.4,74.17
+T4.2_school_type,2023-2025,UK,Experimental Psychology,,independent,135,21,16,15.56,11.85,76.19
+T4.2_school_type,2023-2025,UK,Geography,,state,524,177,135,33.78,25.76,76.27
+T4.2_school_type,2023-2025,UK,Geography,,independent,243,67,59,27.57,24.28,88.06
+T4.2_school_type,2023-2025,UK,History,,state,1444,466,391,32.27,27.08,83.91
+T4.2_school_type,2023-2025,UK,History,,independent,824,201,181,24.39,21.97,90.05
+T4.2_school_type,2023-2025,UK,History and Politics,,state,512,95,83,18.55,16.21,87.37
+T4.2_school_type,2023-2025,UK,History and Politics,,independent,146,20,19,13.7,13.01,95.0
+T4.2_school_type,2023-2025,UK,Law,,state,3171,408,333,12.87,10.5,81.62
+T4.2_school_type,2023-2025,UK,Law,,independent,701,109,101,15.55,14.41,92.66
+T4.2_school_type,2023-2025,UK,Materials Science,,state,154,57,52,37.01,33.77,91.23
+T4.2_school_type,2023-2025,UK,Materials Science,,independent,84,30,28,35.71,33.33,93.33
+T4.2_school_type,2023-2025,UK,Mathematics,,state,2718,296,282,10.89,10.38,95.27
+T4.2_school_type,2023-2025,UK,Mathematics,,independent,632,91,87,14.4,13.77,95.6
+T4.2_school_type,2023-2025,UK,Mathematics & Computer Science,,state,829,68,68,8.2,8.2,100.0
+T4.2_school_type,2023-2025,UK,Mathematics & Computer Science,,independent,167,23,23,13.77,13.77,100.0
+T4.2_school_type,2023-2025,UK,Medicine,,state,2220,328,295,14.77,13.29,89.94
+T4.2_school_type,2023-2025,UK,Medicine,,independent,643,138,133,21.46,20.68,96.38
+T4.2_school_type,2023-2025,UK,Modern Languages,,state,520,298,242,57.31,46.54,81.21
+T4.2_school_type,2023-2025,UK,Modern Languages,,independent,323,163,147,50.46,45.51,90.18
+T4.2_school_type,2023-2025,UK,Modern Languages & Linguistics,,state,170,87,69,51.18,40.59,79.31
+T4.2_school_type,2023-2025,UK,Modern Languages & Linguistics,,independent,64,33,32,51.56,50.0,96.97
+T4.2_school_type,2023-2025,UK,Music,,state,226,137,106,60.62,46.9,77.37
+T4.2_school_type,2023-2025,UK,Music,,independent,206,108,96,52.43,46.6,88.89
+T4.2_school_type,2023-2025,UK,"Philosophy, Politics & Economics",,state,1899,372,330,19.59,17.38,88.71
+T4.2_school_type,2023-2025,UK,"Philosophy, Politics & Economics",,independent,879,144,135,16.38,15.36,93.75
+T4.2_school_type,2023-2025,UK,Physics,,state,2418,250,238,10.34,9.84,95.2
+T4.2_school_type,2023-2025,UK,Physics,,independent,609,95,94,15.6,15.44,98.95
+T4.2_school_type,2023-2025,UK,"Psychology, Philosophy & Linguistics",,state,297,61,45,20.54,15.15,73.77
+T4.2_school_type,2023-2025,UK,"Psychology, Philosophy & Linguistics",,independent,103,25,24,24.27,23.3,96.0
+T4.2_school_type,2023-2025,UK,Theology and Religion,,state,147,62,53,42.18,36.05,85.48
+T4.2_school_type,2023-2025,UK,Theology and Religion,,independent,119,38,34,31.93,28.57,89.47
+T5.2_gender,2023-2025,UK,Biochemistry,,female,914,184,166,20.13,18.16,90.22
+T5.2_gender,2023-2025,UK,Biochemistry,,male,541,106,91,19.59,16.82,85.85
+T5.2_gender,2023-2025,UK,Biology,,female,713,215,189,30.15,26.51,87.91
+T5.2_gender,2023-2025,UK,Biology,,male,431,124,112,28.77,25.99,90.32
+T5.2_gender,2023-2025,UK,Biomedical Sciences,,female,670,73,70,10.9,10.45,95.89
+T5.2_gender,2023-2025,UK,Biomedical Sciences,,male,218,25,24,11.47,11.01,96.0
+T5.2_gender,2023-2025,UK,Chemistry,,female,865,200,163,23.12,18.84,81.5
+T5.2_gender,2023-2025,UK,Chemistry,,male,951,282,253,29.65,26.6,89.72
+T5.2_gender,2023-2025,UK,Classics,,female,480,204,168,42.5,35.0,82.35
+T5.2_gender,2023-2025,UK,Classics,,male,295,117,103,39.66,34.92,88.03
+T5.2_gender,2023-2025,UK,Computer Science,,female,259,29,28,11.2,10.81,96.55
+T5.2_gender,2023-2025,UK,Computer Science,,male,1108,91,87,8.21,7.85,95.6
+T5.2_gender,2023-2025,UK,Economics & Management,,female,810,77,68,9.51,8.4,88.31
+T5.2_gender,2023-2025,UK,Economics & Management,,male,1610,110,97,6.83,6.02,88.18
+T5.2_gender,2023-2025,UK,Engineering Science,,female,386,83,65,21.5,16.84,78.31
+T5.2_gender,2023-2025,UK,Engineering Science,,male,1264,292,259,23.1,20.49,88.7
+T5.2_gender,2023-2025,UK,English Language & Literature,,female,1756,480,415,27.33,23.63,86.46
+T5.2_gender,2023-2025,UK,English Language & Literature,,male,424,164,144,38.68,33.96,87.8
+T5.2_gender,2023-2025,UK,Experimental Psychology,,female,641,114,92,17.78,14.35,80.7
+T5.2_gender,2023-2025,UK,Experimental Psychology,,male,129,27,16,20.93,12.4,59.26
+T5.2_gender,2023-2025,UK,Geography,,female,457,155,126,33.92,27.57,81.29
+T5.2_gender,2023-2025,UK,Geography,,male,336,98,79,29.17,23.51,80.61
+T5.2_gender,2023-2025,UK,History,,female,1177,371,311,31.52,26.42,83.83
+T5.2_gender,2023-2025,UK,History,,male,1132,298,265,26.33,23.41,88.93
+T5.2_gender,2023-2025,UK,History and Politics,,female,321,61,55,19.0,17.13,90.16
+T5.2_gender,2023-2025,UK,History and Politics,,male,355,54,46,15.21,12.96,85.19
+T5.2_gender,2023-2025,UK,Law,,female,2777,347,299,12.5,10.77,86.17
+T5.2_gender,2023-2025,UK,Law,,male,1340,206,170,15.37,12.69,82.52
+T5.2_gender,2023-2025,UK,Materials Science,,female,78,27,23,34.62,29.49,85.19
+T5.2_gender,2023-2025,UK,Materials Science,,male,160,60,57,37.5,35.62,95.0
+T5.2_gender,2023-2025,UK,Mathematics,,female,932,106,102,11.37,10.94,96.23
+T5.2_gender,2023-2025,UK,Mathematics,,male,2437,281,267,11.53,10.96,95.02
+T5.2_gender,2023-2025,UK,Mathematics & Computer Science,,female,192,14,14,7.29,7.29,100.0
+T5.2_gender,2023-2025,UK,Mathematics & Computer Science,,male,828,73,73,8.82,8.82,100.0
+T5.2_gender,2023-2025,UK,Medicine,,female,1895,268,241,14.14,12.72,89.93
+T5.2_gender,2023-2025,UK,Medicine,,male,1137,211,198,18.56,17.41,93.84
+T5.2_gender,2023-2025,UK,Modern Languages,,female,598,328,273,54.85,45.65,83.23
+T5.2_gender,2023-2025,UK,Modern Languages,,male,263,140,123,53.23,46.77,87.86
+T5.2_gender,2023-2025,UK,Modern Languages & Linguistics,,female,156,80,65,51.28,41.67,81.25
+T5.2_gender,2023-2025,UK,Modern Languages & Linguistics,,male,74,37,33,50.0,44.59,89.19
+T5.2_gender,2023-2025,UK,Music,,female,222,123,93,55.41,41.89,75.61
+T5.2_gender,2023-2025,UK,Music,,male,224,124,111,55.36,49.55,89.52
+T5.2_gender,2023-2025,UK,"Philosophy, Politics & Economics",,female,1083,215,196,19.85,18.1,91.16
+T5.2_gender,2023-2025,UK,"Philosophy, Politics & Economics",,male,1783,313,279,17.55,15.65,89.14
+T5.2_gender,2023-2025,UK,Physics,,female,856,82,79,9.58,9.23,96.34
+T5.2_gender,2023-2025,UK,Physics,,male,2184,261,253,11.95,11.58,96.93
+T5.2_gender,2023-2025,UK,"Psychology, Philosophy & Linguistics",,female,310,63,48,20.32,15.48,76.19
+T5.2_gender,2023-2025,UK,"Psychology, Philosophy & Linguistics",,male,99,21,19,21.21,19.19,90.48
+T5.2_gender,2023-2025,UK,Theology and Religion,,female,157,69,57,43.95,36.31,82.61
+T5.2_gender,2023-2025,UK,Theology and Religion,,male,143,56,53,39.16,37.06,94.64
+T4.3_school_college,2023-2025,UK,,Balliol College,state,1456,204,186,14.01,12.77,91.18
+T4.3_school_college,2023-2025,UK,,Balliol College,independent,517,100,93,19.34,17.99,93.0
+T4.3_school_college,2023-2025,UK,,Brasenose College,state,1855,258,226,13.91,12.18,87.6
+T4.3_school_college,2023-2025,UK,,Brasenose College,independent,481,62,54,12.89,11.23,87.1
+T4.3_school_college,2023-2025,UK,,Christ Church,state,1310,248,218,18.93,16.64,87.9
+T4.3_school_college,2023-2025,UK,,Christ Church,independent,560,125,107,22.32,19.11,85.6
+T4.3_school_college,2023-2025,UK,,Corpus Christi College,state,472,113,97,23.94,20.55,85.84
+T4.3_school_college,2023-2025,UK,,Corpus Christi College,independent,206,62,59,30.1,28.64,95.16
+T4.3_school_college,2023-2025,UK,,Exeter College,state,781,175,141,22.41,18.05,80.57
+T4.3_school_college,2023-2025,UK,,Exeter College,independent,422,93,83,22.04,19.67,89.25
+T4.3_school_college,2023-2025,UK,,Hertford College,state,1072,237,204,22.11,19.03,86.08
+T4.3_school_college,2023-2025,UK,,Hertford College,independent,240,67,61,27.92,25.42,91.04
+T4.3_school_college,2023-2025,UK,,Jesus College,state,933,201,174,21.54,18.65,86.57
+T4.3_school_college,2023-2025,UK,,Jesus College,independent,376,88,78,23.4,20.74,88.64
+T4.3_school_college,2023-2025,UK,,Keble College,state,1791,222,194,12.4,10.83,87.39
+T4.3_school_college,2023-2025,UK,,Keble College,independent,652,108,98,16.56,15.03,90.74
+T4.3_school_college,2023-2025,UK,,Lady Margaret Hall,state,779,180,161,23.11,20.67,89.44
+T4.3_school_college,2023-2025,UK,,Lady Margaret Hall,independent,218,110,105,50.46,48.17,95.45
+T4.3_school_college,2023-2025,UK,,Lincoln College,state,802,155,129,19.33,16.08,83.23
+T4.3_school_college,2023-2025,UK,,Lincoln College,independent,429,91,90,21.21,20.98,98.9
+T4.3_school_college,2023-2025,UK,,Magdalen College,state,1816,189,161,10.41,8.87,85.19
+T4.3_school_college,2023-2025,UK,,Magdalen College,independent,619,104,94,16.8,15.19,90.38
+T4.3_school_college,2023-2025,UK,,Mansfield College,state,745,203,177,27.25,23.76,87.19
+T4.3_school_college,2023-2025,UK,,Mansfield College,independent,61,9,10,14.75,16.39,111.11
+T4.3_school_college,2023-2025,UK,,Merton College,state,937,177,150,18.89,16.01,84.75
+T4.3_school_college,2023-2025,UK,,Merton College,independent,333,85,81,25.53,24.32,95.29
+T4.3_school_college,2023-2025,UK,,New College,state,1375,210,189,15.27,13.75,90.0
+T4.3_school_college,2023-2025,UK,,New College,independent,837,148,141,17.68,16.85,95.27
+T4.3_school_college,2023-2025,UK,,Oriel College,state,506,114,98,22.53,19.37,85.96
+T4.3_school_college,2023-2025,UK,,Oriel College,independent,348,109,93,31.32,26.72,85.32
+T4.3_school_college,2023-2025,UK,,Pembroke College,state,797,169,130,21.2,16.31,76.92
+T4.3_school_college,2023-2025,UK,,Pembroke College,independent,464,127,112,27.37,24.14,88.19
+T4.3_school_college,2023-2025,UK,,Regent's Park College,state,187,68,60,36.36,32.09,88.24
+T4.3_school_college,2023-2025,UK,,Regent's Park College,independent,58,28,25,48.28,43.1,89.29
+T4.3_school_college,2023-2025,UK,,Somerville College,state,907,233,195,25.69,21.5,83.69
+T4.3_school_college,2023-2025,UK,,Somerville College,independent,324,80,76,24.69,23.46,95.0
+T4.3_school_college,2023-2025,UK,,St Anne's College,state,753,228,195,30.28,25.9,85.53
+T4.3_school_college,2023-2025,UK,,St Anne's College,independent,214,80,74,37.38,34.58,92.5
+T4.3_school_college,2023-2025,UK,,St Catherine's College,state,975,242,191,24.82,19.59,78.93
+T4.3_school_college,2023-2025,UK,,St Catherine's College,independent,319,110,101,34.48,31.66,91.82
+T4.3_school_college,2023-2025,UK,,St Edmund Hall,state,611,177,152,28.97,24.88,85.88
+T4.3_school_college,2023-2025,UK,,St Edmund Hall,independent,330,87,83,26.36,25.15,95.4
+T4.3_school_college,2023-2025,UK,,St Hilda's College,state,720,221,185,30.69,25.69,83.71
+T4.3_school_college,2023-2025,UK,,St Hilda's College,independent,313,106,94,33.87,30.03,88.68
+T4.3_school_college,2023-2025,UK,,St Hugh's College,state,717,185,137,25.8,19.11,74.05
+T4.3_school_college,2023-2025,UK,,St Hugh's College,independent,335,118,109,35.22,32.54,92.37
+T4.3_school_college,2023-2025,UK,,St John's College,state,1588,227,188,14.29,11.84,82.82
+T4.3_school_college,2023-2025,UK,,St John's College,independent,487,98,84,20.12,17.25,85.71
+T4.3_school_college,2023-2025,UK,,St Peter's College,state,571,183,163,32.05,28.55,89.07
+T4.3_school_college,2023-2025,UK,,St Peter's College,independent,370,93,88,25.14,23.78,94.62
+T4.3_school_college,2023-2025,UK,,The Queen's College,state,809,161,140,19.9,17.31,86.96
+T4.3_school_college,2023-2025,UK,,The Queen's College,independent,428,99,92,23.13,21.5,92.93
+T4.3_school_college,2023-2025,UK,,Trinity College,state,840,137,121,16.31,14.4,88.32
+T4.3_school_college,2023-2025,UK,,Trinity College,independent,433,95,82,21.94,18.94,86.32
+T4.3_school_college,2023-2025,UK,,University College,state,778,206,159,26.48,20.44,77.18
+T4.3_school_college,2023-2025,UK,,University College,independent,256,98,92,38.28,35.94,93.88
+T4.3_school_college,2023-2025,UK,,Wadham College,state,1085,247,213,22.76,19.63,86.23
+T4.3_school_college,2023-2025,UK,,Wadham College,independent,254,98,89,38.58,35.04,90.82
+T4.3_school_college,2023-2025,UK,,Worcester College,state,2348,288,256,12.27,10.9,88.89
+T4.3_school_college,2023-2025,UK,,Worcester College,independent,469,44,41,9.38,8.74,93.18
+T4.3_school_college,2023-2025,UK,,University total (2023–25),state,30367,5870,5001,19.33,16.47,85.2
+T4.3_school_college,2023-2025,UK,,University total (2023–25),independent,11355,2723,2489,23.98,21.92,91.41

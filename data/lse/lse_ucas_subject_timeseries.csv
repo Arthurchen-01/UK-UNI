@@ -1,0 +1,67 @@
+﻿school,Year,Subject group HECoS CAH1,Main scheme applications,Main scheme offers,offer_rate,Accepted applicants,accept_rate
+LSE,2019,(CAH19) language and area studies,200,45,0.23,15,0.075
+LSE,2020,(CAH19) language and area studies,200,60,0.299,20,0.1
+LSE,2021,(CAH19) language and area studies,185,50,0.282,20,0.1081
+LSE,2022,(CAH19) language and area studies,185,65,0.349,15,0.0811
+LSE,2023,(CAH19) language and area studies,180,65,0.366,20,0.1111
+LSE,2024,(CAH19) language and area studies,195,65,0.342,20,0.1026
+LSE,2025,(CAH19) language and area studies,145,60,0.402,15,0.1034
+LSE,2019,(CAH17) business and management,3925,865,0.22,365,0.093
+LSE,2020,(CAH17) business and management,4150,955,0.23,490,0.1181
+LSE,2021,(CAH17) business and management,4885,520,0.107,345,0.0706
+LSE,2022,(CAH17) business and management,5140,790,0.154,425,0.0827
+LSE,2023,(CAH17) business and management,4815,730,0.151,375,0.0779
+LSE,2024,(CAH17) business and management,5370,750,0.14,385,0.0717
+LSE,2025,(CAH17) business and management,6330,780,0.124,430,0.0679
+LSE,2019,(CAH15) social sciences,10195,2020,0.198,755,0.0741
+LSE,2020,(CAH15) social sciences,10550,2150,0.204,1010,0.0957
+LSE,2021,(CAH15) social sciences,12345,1365,0.111,715,0.0579
+LSE,2022,(CAH15) social sciences,12320,1955,0.159,950,0.0771
+LSE,2023,(CAH15) social sciences,11960,1715,0.143,735,0.0615
+LSE,2024,(CAH15) social sciences,12515,1940,0.155,840,0.0671
+LSE,2025,(CAH15) social sciences,12210,1910,0.156,850,0.0696
+LSE,2019,"(CAH20) historical, philosophical and religious studies",2075,610,0.293,180,0.0867
+LSE,2020,"(CAH20) historical, philosophical and religious studies",2005,660,0.329,230,0.1147
+LSE,2021,"(CAH20) historical, philosophical and religious studies",2280,405,0.179,175,0.0768
+LSE,2022,"(CAH20) historical, philosophical and religious studies",2295,605,0.264,235,0.1024
+LSE,2023,"(CAH20) historical, philosophical and religious studies",2380,545,0.229,205,0.0861
+LSE,2024,"(CAH20) historical, philosophical and religious studies",2270,570,0.251,205,0.0903
+LSE,2025,"(CAH20) historical, philosophical and religious studies",2445,525,0.215,200,0.0818
+LSE,2023,(CAH11) computing,185,30,0.159,10,0.0541
+LSE,2024,(CAH11) computing,245,45,0.183,15,0.0612
+LSE,2025,(CAH11) computing,320,55,0.175,20,0.0625
+LSE,2019,"(CAH26) geography, earth and environmental studies",465,240,0.518,60,0.129
+LSE,2020,"(CAH26) geography, earth and environmental studies",525,245,0.463,75,0.1429
+LSE,2021,"(CAH26) geography, earth and environmental studies",570,140,0.249,60,0.1053
+LSE,2022,"(CAH26) geography, earth and environmental studies",625,185,0.298,75,0.12
+LSE,2023,"(CAH26) geography, earth and environmental studies",705,165,0.231,60,0.0851
+LSE,2024,"(CAH26) geography, earth and environmental studies",665,180,0.271,65,0.0977
+LSE,2025,"(CAH26) geography, earth and environmental studies",715,165,0.233,60,0.0839
+LSE,2019,(CAH04) psychology,375,110,0.296,35,0.0933
+LSE,2020,(CAH04) psychology,525,135,0.261,35,0.0667
+LSE,2021,(CAH04) psychology,680,115,0.167,45,0.0662
+LSE,2022,(CAH04) psychology,785,160,0.204,55,0.0701
+LSE,2023,(CAH04) psychology,760,185,0.246,55,0.0724
+LSE,2024,(CAH04) psychology,915,210,0.231,55,0.0601
+LSE,2025,(CAH04) psychology,1135,240,0.213,75,0.0661
+LSE,2019,(CAH09) mathematical sciences,1460,325,0.223,130,0.089
+LSE,2020,(CAH09) mathematical sciences,1580,335,0.213,165,0.1044
+LSE,2021,(CAH09) mathematical sciences,2145,290,0.135,185,0.0862
+LSE,2022,(CAH09) mathematical sciences,2430,375,0.154,180,0.0741
+LSE,2023,(CAH09) mathematical sciences,2470,370,0.15,185,0.0749
+LSE,2024,(CAH09) mathematical sciences,2950,380,0.129,180,0.061
+LSE,2025,(CAH09) mathematical sciences,2885,385,0.134,195,0.0676
+LSE,2019,(CAH16) law,2560,520,0.203,170,0.0664
+LSE,2020,(CAH16) law,2580,590,0.228,220,0.0853
+LSE,2021,(CAH16) law,2755,380,0.137,180,0.0653
+LSE,2022,(CAH16) law,2840,490,0.172,210,0.0739
+LSE,2023,(CAH16) law,2790,410,0.146,165,0.0591
+LSE,2024,(CAH16) law,3070,450,0.146,185,0.0603
+LSE,2025,(CAH16) law,3240,515,0.159,215,0.0664
+LSE,2019,All,21255,4735,0.223,1705,0.0802
+LSE,2020,All,22115,5130,0.232,2245,0.1015
+LSE,2021,All,25845,3270,0.126,1715,0.0664
+LSE,2022,All,26625,4625,0.174,2150,0.0808
+LSE,2023,All,26240,4215,0.161,1815,0.0692
+LSE,2024,All,28195,4590,0.163,1945,0.069
+LSE,2025,All,29425,4640,0.158,2060,0.07

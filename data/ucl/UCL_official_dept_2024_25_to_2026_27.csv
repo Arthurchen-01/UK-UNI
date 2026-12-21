@@ -1,0 +1,230 @@
+﻿year,row_kind,faculty,department,applications,offers,places,offer_rate_pct,places_rate_pct,offer_conversion_pct
+2024/25,department,Arts and Humanities,Arts and Sciences BASc,1110,695,201,62.61,18.11,28.9
+2024/25,department,Arts and Humanities,SELCS,1316,1022,224,77.66,17.02,21.9
+2024/25,department,Arts and Humanities,English,767,351,112,45.76,14.6,31.9
+2024/25,department,Arts and Humanities,European Social and Political Studies,601,323,104,53.74,17.3,32.2
+2024/25,department,Arts and Humanities,Slade School of Fine Art,1110,71,50,6.4,4.5,70.4
+2024/25,department,Arts and Humanities,Greek & Latin,292,257,60,88.01,20.55,23.3
+2024/25,department,Arts and Humanities,Hebrew & Jewish Studies,31,27,12,87.1,38.71,44.4
+2024/25,department,Arts and Humanities,Philosophy,617,375,90,60.78,14.59,24.0
+2024/25,department,Arts and Humanities,Information Studies,217,103,22,47.47,10.14,21.4
+2024/25,department,Arts and Humanities,SSEES,1839,921,255,50.08,13.87,27.7
+2024/25,department,Brain Sciences,Ear Institute,90,55,18,61.11,20.0,32.7
+2024/25,department,Brain Sciences,Linguistics,280,233,50,83.21,17.86,21.5
+2024/25,department,Brain Sciences,Psychology,2428,423,169,17.42,6.96,40.0
+2024/25,department,Brain Sciences,Psychology and Language Sciences,279,157,52,56.27,18.64,33.1
+2024/25,department,Brain Sciences,Neurology,277,69,20,24.91,7.22,29.0
+2024/25,department,Built Environment,Architecture,3109,385,232,12.38,7.46,60.3
+2024/25,department,Built Environment,"Environment, Energy and Resources",273,134,40,49.08,14.65,29.9
+2024/25,department,Built Environment,Planning,581,182,60,31.33,10.33,33.0
+2024/25,department,Built Environment,Sustainable Construction,139,85,30,61.15,21.58,35.3
+2024/25,department,Engineering Sciences,Biochemical Engineering,518,426,90,82.24,17.37,21.1
+2024/25,department,Engineering Sciences,Chemical Engineering,1403,459,147,32.72,10.48,32.0
+2024/25,department,Engineering Sciences,"Civil, Environmental and Geomatic Engineering",701,382,105,54.49,14.98,27.5
+2024/25,department,Engineering Sciences,Computer Science,5549,633,210,11.41,3.78,33.2
+2024/25,department,Engineering Sciences,Electronic & Electrical Engineering,1770,388,120,21.92,6.78,30.9
+2024/25,department,Engineering Sciences,Integrated Foundation Years,1231,49,42,3.98,3.41,85.7
+2024/25,department,Engineering Sciences,Management - Information Management for Business,1591,282,127,17.72,7.98,45.0
+2024/25,department,Engineering Sciences,Management - Management Science,970,211,90,21.75,9.28,42.7
+2024/25,department,Engineering Sciences,Mechanical Engineering,3201,701,214,21.9,6.69,30.5
+2024/25,department,Engineering Sciences,Medical Physics - Biomedical Engineering,849,423,105,49.82,12.37,24.8
+2024/25,department,Engineering Sciences,Medical Physics - Medical Physics,161,135,28,83.85,17.39,20.7
+2024/25,department,Engineering Sciences,Security and Crime Science,252,160,60,63.49,23.81,37.5
+2024/25,department,Engineering Sciences,"Science, Technology, Engineering and Public Policy",189,87,25,46.03,13.23,28.7
+2024/25,department,Institute of Education,Culture Communication & Media,720,211,80,29.31,11.11,37.9
+2024/25,department,Institute of Education,"Education, Practice and Society",574,303,130,52.79,22.65,42.9
+2024/25,department,Institute of Education,Learning and Leadership,299,146,30,48.83,10.03,20.5
+2024/25,department,Institute of Education,Psychology and Human Development,529,215,85,40.64,16.07,39.5
+2024/25,department,Institute of Education,Social Science,1315,509,156,38.71,11.86,30.6
+2024/25,department,Laws,Faculty of Laws,4577,590,205,12.89,4.48,34.7
+2024/25,department,Life Sciences,Biochemistry and Biotechnology,1027,382,108,37.2,10.52,28.3
+2024/25,department,Life Sciences,Biological Sciences,1147,410,103,35.75,8.98,25.1
+2024/25,department,Life Sciences,Biomedical Sciences,1940,552,134,28.45,6.91,24.3
+2024/25,department,Life Sciences,Human Sciences,217,140,39,64.52,17.97,27.9
+2024/25,department,Life Sciences,Neuroscience,657,293,74,44.6,11.26,25.3
+2024/25,department,Life Sciences,Pharmacology,581,157,44,27.02,7.57,28.0
+2024/25,department,Life Sciences,School of Pharmacy,2092,517,200,24.71,9.56,38.7
+2024/25,department,Mathematical and Physical Sciences,Chemistry,1597,880,200,55.1,12.52,22.7
+2024/25,department,Mathematical and Physical Sciences,Earth Sciences,739,381,95,51.56,12.86,24.9
+2024/25,department,Mathematical and Physical Sciences,Mathematics,3164,1273,270,40.23,8.53,21.2
+2024/25,department,Mathematical and Physical Sciences,Natural Sciences,972,552,130,56.79,13.37,23.6
+2024/25,department,Mathematical and Physical Sciences,Physics & Astronomy,1952,996,226,51.02,11.58,22.7
+2024/25,department,Mathematical and Physical Sciences,Risk & Disaster Reduction,349,181,74,51.86,21.2,40.9
+2024/25,department,Mathematical and Physical Sciences,Science & Technology Studies,400,304,89,76.0,22.25,29.3
+2024/25,department,Mathematical and Physical Sciences,Statistical Sciences,3713,500,165,13.47,4.44,33.0
+2024/25,department,Medical Sciences,Cancer Institute,264,181,30,68.56,11.36,16.6
+2024/25,department,Medical Sciences,Division of Infection and Immunity,67,47,18,70.15,26.87,38.3
+2024/25,department,Medical Sciences,Division of Medicine,815,595,164,73.01,20.12,27.6
+2024/25,department,Medical Sciences,UCL Medical School,2885,596,334,20.66,11.58,56.0
+2024/25,department,Medical Sciences,Surgery and Interventional Medicine,348,197,78,56.61,22.41,39.6
+2024/25,department,Population Health Sciences,Population Health Sciences (single line),206,175,32,84.95,15.53,18.3
+2024/25,department,Social and Historical Sciences,Institute of the Americas,219,195,67,89.04,30.59,34.4
+2024/25,department,Social and Historical Sciences,Anthropology,333,242,80,72.67,24.02,33.1
+2024/25,department,Social and Historical Sciences,Institute of Archaeology,444,355,95,79.95,21.4,26.8
+2024/25,department,Social and Historical Sciences,Economics,4251,1285,345,30.23,8.12,26.8
+2024/25,department,Social and Historical Sciences,Geography,875,627,154,71.66,17.6,24.6
+2024/25,department,Social and Historical Sciences,History,1133,891,220,78.64,19.42,24.7
+2024/25,department,Social and Historical Sciences,History of Art,341,269,74,78.89,21.7,27.5
+2024/25,department,Social and Historical Sciences,Political Science,3345,902,190,26.97,5.68,21.1
+2025/26,department,Arts and Humanities,Arts and Sciences BASc,1354,1096,217,80.95,16.03,19.8
+2025/26,department,Arts and Humanities,SELCS,1243,993,290,79.89,23.33,29.2
+2025/26,department,Arts and Humanities,English,783,429,110,54.79,14.05,25.6
+2025/26,department,Arts and Humanities,European Social and Political Studies,681,415,107,60.94,15.71,25.8
+2025/26,department,Arts and Humanities,Slade School of Fine Art,1294,163,77,12.6,5.95,47.2
+2025/26,department,Arts and Humanities,Greek & Latin,285,250,60,87.72,21.05,24.0
+2025/26,department,Arts and Humanities,Hebrew & Jewish Studies,44,34,4,77.27,9.09,11.8
+2025/26,department,Arts and Humanities,Philosophy,934,662,133,70.88,14.24,20.1
+2025/26,department,Arts and Humanities,Information Studies,287,265,26,92.33,9.06,9.8
+2025/26,department,Arts and Humanities,SSEES,2097,1639,291,78.16,13.88,17.8
+2025/26,department,Brain Sciences,Ear Institute,101,59,20,58.42,19.8,33.9
+2025/26,department,Brain Sciences,Linguistics,322,249,45,77.33,13.98,18.1
+2025/26,department,Brain Sciences,Psychology,1918,436,139,22.73,7.25,31.9
+2025/26,department,Brain Sciences,Psychology and Language Sciences,284,211,56,74.3,19.72,26.5
+2025/26,department,Brain Sciences,Human Neuroscience,400,186,25,46.5,6.25,13.4
+2025/26,department,Built Environment,Architecture,3233,539,256,16.67,7.92,47.5
+2025/26,department,Built Environment,"Environment, Energy and Resources",376,304,50,80.85,13.3,16.4
+2025/26,department,Built Environment,Planning,624,336,79,53.85,12.66,23.5
+2025/26,department,Built Environment,Sustainable Construction,445,330,70,74.16,15.73,21.2
+2025/26,department,Engineering Sciences,Biochemical Engineering,723,526,93,72.75,12.86,17.7
+2025/26,department,Engineering Sciences,Chemical Engineering,1856,612,160,32.97,8.62,26.1
+2025/26,department,Engineering Sciences,"Civil, Environmental and Geomatic Engineering",923,585,100,63.38,10.83,17.1
+2025/26,department,Engineering Sciences,Computer Science,4006,805,228,20.09,5.69,28.3
+2025/26,department,Engineering Sciences,Electronic & Electrical Engineering,2200,545,139,24.77,6.32,25.5
+2025/26,department,Engineering Sciences,Integrated Foundation Years,1710,79,52,4.62,3.04,65.8
+2025/26,department,Engineering Sciences,Management - International Management,2772,318,80,11.47,2.89,25.2
+2025/26,department,Engineering Sciences,Management - Information Management for Business,1093,396,115,36.23,10.52,29.0
+2025/26,department,Engineering Sciences,Management - Management Science,807,341,90,42.26,11.15,26.4
+2025/26,department,Engineering Sciences,Mechanical Engineering,4457,943,235,21.16,5.27,24.9
+2025/26,department,Engineering Sciences,Medical Physics - Biomedical Engineering,1235,616,133,49.88,10.77,21.6
+2025/26,department,Engineering Sciences,Medical Physics - Medical Physics,204,186,30,91.18,14.71,16.1
+2025/26,department,Engineering Sciences,Security and Crime Science,333,238,75,71.47,22.52,31.5
+2025/26,department,Engineering Sciences,"Science, Technology, Engineering and Public Policy",257,198,25,77.04,9.73,12.6
+2025/26,department,Institute of Education,Culture Communication & Media,1460,613,160,41.99,10.96,26.1
+2025/26,department,Institute of Education,"Youth, Society and Sustainable Futures",264,215,40,81.44,15.15,18.6
+2025/26,department,Institute of Education,"Education, Society and Culture",675,594,135,88.0,20.0,22.7
+2025/26,department,Institute of Education,Early Childhood Education,387,278,60,71.83,15.5,21.6
+2025/26,department,Institute of Education,Psychology with Education,699,536,90,76.68,12.88,16.8
+2025/26,department,Institute of Education,Social Research Institute,1344,1076,176,80.06,13.1,16.4
+2025/26,department,Laws,Faculty of Laws,4552,637,200,13.99,4.39,31.4
+2025/26,department,Life Sciences,Biochemistry and Biotechnology,1027,541,130,52.68,12.66,24.0
+2025/26,department,Life Sciences,Biological Sciences,1305,630,131,48.28,10.04,20.8
+2025/26,department,Life Sciences,Biomedical Sciences,1647,726,160,44.08,9.71,22.0
+2025/26,department,Life Sciences,Human Sciences,251,206,50,82.07,19.92,24.3
+2025/26,department,Life Sciences,Neuroscience,713,351,99,49.23,13.88,28.2
+2025/26,department,Life Sciences,Pharmacology,588,202,50,34.35,8.5,24.8
+2025/26,department,Life Sciences,School of Pharmacy,2223,540,200,24.29,9.0,37.0
+2025/26,department,Mathematical and Physical Sciences,Chemistry,1921,1254,220,65.28,11.45,17.5
+2025/26,department,Mathematical and Physical Sciences,Earth Sciences,969,656,110,67.7,11.35,16.8
+2025/26,department,Mathematical and Physical Sciences,Mathematics,3894,2098,324,53.88,8.32,15.4
+2025/26,department,Mathematical and Physical Sciences,Natural Sciences,1002,733,135,73.15,13.47,18.4
+2025/26,department,Mathematical and Physical Sciences,Physics & Astronomy,2250,1144,241,50.84,10.71,21.1
+2025/26,department,Mathematical and Physical Sciences,Risk & Disaster Reduction,261,223,74,85.44,28.35,33.2
+2025/26,department,Mathematical and Physical Sciences,Science & Technology Studies,447,392,78,87.7,17.45,19.9
+2025/26,department,Mathematical and Physical Sciences,Statistical Sciences,4683,847,215,18.09,4.59,25.4
+2025/26,department,Medical Sciences,Cancer Institute,307,220,35,71.66,11.4,15.9
+2025/26,department,Medical Sciences,Division of Infection and Immunity,71,56,16,78.87,22.54,28.6
+2025/26,department,Medical Sciences,Division of Medicine,1205,1000,174,82.99,14.44,17.4
+2025/26,department,Medical Sciences,UCL Medical School,2092,628,337,30.02,16.11,53.7
+2025/26,department,Medical Sciences,Surgery and Interventional Medicine,361,213,62,59.0,17.17,29.1
+2025/26,department,Population Health Sciences,Institute of Epidemiology and Health Care,359,298,77,83.01,21.45,25.8
+2025/26,department,Population Health Sciences,Global Business School for Health,1333,995,200,74.64,15.0,20.1
+2025/26,department,Social and Historical Sciences,Institute of the Americas,259,221,85,85.33,32.82,38.5
+2025/26,department,Social and Historical Sciences,Anthropology,336,239,91,71.13,27.08,38.1
+2025/26,department,Social and Historical Sciences,Institute of Archaeology,421,352,99,83.61,23.52,28.1
+2025/26,department,Social and Historical Sciences,Economics,4639,1853,500,39.94,10.78,27.0
+2025/26,department,Social and Historical Sciences,Geography,971,813,221,83.73,22.76,27.2
+2025/26,department,Social and Historical Sciences,History,1159,911,235,78.6,20.28,25.8
+2025/26,department,Social and Historical Sciences,History of Art,331,270,68,81.57,20.54,25.2
+2025/26,department,Social and Historical Sciences,Political Science,3552,1151,250,32.4,7.04,21.7
+2026/27,department,Arts and Humanities,Arts and Sciences BASc,1568,1290,205,82.27,13.07,15.9
+2026/27,department,Arts and Humanities,SELCS,1345,1062,255,78.96,18.96,24.0
+2026/27,department,Arts and Humanities,English,773,508,121,65.72,15.65,23.8
+2026/27,department,Arts and Humanities,European Social and Political Studies,795,528,102,66.42,12.83,19.3
+2026/27,department,Arts and Humanities,Slade School of Fine Art,1402,199,86,14.19,6.13,43.2
+2026/27,department,Arts and Humanities,Greek & Latin,373,329,65,88.2,17.43,19.8
+2026/27,department,Arts and Humanities,Hebrew & Jewish Studies,53,32,9,60.38,16.98,28.1
+2026/27,department,Arts and Humanities,Philosophy,1072,583,121,54.38,11.29,20.8
+2026/27,department,Arts and Humanities,Information Studies,802,326,40,40.65,4.99,12.3
+2026/27,department,Arts and Humanities,SSEES,2695,1402,281,52.02,10.43,20.0
+2026/27,department,Brain Sciences,Ear Institute,158,95,20,60.13,12.66,21.1
+2026/27,department,Brain Sciences,Linguistics,319,197,42,61.76,13.17,21.3
+2026/27,department,Brain Sciences,Psychology,2126,456,134,21.45,6.3,29.4
+2026/27,department,Brain Sciences,Psychology and Language Sciences,368,213,56,57.88,15.22,26.3
+2026/27,department,Brain Sciences,Human Neuroscience,510,138,30,27.06,5.88,21.7
+2026/27,department,Built Environment,Architecture,3363,596,256,17.72,7.61,43.0
+2026/27,department,Built Environment,"Environment, Energy and Resources",565,322,67,56.99,11.86,20.8
+2026/27,department,Built Environment,Planning,901,357,71,39.62,7.88,19.9
+2026/27,department,Built Environment,Sustainable Construction,557,295,80,52.96,14.36,27.1
+2026/27,department,Engineering Sciences,Biochemical Engineering,838,410,85,48.93,10.14,20.7
+2026/27,department,Engineering Sciences,Chemical Engineering,2293,623,162,27.17,7.06,26.0
+2026/27,department,Engineering Sciences,"Civil, Environmental and Geomatic Engineering",937,641,94,68.41,10.03,14.7
+2026/27,department,Engineering Sciences,Computer Science,3074,867,216,28.2,7.03,24.9
+2026/27,department,Engineering Sciences,Electronic & Electrical Engineering,2122,601,109,28.32,5.14,18.1
+2026/27,department,Engineering Sciences,Integrated Foundation Years,1360,76,47,5.59,3.46,61.8
+2026/27,department,Engineering Sciences,Management - International Management,4226,644,180,15.24,4.26,28.0
+2026/27,department,Engineering Sciences,Management - Information Management for Business,1614,397,110,24.6,6.82,27.7
+2026/27,department,Engineering Sciences,Management - Management Science,576,397,88,68.92,15.28,22.2
+2026/27,department,Engineering Sciences,Mechanical Engineering,5906,845,202,14.31,3.42,23.9
+2026/27,department,Engineering Sciences,Medical Physics - Biomedical Engineering,1840,470,106,25.54,5.76,22.6
+2026/27,department,Engineering Sciences,Medical Physics - Medical Physics,422,379,33,89.81,7.82,8.7
+2026/27,department,Engineering Sciences,Security and Crime Science,403,286,73,70.97,18.11,25.5
+2026/27,department,Engineering Sciences,"Science, Technology, Engineering and Public Policy",415,344,35,82.89,8.43,10.2
+2026/27,department,Institute of Education,Culture Communication & Media,1789,602,155,33.65,8.66,25.7
+2026/27,department,Institute of Education,"Youth, Society and Sustainable Futures",482,312,71,64.73,14.73,22.8
+2026/27,department,Institute of Education,"Education, Society and Culture",889,697,135,78.4,15.19,19.4
+2026/27,department,Institute of Education,Early Childhood Education,483,333,75,68.94,15.53,22.5
+2026/27,department,Institute of Education,Psychology with Education,772,490,105,63.47,13.6,21.4
+2026/27,department,Institute of Education,Social Research Institute,1297,1024,148,78.95,11.41,14.5
+2026/27,department,Laws,Faculty of Laws,5179,614,187,11.86,3.61,30.5
+2026/27,department,Life Sciences,Biochemistry and Biotechnology,1173,592,128,50.47,10.91,21.6
+2026/27,department,Life Sciences,Biological Sciences,1479,878,137,59.36,9.26,15.6
+2026/27,department,Life Sciences,Biomedical Sciences,1336,653,163,48.88,12.2,25.0
+2026/27,department,Life Sciences,Human Sciences,314,250,48,79.62,15.29,19.2
+2026/27,department,Life Sciences,Neuroscience,824,469,101,56.92,12.26,21.5
+2026/27,department,Life Sciences,Pharmacology,633,216,49,34.12,7.74,22.7
+2026/27,department,Life Sciences,School of Pharmacy,2361,536,185,22.7,7.84,34.5
+2026/27,department,Mathematical and Physical Sciences,Chemistry,2065,1113,203,53.9,9.83,18.2
+2026/27,department,Mathematical and Physical Sciences,Earth Sciences,1131,619,98,54.73,8.66,15.8
+2026/27,department,Mathematical and Physical Sciences,Mathematics,4415,1457,293,33.0,6.64,20.1
+2026/27,department,Mathematical and Physical Sciences,Natural Sciences,1259,694,129,55.12,10.25,18.6
+2026/27,department,Mathematical and Physical Sciences,Physics & Astronomy,2497,1003,212,40.17,8.49,21.1
+2026/27,department,Mathematical and Physical Sciences,Risk & Disaster Reduction,602,513,69,85.22,11.46,13.5
+2026/27,department,Mathematical and Physical Sciences,Science & Technology Studies,575,453,99,78.78,17.22,21.9
+2026/27,department,Mathematical and Physical Sciences,Statistical Sciences,7085,743,190,10.49,2.68,25.6
+2026/27,department,Medical Sciences,Cancer Institute,387,272,40,70.28,10.34,14.7
+2026/27,department,Medical Sciences,Division of Infection and Immunity,89,70,11,78.65,12.36,15.7
+2026/27,department,Medical Sciences,Division of Medicine,2003,1767,178,88.22,8.89,10.1
+2026/27,department,Medical Sciences,UCL Medical School,2635,673,324,25.54,12.3,48.1
+2026/27,department,Medical Sciences,Surgery and Interventional Medicine,424,248,47,58.49,11.08,19.0
+2024/25,faculty_total,Arts and Humanities,Arts and Humanities (Total),7900,4145,1130,52.47,14.3,27.3
+2024/25,faculty_total,Brain Sciences,Brain Sciences (Total),3354,937,309,27.94,9.21,33.0
+2024/25,faculty_total,Built Environment,Built Environment (Total),4102,786,362,19.16,8.82,46.1
+2024/25,faculty_total,Engineering Sciences,Engineering Sciences (Total),18385,4336,1363,23.58,7.41,31.4
+2024/25,faculty_total,Institute of Education,Institute of Education (Total),3437,1384,481,40.27,13.99,34.8
+2024/25,faculty_total,Laws,Laws (Total),4577,590,205,12.89,4.48,34.7
+2024/25,faculty_total,Life Sciences,Life Sciences (Total),7661,2451,702,31.99,9.16,28.6
+2024/25,faculty_total,Mathematical and Physical Sciences,Mathematical and Physical Sciences (Total),12886,5067,1249,39.32,9.69,24.6
+2024/25,faculty_total,Medical Sciences,Medical Sciences (Total),4379,1616,624,36.9,14.25,38.6
+2024/25,faculty_total,Population Health Sciences,Population Health Sciences (Total),206,175,32,84.95,15.53,18.3
+2024/25,faculty_total,Social and Historical Sciences,Social and Historical Sciences (Total),10941,4766,1225,43.56,11.2,25.7
+2025/26,faculty_total,Arts and Humanities,Arts and Humanities (Total),9002,5946,1315,66.05,14.61,22.1
+2025/26,faculty_total,Brain Sciences,Brain Sciences (Total),3025,1141,285,37.72,9.42,25.0
+2025/26,faculty_total,Built Environment,Built Environment (Total),4678,1509,455,32.26,9.73,30.2
+2025/26,faculty_total,Engineering Sciences,Engineering Sciences (Total),22576,6388,1555,28.3,6.89,24.3
+2025/26,faculty_total,Institute of Education,Institute of Education (Total),4829,3312,661,68.59,13.69,20.0
+2025/26,faculty_total,Laws,Laws (Total),4552,637,200,13.99,4.39,31.4
+2025/26,faculty_total,Life Sciences,Life Sciences (Total),7754,3196,820,41.22,10.58,25.7
+2025/26,faculty_total,Mathematical and Physical Sciences,Mathematical and Physical Sciences (Total),15427,7347,1397,47.62,9.06,19.0
+2025/26,faculty_total,Medical Sciences,Medical Sciences (Total),4036,2117,624,52.45,15.46,29.5
+2025/26,faculty_total,Population Health Sciences,Population Health Sciences (Total),1692,1293,277,76.42,16.37,21.4
+2025/26,faculty_total,Social and Historical Sciences,Social and Historical Sciences (Total),11668,5810,1549,49.79,13.28,26.7
+2026/27,faculty_total,Arts and Humanities,Arts and Humanities (Total),10878,6259,1285,57.54,11.81,20.5
+2026/27,faculty_total,Brain Sciences,Brain Sciences (Total),3481,1099,282,31.57,8.1,25.7
+2026/27,faculty_total,Built Environment,Built Environment (Total),5386,1570,474,29.15,8.8,30.2
+2026/27,faculty_total,Engineering Sciences,Engineering Sciences (Total),26026,6980,1540,26.82,5.92,22.1
+2026/27,faculty_total,Institute of Education,Institute of Education (Total),5712,3458,689,60.54,12.06,19.9
+2026/27,faculty_total,Laws,Laws (Total),5179,614,187,11.86,3.61,30.5
+2026/27,faculty_total,Life Sciences,Life Sciences (Total),8120,3594,811,44.26,9.99,22.6
+2026/27,faculty_total,Mathematical and Physical Sciences,Mathematical and Physical Sciences (Total),19629,6595,1293,33.6,6.59,19.6
+2026/27,faculty_total,Medical Sciences,Medical Sciences (Total),5538,3030,600,54.71,10.83,19.8
+2026/27,faculty_total,Social and Historical Sciences,Social and Historical Sciences (Total),14657,7263,1790,49.55,12.21,24.6

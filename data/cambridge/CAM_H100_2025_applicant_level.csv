@@ -1,0 +1,3180 @@
+﻿course,apply_year,anon_id,domicile,offer,esat_maths1,esat_physics,esat_maths2
+Engineering (H100),2025,100001,Home,Yes,9.0,8.1,6.8
+Engineering (H100),2025,100002,Home,Yes,9.0,7.2,8.9
+Engineering (H100),2025,100003,Home,Yes,8.9,9.0,5.6
+Engineering (H100),2025,100004,Home,Yes,8.9,7.2,8.3
+Engineering (H100),2025,100005,Home,Yes,8.9,6.7,8.7
+Engineering (H100),2025,100006,Home,Yes,8.9,6.3,9.0
+Engineering (H100),2025,100007,Home,Yes,8.3,7.6,6.8
+Engineering (H100),2025,100008,Home,Yes,8.3,7.2,9.0
+Engineering (H100),2025,100009,Home,Yes,8.3,7.2,8.0
+Engineering (H100),2025,100010,Home,Yes,8.3,7.2,6.8
+Engineering (H100),2025,100011,Home,Yes,8.3,7.2,6.1
+Engineering (H100),2025,100012,Home,Yes,8.3,7.2,5.4
+Engineering (H100),2025,100013,Home,Yes,8.3,6.8,6.8
+Engineering (H100),2025,100014,Home,Yes,8.3,6.8,6.4
+Engineering (H100),2025,100015,Home,Yes,8.3,6.7,7.2
+Engineering (H100),2025,100016,Home,Yes,8.3,5.6,6.8
+Engineering (H100),2025,100017,Home,Yes,8.3,4.5,8.0
+Engineering (H100),2025,100018,Home,Yes,7.6,8.1,6.5
+Engineering (H100),2025,100019,Home,Yes,7.6,7.7,8.0
+Engineering (H100),2025,100020,Home,Yes,7.6,7.7,6.4
+Engineering (H100),2025,100021,Home,Yes,7.6,7.2,8.0
+Engineering (H100),2025,100022,Home,Yes,7.6,7.2,7.2
+Engineering (H100),2025,100023,Home,Yes,7.6,7.2,6.5
+Engineering (H100),2025,100024,Home,Yes,7.6,7.2,6.4
+Engineering (H100),2025,100025,Home,Yes,7.6,6.8,8.9
+Engineering (H100),2025,100026,Home,Yes,7.6,6.8,6.4
+Engineering (H100),2025,100027,Home,Yes,7.6,5.9,6.0
+Engineering (H100),2025,100028,Home,Yes,7.6,5.9,6.0
+Engineering (H100),2025,100029,Home,Yes,7.6,5.9,6.0
+Engineering (H100),2025,100030,Home,Yes,7.6,5.9,5.3
+Engineering (H100),2025,100031,Home,Yes,7.6,3.8,5.6
+Engineering (H100),2025,100032,Home,Yes,7.0,8.9,8.6
+Engineering (H100),2025,100033,Home,Yes,7.0,8.3,6.0
+Engineering (H100),2025,100034,Home,Yes,7.0,8.3,6.0
+Engineering (H100),2025,100035,Home,Yes,7.0,7.7,7.6
+Engineering (H100),2025,100036,Home,Yes,7.0,7.7,7.2
+Engineering (H100),2025,100037,Home,Yes,7.0,7.7,5.6
+Engineering (H100),2025,100038,Home,Yes,7.0,7.2,7.6
+Engineering (H100),2025,100039,Home,Yes,7.0,6.3,6.1
+Engineering (H100),2025,100040,Home,Yes,7.0,5.9,6.0
+Engineering (H100),2025,100041,Home,Yes,7.0,5.9,4.1
+Engineering (H100),2025,100042,Home,Yes,7.0,5.6,4.9
+Engineering (H100),2025,100043,Home,Yes,7.0,5.2,7.2
+Engineering (H100),2025,100044,Home,Yes,7.0,4.9,5.6
+Engineering (H100),2025,100045,Home,Yes,7.0,4.5,6.4
+Engineering (H100),2025,100046,Home,Yes,6.6,7.6,7.9
+Engineering (H100),2025,100047,Home,Yes,6.6,6.7,6.8
+Engineering (H100),2025,100048,Home,Yes,6.6,6.7,5.0
+Engineering (H100),2025,100049,Home,Yes,6.6,6.3,6.1
+Engineering (H100),2025,100050,Home,Yes,6.6,6.0,6.1
+Engineering (H100),2025,100051,Home,Yes,6.6,6.0,5.7
+Engineering (H100),2025,100052,Home,Yes,6.6,5.6,7.9
+Engineering (H100),2025,100053,Home,Yes,6.6,5.6,7.2
+Engineering (H100),2025,100054,Home,Yes,6.6,5.2,7.5
+Engineering (H100),2025,100055,Home,Yes,6.6,5.2,5.4
+Engineering (H100),2025,100056,Home,Yes,6.6,4.8,5.0
+Engineering (H100),2025,100057,Home,Yes,6.6,4.4,5.7
+Engineering (H100),2025,100058,Home,Yes,6.6,4.4,5.7
+Engineering (H100),2025,100059,Home,Yes,6.5,7.7,6.8
+Engineering (H100),2025,100060,Home,Yes,6.5,7.7,6.4
+Engineering (H100),2025,100061,Home,Yes,6.5,7.2,8.9
+Engineering (H100),2025,100062,Home,Yes,6.5,7.2,6.0
+Engineering (H100),2025,100063,Home,Yes,6.5,6.8,4.9
+Engineering (H100),2025,100064,Home,Yes,6.5,6.8,4.9
+Engineering (H100),2025,100065,Home,Yes,6.5,5.6,7.2
+Engineering (H100),2025,100066,Home,Yes,6.5,5.6,5.3
+Engineering (H100),2025,100067,Home,Yes,6.5,5.2,4.1
+Engineering (H100),2025,100068,Home,Yes,6.2,7.2,7.9
+Engineering (H100),2025,100069,Home,Yes,6.2,7.2,6.1
+Engineering (H100),2025,100070,Home,Yes,6.2,6.7,6.5
+Engineering (H100),2025,100071,Home,Yes,6.2,6.3,4.1
+Engineering (H100),2025,100072,Home,Yes,6.2,5.6,6.1
+Engineering (H100),2025,100073,Home,Yes,6.2,5.6,5.7
+Engineering (H100),2025,100074,Home,Yes,6.2,4.8,6.1
+Engineering (H100),2025,100075,Home,Yes,6.2,4.4,6.1
+Engineering (H100),2025,100076,Home,Yes,6.2,4.4,4.1
+Engineering (H100),2025,100077,Home,Yes,6.1,7.7,4.1
+Engineering (H100),2025,100078,Home,Yes,6.1,7.2,7.6
+Engineering (H100),2025,100079,Home,Yes,6.1,6.8,5.3
+Engineering (H100),2025,100080,Home,Yes,6.1,6.3,6.4
+Engineering (H100),2025,100081,Home,Yes,6.1,5.9,5.3
+Engineering (H100),2025,100082,Home,Yes,6.1,5.2,5.3
+Engineering (H100),2025,100083,Home,Yes,6.1,5.2,4.9
+Engineering (H100),2025,100084,Home,Yes,6.1,5.2,4.5
+Engineering (H100),2025,100085,Home,Yes,6.1,5.2,3.3
+Engineering (H100),2025,100086,Home,Yes,5.8,8.1,5.4
+Engineering (H100),2025,100087,Home,Yes,5.8,7.7,4.5
+Engineering (H100),2025,100088,Home,Yes,5.8,7.6,5.0
+Engineering (H100),2025,100089,Home,Yes,5.8,7.2,8.0
+Engineering (H100),2025,100090,Home,Yes,5.8,7.2,7.2
+Engineering (H100),2025,100091,Home,Yes,5.8,7.2,5.3
+Engineering (H100),2025,100092,Home,Yes,5.8,7.2,4.6
+Engineering (H100),2025,100093,Home,Yes,5.8,6.8,6.8
+Engineering (H100),2025,100094,Home,Yes,5.8,6.8,5.6
+Engineering (H100),2025,100095,Home,Yes,5.8,6.3,6.0
+Engineering (H100),2025,100096,Home,Yes,5.8,6.3,4.9
+Engineering (H100),2025,100097,Home,Yes,5.8,6.0,5.0
+Engineering (H100),2025,100098,Home,Yes,5.8,5.9,8.0
+Engineering (H100),2025,100099,Home,Yes,5.8,5.9,5.6
+Engineering (H100),2025,100100,Home,Yes,5.8,5.6,6.4
+Engineering (H100),2025,100101,Home,Yes,5.8,5.6,5.7
+Engineering (H100),2025,100102,Home,Yes,5.8,5.6,5.7
+Engineering (H100),2025,100103,Home,Yes,5.8,5.6,5.6
+Engineering (H100),2025,100104,Home,Yes,5.8,5.6,5.3
+Engineering (H100),2025,100105,Home,Yes,5.8,5.6,5.3
+Engineering (H100),2025,100106,Home,Yes,5.8,5.2,6.1
+Engineering (H100),2025,100107,Home,Yes,5.8,4.9,7.2
+Engineering (H100),2025,100108,Home,Yes,5.8,4.9,6.0
+Engineering (H100),2025,100109,Home,Yes,5.8,4.9,5.3
+Engineering (H100),2025,100110,Home,Yes,5.8,4.9,4.9
+Engineering (H100),2025,100111,Home,Yes,5.8,4.8,4.6
+Engineering (H100),2025,100112,Home,Yes,5.8,4.5,6.4
+Engineering (H100),2025,100113,Home,Yes,5.8,4.5,4.9
+Engineering (H100),2025,100114,Home,Yes,5.8,3.6,6.5
+Engineering (H100),2025,100115,Home,Yes,5.8,3.2,4.1
+Engineering (H100),2025,100116,Home,Yes,5.5,7.6,6.5
+Engineering (H100),2025,100117,Home,Yes,5.5,6.3,6.1
+Engineering (H100),2025,100118,Home,Yes,5.5,6.3,5.0
+Engineering (H100),2025,100119,Home,Yes,5.5,6.3,5.0
+Engineering (H100),2025,100120,Home,Yes,5.5,6.0,6.1
+Engineering (H100),2025,100121,Home,Yes,5.5,6.0,4.6
+Engineering (H100),2025,100122,Home,Yes,5.5,5.6,6.1
+Engineering (H100),2025,100123,Home,Yes,5.5,5.6,5.0
+Engineering (H100),2025,100124,Home,Yes,5.5,5.2,5.0
+Engineering (H100),2025,100125,Home,Yes,5.5,4.8,5.0
+Engineering (H100),2025,100126,Home,Yes,5.5,4.4,5.7
+Engineering (H100),2025,100127,Home,Yes,5.5,3.2,5.4
+Engineering (H100),2025,100128,Home,Yes,5.5,3.2,3.7
+Engineering (H100),2025,100129,Home,Yes,5.4,8.3,6.8
+Engineering (H100),2025,100130,Home,Yes,5.4,8.3,6.0
+Engineering (H100),2025,100131,Home,Yes,5.4,6.8,5.6
+Engineering (H100),2025,100132,Home,Yes,5.4,6.8,5.3
+Engineering (H100),2025,100133,Home,Yes,5.4,6.8,3.7
+Engineering (H100),2025,100134,Home,Yes,5.4,6.3,6.4
+Engineering (H100),2025,100135,Home,Yes,5.4,6.3,4.9
+Engineering (H100),2025,100136,Home,Yes,5.4,5.9,4.1
+Engineering (H100),2025,100137,Home,Yes,5.4,5.6,5.3
+Engineering (H100),2025,100138,Home,Yes,5.4,5.2,5.3
+Engineering (H100),2025,100139,Home,Yes,5.4,4.9,4.5
+Engineering (H100),2025,100140,Home,Yes,5.1,9.0,7.2
+Engineering (H100),2025,100141,Home,Yes,5.1,8.9,5.3
+Engineering (H100),2025,100142,Home,Yes,5.1,7.7,5.3
+Engineering (H100),2025,100143,Home,Yes,5.1,7.6,6.5
+Engineering (H100),2025,100144,Home,Yes,5.1,7.2,5.3
+Engineering (H100),2025,100145,Home,Yes,5.1,7.2,4.9
+Engineering (H100),2025,100146,Home,Yes,5.1,6.8,6.0
+Engineering (H100),2025,100147,Home,Yes,5.1,6.3,5.0
+Engineering (H100),2025,100148,Home,Yes,5.1,6.3,5.0
+Engineering (H100),2025,100149,Home,Yes,5.1,6.3,4.9
+Engineering (H100),2025,100150,Home,Yes,5.1,6.3,4.5
+Engineering (H100),2025,100151,Home,Yes,5.1,6.3,3.7
+Engineering (H100),2025,100152,Home,Yes,5.1,6.0,5.4
+Engineering (H100),2025,100153,Home,Yes,5.1,5.9,6.8
+Engineering (H100),2025,100154,Home,Yes,5.1,5.9,6.0
+Engineering (H100),2025,100155,Home,Yes,5.1,5.9,5.3
+Engineering (H100),2025,100156,Home,Yes,5.1,5.9,4.9
+Engineering (H100),2025,100157,Home,Yes,5.1,5.9,3.7
+Engineering (H100),2025,100158,Home,Yes,5.1,5.6,7.2
+Engineering (H100),2025,100159,Home,Yes,5.1,5.6,6.5
+Engineering (H100),2025,100160,Home,Yes,5.1,5.6,6.5
+Engineering (H100),2025,100161,Home,Yes,5.1,5.6,5.4
+Engineering (H100),2025,100162,Home,Yes,5.1,5.6,5.3
+Engineering (H100),2025,100163,Home,Yes,5.1,5.6,5.3
+Engineering (H100),2025,100164,Home,Yes,5.1,5.2,6.8
+Engineering (H100),2025,100165,Home,Yes,5.1,5.2,6.4
+Engineering (H100),2025,100166,Home,Yes,5.1,5.2,6.4
+Engineering (H100),2025,100167,Home,Yes,5.1,5.2,3.7
+Engineering (H100),2025,100168,Home,Yes,5.1,5.2,3.3
+Engineering (H100),2025,100169,Home,Yes,5.1,4.9,6.0
+Engineering (H100),2025,100170,Home,Yes,5.1,4.9,5.3
+Engineering (H100),2025,100171,Home,Yes,5.1,4.9,4.5
+Engineering (H100),2025,100172,Home,Yes,5.1,4.8,4.1
+Engineering (H100),2025,100173,Home,Yes,5.1,4.1,5.6
+Engineering (H100),2025,100174,Home,Yes,5.1,3.4,5.6
+Engineering (H100),2025,100175,Home,Yes,5.1,3.2,5.7
+Engineering (H100),2025,100176,Home,Yes,5.1,3.2,4.1
+Engineering (H100),2025,100177,Home,Yes,4.8,6.8,5.6
+Engineering (H100),2025,100178,Home,Yes,4.8,6.7,3.7
+Engineering (H100),2025,100179,Home,Yes,4.8,6.3,5.4
+Engineering (H100),2025,100180,Home,Yes,4.8,6.3,3.7
+Engineering (H100),2025,100181,Home,Yes,4.8,5.9,6.4
+Engineering (H100),2025,100182,Home,Yes,4.8,5.9,5.6
+Engineering (H100),2025,100183,Home,Yes,4.8,5.9,5.3
+Engineering (H100),2025,100184,Home,Yes,4.8,5.9,5.3
+Engineering (H100),2025,100185,Home,Yes,4.8,5.6,5.6
+Engineering (H100),2025,100186,Home,Yes,4.8,5.6,5.3
+Engineering (H100),2025,100187,Home,Yes,4.8,5.6,4.1
+Engineering (H100),2025,100188,Home,Yes,4.8,5.6,4.1
+Engineering (H100),2025,100189,Home,Yes,4.8,5.2,6.5
+Engineering (H100),2025,100190,Home,Yes,4.8,5.2,5.7
+Engineering (H100),2025,100191,Home,Yes,4.8,5.2,5.7
+Engineering (H100),2025,100192,Home,Yes,4.8,5.2,4.1
+Engineering (H100),2025,100193,Home,Yes,4.8,4.9,5.3
+Engineering (H100),2025,100194,Home,Yes,4.8,4.8,3.7
+Engineering (H100),2025,100195,Home,Yes,4.8,4.1,5.6
+Engineering (H100),2025,100196,Home,Yes,4.8,4.0,6.1
+Engineering (H100),2025,100197,Home,Yes,4.8,3.8,4.5
+Engineering (H100),2025,100198,Home,Yes,4.8,3.6,5.7
+Engineering (H100),2025,100199,Home,Yes,4.5,8.3,6.0
+Engineering (H100),2025,100200,Home,Yes,4.5,7.7,6.0
+Engineering (H100),2025,100201,Home,Yes,4.5,6.8,4.9
+Engineering (H100),2025,100202,Home,Yes,4.5,6.3,5.3
+Engineering (H100),2025,100203,Home,Yes,4.5,6.3,5.3
+Engineering (H100),2025,100204,Home,Yes,4.5,5.6,5.4
+Engineering (H100),2025,100205,Home,Yes,4.5,5.6,5.3
+Engineering (H100),2025,100206,Home,Yes,4.5,5.6,5.0
+Engineering (H100),2025,100207,Home,Yes,4.5,5.6,4.9
+Engineering (H100),2025,100208,Home,Yes,4.5,5.6,4.1
+Engineering (H100),2025,100209,Home,Yes,4.5,5.6,3.7
+Engineering (H100),2025,100210,Home,Yes,4.5,5.2,6.0
+Engineering (H100),2025,100211,Home,Yes,4.5,5.2,5.7
+Engineering (H100),2025,100212,Home,Yes,4.5,4.9,5.3
+Engineering (H100),2025,100213,Home,Yes,4.5,4.9,4.9
+Engineering (H100),2025,100214,Home,Yes,4.5,4.8,6.1
+Engineering (H100),2025,100215,Home,Yes,4.5,4.8,5.7
+Engineering (H100),2025,100216,Home,Yes,4.5,4.8,5.4
+Engineering (H100),2025,100217,Home,Yes,4.5,4.8,4.6
+Engineering (H100),2025,100218,Home,Yes,4.5,4.8,4.6
+Engineering (H100),2025,100219,Home,Yes,4.5,4.4,5.4
+Engineering (H100),2025,100220,Home,Yes,4.5,3.8,4.5
+Engineering (H100),2025,100221,Home,Yes,4.5,3.6,6.1
+Engineering (H100),2025,100222,Home,Yes,4.5,3.6,3.7
+Engineering (H100),2025,100223,Home,Yes,4.5,3.2,5.0
+Engineering (H100),2025,100224,Home,Yes,4.2,8.3,6.8
+Engineering (H100),2025,100225,Home,Yes,4.2,6.7,6.8
+Engineering (H100),2025,100226,Home,Yes,4.2,5.6,5.3
+Engineering (H100),2025,100227,Home,Yes,4.2,5.6,5.3
+Engineering (H100),2025,100228,Home,Yes,4.2,5.6,4.1
+Engineering (H100),2025,100229,Home,Yes,4.2,5.2,3.7
+Engineering (H100),2025,100230,Home,Yes,4.2,5.2,3.7
+Engineering (H100),2025,100231,Home,Yes,4.2,4.4,5.4
+Engineering (H100),2025,100232,Home,Yes,4.2,4.4,5.4
+Engineering (H100),2025,100233,Home,Yes,4.2,4.1,5.3
+Engineering (H100),2025,100234,Home,Yes,4.2,3.8,6.0
+Engineering (H100),2025,100235,Home,Yes,4.0,6.3,4.5
+Engineering (H100),2025,100236,Home,Yes,4.0,6.3,3.7
+Engineering (H100),2025,100237,Home,Yes,4.0,5.9,5.3
+Engineering (H100),2025,100238,Home,Yes,4.0,4.9,6.0
+Engineering (H100),2025,100239,Home,Yes,4.0,4.5,5.3
+Engineering (H100),2025,100240,Home,Yes,4.0,4.5,3.7
+Engineering (H100),2025,100241,Home,Yes,3.7,6.3,5.3
+Engineering (H100),2025,100242,Home,Yes,3.7,5.6,4.5
+Engineering (H100),2025,100243,Home,Yes,3.7,4.5,4.5
+Engineering (H100),2025,100244,Home,Yes,3.7,4.1,5.6
+Engineering (H100),2025,100245,Home,Yes,3.7,4.1,4.5
+Engineering (H100),2025,100246,Home,Yes,3.7,3.8,5.6
+Engineering (H100),2025,100247,Home,Yes,3.6,4.0,4.6
+Engineering (H100),2025,100248,Home,Yes,3.6,3.6,3.1
+Engineering (H100),2025,100249,Home,Yes,3.4,4.1,5.3
+Engineering (H100),2025,100250,Home,Yes,3.3,4.8,4.6
+Engineering (H100),2025,100251,Home,Yes,3.3,3.2,5.7
+Engineering (H100),2025,100252,Home,Yes,3.1,5.9,6.0
+Engineering (H100),2025,100253,Home,No,9.0,4.8,6.5
+Engineering (H100),2025,100254,Home,No,8.9,5.6,5.6
+Engineering (H100),2025,100255,Home,No,8.3,5.2,6.8
+Engineering (H100),2025,100256,Home,No,8.3,5.2,5.0
+Engineering (H100),2025,100257,Home,No,7.6,7.2,6.8
+Engineering (H100),2025,100258,Home,No,7.6,5.6,5.4
+Engineering (H100),2025,100259,Home,No,7.6,5.6,4.1
+Engineering (H100),2025,100260,Home,No,7.6,4.8,5.4
+Engineering (H100),2025,100261,Home,No,7.0,7.2,6.8
+Engineering (H100),2025,100262,Home,No,7.0,6.8,6.8
+Engineering (H100),2025,100263,Home,No,7.0,6.8,5.6
+Engineering (H100),2025,100264,Home,No,7.0,6.0,5.0
+Engineering (H100),2025,100265,Home,No,7.0,5.9,4.1
+Engineering (H100),2025,100266,Home,No,7.0,5.6,5.7
+Engineering (H100),2025,100267,Home,No,7.0,5.6,5.3
+Engineering (H100),2025,100268,Home,No,7.0,5.6,4.9
+Engineering (H100),2025,100269,Home,No,7.0,5.2,5.0
+Engineering (H100),2025,100270,Home,No,7.0,4.5,6.4
+Engineering (H100),2025,100271,Home,No,7.0,4.5,3.3
+Engineering (H100),2025,100272,Home,No,7.0,4.0,6.8
+Engineering (H100),2025,100273,Home,No,6.6,7.6,5.7
+Engineering (H100),2025,100274,Home,No,6.6,7.2,5.4
+Engineering (H100),2025,100275,Home,No,6.6,6.3,5.7
+Engineering (H100),2025,100276,Home,No,6.6,6.0,6.1
+Engineering (H100),2025,100277,Home,No,6.6,4.4,6.5
+Engineering (H100),2025,100278,Home,No,6.6,4.4,5.4
+Engineering (H100),2025,100279,Home,No,6.6,4.4,4.6
+Engineering (H100),2025,100280,Home,No,6.6,4.4,4.1
+Engineering (H100),2025,100281,Home,No,6.5,6.8,6.8
+Engineering (H100),2025,100282,Home,No,6.5,6.3,6.0
+Engineering (H100),2025,100283,Home,No,6.5,4.9,7.6
+Engineering (H100),2025,100284,Home,No,6.5,4.5,4.9
+Engineering (H100),2025,100285,Home,No,6.5,4.1,4.9
+Engineering (H100),2025,100286,Home,No,6.5,3.8,6.0
+Engineering (H100),2025,100287,Home,No,6.2,6.3,6.1
+Engineering (H100),2025,100288,Home,No,6.2,5.6,5.4
+Engineering (H100),2025,100289,Home,No,6.2,5.6,5.4
+Engineering (H100),2025,100290,Home,No,6.2,5.6,4.6
+Engineering (H100),2025,100291,Home,No,6.2,4.8,5.0
+Engineering (H100),2025,100292,Home,No,6.2,4.8,4.1
+Engineering (H100),2025,100293,Home,No,6.2,4.4,6.1
+Engineering (H100),2025,100294,Home,No,6.2,4.4,4.6
+Engineering (H100),2025,100295,Home,No,6.2,4.4,4.6
+Engineering (H100),2025,100296,Home,No,6.2,4.0,4.1
+Engineering (H100),2025,100297,Home,No,6.2,4.0,3.7
+Engineering (H100),2025,100298,Home,No,6.2,3.6,5.7
+Engineering (H100),2025,100299,Home,No,6.2,3.6,5.0
+Engineering (H100),2025,100300,Home,No,6.1,6.3,6.4
+Engineering (H100),2025,100301,Home,No,6.1,6.3,6.0
+Engineering (H100),2025,100302,Home,No,6.1,6.3,6.0
+Engineering (H100),2025,100303,Home,No,6.1,6.3,5.6
+Engineering (H100),2025,100304,Home,No,6.1,5.9,3.7
+Engineering (H100),2025,100305,Home,No,6.1,5.6,7.6
+Engineering (H100),2025,100306,Home,No,6.1,5.6,6.4
+Engineering (H100),2025,100307,Home,No,6.1,5.6,5.6
+Engineering (H100),2025,100308,Home,No,6.1,5.6,5.3
+Engineering (H100),2025,100309,Home,No,6.1,5.6,4.5
+Engineering (H100),2025,100310,Home,No,6.1,5.2,7.2
+Engineering (H100),2025,100311,Home,No,6.1,5.2,4.5
+Engineering (H100),2025,100312,Home,No,6.1,5.2,4.1
+Engineering (H100),2025,100313,Home,No,6.1,4.9,5.3
+Engineering (H100),2025,100314,Home,No,6.1,4.9,4.5
+Engineering (H100),2025,100315,Home,No,6.1,4.5,7.6
+Engineering (H100),2025,100316,Home,No,6.1,4.5,6.4
+Engineering (H100),2025,100317,Home,No,6.1,4.5,6.0
+Engineering (H100),2025,100318,Home,No,6.1,4.5,5.3
+Engineering (H100),2025,100319,Home,No,6.1,4.5,4.9
+Engineering (H100),2025,100320,Home,No,6.1,4.1,3.3
+Engineering (H100),2025,100321,Home,No,6.1,4.1,1.8
+Engineering (H100),2025,100322,Home,No,6.1,3.8,3.7
+Engineering (H100),2025,100323,Home,No,6.1,3.1,5.3
+Engineering (H100),2025,100324,Home,No,6.0,4.6,2.6
+Engineering (H100),2025,100325,Home,No,5.8,8.3,5.6
+Engineering (H100),2025,100326,Home,No,5.8,7.2,6.0
+Engineering (H100),2025,100327,Home,No,5.8,6.7,6.1
+Engineering (H100),2025,100328,Home,No,5.8,6.7,5.0
+Engineering (H100),2025,100329,Home,No,5.8,6.3,6.8
+Engineering (H100),2025,100330,Home,No,5.8,6.3,5.3
+Engineering (H100),2025,100331,Home,No,5.8,6.3,4.5
+Engineering (H100),2025,100332,Home,No,5.8,6.0,5.7
+Engineering (H100),2025,100333,Home,No,5.8,5.9,5.6
+Engineering (H100),2025,100334,Home,No,5.8,5.9,5.6
+Engineering (H100),2025,100335,Home,No,5.8,5.9,5.3
+Engineering (H100),2025,100336,Home,No,5.8,5.9,4.1
+Engineering (H100),2025,100337,Home,No,5.8,5.6,6.8
+Engineering (H100),2025,100338,Home,No,5.8,5.6,5.7
+Engineering (H100),2025,100339,Home,No,5.8,5.6,5.0
+Engineering (H100),2025,100340,Home,No,5.8,5.6,4.5
+Engineering (H100),2025,100341,Home,No,5.8,5.6,3.7
+Engineering (H100),2025,100342,Home,No,5.8,5.2,6.5
+Engineering (H100),2025,100343,Home,No,5.8,5.2,5.4
+Engineering (H100),2025,100344,Home,No,5.8,5.2,5.3
+Engineering (H100),2025,100345,Home,No,5.8,5.2,4.6
+Engineering (H100),2025,100346,Home,No,5.8,5.2,4.6
+Engineering (H100),2025,100347,Home,No,5.8,5.2,4.5
+Engineering (H100),2025,100348,Home,No,5.8,4.9,6.4
+Engineering (H100),2025,100349,Home,No,5.8,4.9,4.1
+Engineering (H100),2025,100350,Home,No,5.8,4.9,4.1
+Engineering (H100),2025,100351,Home,No,5.8,4.8,5.7
+Engineering (H100),2025,100352,Home,No,5.8,4.8,5.4
+Engineering (H100),2025,100353,Home,No,5.8,4.8,5.4
+Engineering (H100),2025,100354,Home,No,5.8,4.8,5.0
+Engineering (H100),2025,100355,Home,No,5.8,4.8,3.1
+Engineering (H100),2025,100356,Home,No,5.8,4.5,4.1
+Engineering (H100),2025,100357,Home,No,5.8,4.4,5.4
+Engineering (H100),2025,100358,Home,No,5.8,4.1,5.3
+Engineering (H100),2025,100359,Home,No,5.8,4.1,5.3
+Engineering (H100),2025,100360,Home,No,5.8,4.0,5.7
+Engineering (H100),2025,100361,Home,No,5.8,4.0,4.6
+Engineering (H100),2025,100362,Home,No,5.8,3.8,5.3
+Engineering (H100),2025,100363,Home,No,5.8,3.8,3.3
+Engineering (H100),2025,100364,Home,No,5.8,3.6,5.0
+Engineering (H100),2025,100365,Home,No,5.8,1.8,5.0
+Engineering (H100),2025,100366,Home,No,5.5,6.3,5.7
+Engineering (H100),2025,100367,Home,No,5.5,6.3,5.4
+Engineering (H100),2025,100368,Home,No,5.5,6.0,5.7
+Engineering (H100),2025,100369,Home,No,5.5,6.0,5.7
+Engineering (H100),2025,100370,Home,No,5.5,6.0,5.4
+Engineering (H100),2025,100371,Home,No,5.5,6.0,5.4
+Engineering (H100),2025,100372,Home,No,5.5,5.6,4.6
+Engineering (H100),2025,100373,Home,No,5.5,5.6,3.7
+Engineering (H100),2025,100374,Home,No,5.5,5.2,6.8
+Engineering (H100),2025,100375,Home,No,5.5,5.2,5.4
+Engineering (H100),2025,100376,Home,No,5.5,5.2,5.0
+Engineering (H100),2025,100377,Home,No,5.5,5.2,5.0
+Engineering (H100),2025,100378,Home,No,5.5,5.2,4.1
+Engineering (H100),2025,100379,Home,No,5.5,5.2,4.1
+Engineering (H100),2025,100380,Home,No,5.5,5.2,3.7
+Engineering (H100),2025,100381,Home,No,5.5,5.2,3.1
+Engineering (H100),2025,100382,Home,No,5.5,5.2,3.1
+Engineering (H100),2025,100383,Home,No,5.5,4.8,5.7
+Engineering (H100),2025,100384,Home,No,5.5,4.8,4.1
+Engineering (H100),2025,100385,Home,No,5.5,4.8,2.5
+Engineering (H100),2025,100386,Home,No,5.5,4.4,5.4
+Engineering (H100),2025,100387,Home,No,5.5,4.4,5.4
+Engineering (H100),2025,100388,Home,No,5.5,4.4,5.4
+Engineering (H100),2025,100389,Home,No,5.5,4.4,4.1
+Engineering (H100),2025,100390,Home,No,5.5,4.4,3.1
+Engineering (H100),2025,100391,Home,No,5.5,4.0,5.0
+Engineering (H100),2025,100392,Home,No,5.5,4.0,1.7
+Engineering (H100),2025,100393,Home,No,5.5,4.0,1.7
+Engineering (H100),2025,100394,Home,No,5.5,3.6,5.4
+Engineering (H100),2025,100395,Home,No,5.5,3.6,5.0
+Engineering (H100),2025,100396,Home,No,5.5,3.6,5.0
+Engineering (H100),2025,100397,Home,No,5.5,3.2,4.6
+Engineering (H100),2025,100398,Home,No,5.5,3.2,3.1
+Engineering (H100),2025,100399,Home,No,5.5,2.8,6.1
+Engineering (H100),2025,100400,Home,No,5.5,2.8,5.0
+Engineering (H100),2025,100401,Home,No,5.5,1.8,5.0
+Engineering (H100),2025,100402,Home,No,5.4,7.2,3.3
+Engineering (H100),2025,100403,Home,No,5.4,6.8,6.4
+Engineering (H100),2025,100404,Home,No,5.4,6.8,5.6
+Engineering (H100),2025,100405,Home,No,5.4,6.8,5.3
+Engineering (H100),2025,100406,Home,No,5.4,6.8,5.3
+Engineering (H100),2025,100407,Home,No,5.4,6.8,3.3
+Engineering (H100),2025,100408,Home,No,5.4,6.3,4.9
+Engineering (H100),2025,100409,Home,No,5.4,5.9,6.0
+Engineering (H100),2025,100410,Home,No,5.4,5.9,5.3
+Engineering (H100),2025,100411,Home,No,5.4,5.9,4.1
+Engineering (H100),2025,100412,Home,No,5.4,5.9,3.7
+Engineering (H100),2025,100413,Home,No,5.4,5.9,3.3
+Engineering (H100),2025,100414,Home,No,5.4,5.6,6.8
+Engineering (H100),2025,100415,Home,No,5.4,5.6,6.4
+Engineering (H100),2025,100416,Home,No,5.4,5.6,4.1
+Engineering (H100),2025,100417,Home,No,5.4,5.2,6.0
+Engineering (H100),2025,100418,Home,No,5.4,5.2,6.0
+Engineering (H100),2025,100419,Home,No,5.4,5.2,5.3
+Engineering (H100),2025,100420,Home,No,5.4,4.9,7.2
+Engineering (H100),2025,100421,Home,No,5.4,4.9,5.6
+Engineering (H100),2025,100422,Home,No,5.4,4.9,5.6
+Engineering (H100),2025,100423,Home,No,5.4,4.9,5.3
+Engineering (H100),2025,100424,Home,No,5.4,4.9,4.5
+Engineering (H100),2025,100425,Home,No,5.4,4.5,5.6
+Engineering (H100),2025,100426,Home,No,5.4,4.5,5.3
+Engineering (H100),2025,100427,Home,No,5.4,4.5,3.7
+Engineering (H100),2025,100428,Home,No,5.4,4.5,3.7
+Engineering (H100),2025,100429,Home,No,5.4,4.1,7.2
+Engineering (H100),2025,100430,Home,No,5.4,4.1,5.3
+Engineering (H100),2025,100431,Home,No,5.4,4.1,4.9
+Engineering (H100),2025,100432,Home,No,5.4,4.1,4.5
+Engineering (H100),2025,100433,Home,No,5.4,4.1,4.1
+Engineering (H100),2025,100434,Home,No,5.4,3.4,5.6
+Engineering (H100),2025,100435,Home,No,5.4,3.4,4.1
+Engineering (H100),2025,100436,Home,No,5.4,3.4,3.7
+Engineering (H100),2025,100437,Home,No,5.4,3.4,2.3
+Engineering (H100),2025,100438,Home,No,5.4,3.1,5.3
+Engineering (H100),2025,100439,Home,No,5.4,3.1,3.7
+Engineering (H100),2025,100440,Home,No,5.4,3.1,2.3
+Engineering (H100),2025,100441,Home,No,5.1,7.2,6.1
+Engineering (H100),2025,100442,Home,No,5.1,7.2,5.4
+Engineering (H100),2025,100443,Home,No,5.1,7.2,4.1
+Engineering (H100),2025,100444,Home,No,5.1,6.8,6.4
+Engineering (H100),2025,100445,Home,No,5.1,6.8,6.0
+Engineering (H100),2025,100446,Home,No,5.1,6.8,3.3
+Engineering (H100),2025,100447,Home,No,5.1,6.3,6.8
+Engineering (H100),2025,100448,Home,No,5.1,6.3,5.0
+Engineering (H100),2025,100449,Home,No,5.1,6.3,4.9
+Engineering (H100),2025,100450,Home,No,5.1,6.0,5.7
+Engineering (H100),2025,100451,Home,No,5.1,6.0,5.0
+Engineering (H100),2025,100452,Home,No,5.1,6.0,4.6
+Engineering (H100),2025,100453,Home,No,5.1,6.0,4.1
+Engineering (H100),2025,100454,Home,No,5.1,6.0,3.7
+Engineering (H100),2025,100455,Home,No,5.1,6.0,3.1
+Engineering (H100),2025,100456,Home,No,5.1,6.0,2.5
+Engineering (H100),2025,100457,Home,No,5.1,5.9,6.0
+Engineering (H100),2025,100458,Home,No,5.1,5.9,5.3
+Engineering (H100),2025,100459,Home,No,5.1,5.9,4.9
+Engineering (H100),2025,100460,Home,No,5.1,5.9,4.9
+Engineering (H100),2025,100461,Home,No,5.1,5.9,3.7
+Engineering (H100),2025,100462,Home,No,5.1,5.6,6.8
+Engineering (H100),2025,100463,Home,No,5.1,5.6,6.0
+Engineering (H100),2025,100464,Home,No,5.1,5.6,6.0
+Engineering (H100),2025,100465,Home,No,5.1,5.6,5.6
+Engineering (H100),2025,100466,Home,No,5.1,5.6,5.3
+Engineering (H100),2025,100467,Home,No,5.1,5.6,5.0
+Engineering (H100),2025,100468,Home,No,5.1,5.6,4.9
+Engineering (H100),2025,100469,Home,No,5.1,5.6,4.5
+Engineering (H100),2025,100470,Home,No,5.1,5.6,4.1
+Engineering (H100),2025,100471,Home,No,5.1,5.6,4.1
+Engineering (H100),2025,100472,Home,No,5.1,5.6,4.1
+Engineering (H100),2025,100473,Home,No,5.1,5.6,3.7
+Engineering (H100),2025,100474,Home,No,5.1,5.6,2.3
+Engineering (H100),2025,100475,Home,No,5.1,5.2,6.0
+Engineering (H100),2025,100476,Home,No,5.1,5.2,5.6
+Engineering (H100),2025,100477,Home,No,5.1,5.2,5.6
+Engineering (H100),2025,100478,Home,No,5.1,5.2,5.4
+Engineering (H100),2025,100479,Home,No,5.1,5.2,5.3
+Engineering (H100),2025,100480,Home,No,5.1,5.2,5.0
+Engineering (H100),2025,100481,Home,No,5.1,5.2,4.6
+Engineering (H100),2025,100482,Home,No,5.1,5.2,4.5
+Engineering (H100),2025,100483,Home,No,5.1,5.2,4.1
+Engineering (H100),2025,100484,Home,No,5.1,5.2,3.7
+Engineering (H100),2025,100485,Home,No,5.1,5.2,3.3
+Engineering (H100),2025,100486,Home,No,5.1,5.2,2.3
+Engineering (H100),2025,100487,Home,No,5.1,4.9,4.9
+Engineering (H100),2025,100488,Home,No,5.1,4.9,4.9
+Engineering (H100),2025,100489,Home,No,5.1,4.9,4.9
+Engineering (H100),2025,100490,Home,No,5.1,4.9,4.9
+Engineering (H100),2025,100491,Home,No,5.1,4.9,4.1
+Engineering (H100),2025,100492,Home,No,5.1,4.9,4.1
+Engineering (H100),2025,100493,Home,No,5.1,4.9,3.7
+Engineering (H100),2025,100494,Home,No,5.1,4.9,3.7
+Engineering (H100),2025,100495,Home,No,5.1,4.9,3.3
+Engineering (H100),2025,100496,Home,No,5.1,4.8,6.1
+Engineering (H100),2025,100497,Home,No,5.1,4.8,5.0
+Engineering (H100),2025,100498,Home,No,5.1,4.8,4.6
+Engineering (H100),2025,100499,Home,No,5.1,4.8,4.1
+Engineering (H100),2025,100500,Home,No,5.1,4.8,4.1
+Engineering (H100),2025,100501,Home,No,5.1,4.8,2.5
+Engineering (H100),2025,100502,Home,No,5.1,4.5,6.8
+Engineering (H100),2025,100503,Home,No,5.1,4.5,4.9
+Engineering (H100),2025,100504,Home,No,5.1,4.5,4.5
+Engineering (H100),2025,100505,Home,No,5.1,4.5,3.7
+Engineering (H100),2025,100506,Home,No,5.1,4.5,3.3
+Engineering (H100),2025,100507,Home,No,5.1,4.4,5.7
+Engineering (H100),2025,100508,Home,No,5.1,4.4,5.0
+Engineering (H100),2025,100509,Home,No,5.1,4.4,4.6
+Engineering (H100),2025,100510,Home,No,5.1,4.4,3.7
+Engineering (H100),2025,100511,Home,No,5.1,4.4,3.1
+Engineering (H100),2025,100512,Home,No,5.1,4.4,1.7
+Engineering (H100),2025,100513,Home,No,5.1,4.1,6.4
+Engineering (H100),2025,100514,Home,No,5.1,4.1,5.6
+Engineering (H100),2025,100515,Home,No,5.1,4.1,5.6
+Engineering (H100),2025,100516,Home,No,5.1,4.1,5.6
+Engineering (H100),2025,100517,Home,No,5.1,4.1,5.3
+Engineering (H100),2025,100518,Home,No,5.1,4.1,4.9
+Engineering (H100),2025,100519,Home,No,5.1,4.1,4.5
+Engineering (H100),2025,100520,Home,No,5.1,4.1,3.7
+Engineering (H100),2025,100521,Home,No,5.1,4.1,2.8
+Engineering (H100),2025,100522,Home,No,5.1,4.1,2.3
+Engineering (H100),2025,100523,Home,No,5.1,4.0,5.7
+Engineering (H100),2025,100524,Home,No,5.1,4.0,3.1
+Engineering (H100),2025,100525,Home,No,5.1,3.8,5.6
+Engineering (H100),2025,100526,Home,No,5.1,3.8,4.9
+Engineering (H100),2025,100527,Home,No,5.1,3.8,4.9
+Engineering (H100),2025,100528,Home,No,5.1,3.8,4.5
+Engineering (H100),2025,100529,Home,No,5.1,3.8,4.1
+Engineering (H100),2025,100530,Home,No,5.1,3.8,4.1
+Engineering (H100),2025,100531,Home,No,5.1,3.8,3.3
+Engineering (H100),2025,100532,Home,No,5.1,3.6,6.8
+Engineering (H100),2025,100533,Home,No,5.1,3.6,6.5
+Engineering (H100),2025,100534,Home,No,5.1,3.6,4.1
+Engineering (H100),2025,100535,Home,No,5.1,3.6,4.1
+Engineering (H100),2025,100536,Home,No,5.1,3.6,3.7
+Engineering (H100),2025,100537,Home,No,5.1,3.6,3.1
+Engineering (H100),2025,100538,Home,No,5.1,3.4,5.6
+Engineering (H100),2025,100539,Home,No,5.1,3.4,4.1
+Engineering (H100),2025,100540,Home,No,5.1,3.4,3.7
+Engineering (H100),2025,100541,Home,No,5.1,3.4,3.7
+Engineering (H100),2025,100542,Home,No,5.1,3.2,6.5
+Engineering (H100),2025,100543,Home,No,5.1,3.2,3.7
+Engineering (H100),2025,100544,Home,No,5.1,3.1,6.0
+Engineering (H100),2025,100545,Home,No,5.1,3.1,5.6
+Engineering (H100),2025,100546,Home,No,5.1,3.1,4.9
+Engineering (H100),2025,100547,Home,No,5.1,3.1,4.5
+Engineering (H100),2025,100548,Home,No,5.1,2.7,6.4
+Engineering (H100),2025,100549,Home,No,5.1,2.7,4.9
+Engineering (H100),2025,100550,Home,No,5.1,2.3,5.0
+Engineering (H100),2025,100551,Home,No,5.1,2.3,4.1
+Engineering (H100),2025,100552,Home,No,5.1,1.8,5.0
+Engineering (H100),2025,100553,Home,No,5.1,1.8,4.6
+Engineering (H100),2025,100554,Home,No,5.0,5.7,3.6
+Engineering (H100),2025,100555,Home,No,5.0,3.0,4.4
+Engineering (H100),2025,100556,Home,No,5.0,2.6,4.4
+Engineering (H100),2025,100557,Home,No,4.8,7.2,5.4
+Engineering (H100),2025,100558,Home,No,4.8,7.2,5.3
+Engineering (H100),2025,100559,Home,No,4.8,6.8,4.5
+Engineering (H100),2025,100560,Home,No,4.8,6.7,7.2
+Engineering (H100),2025,100561,Home,No,4.8,6.7,4.6
+Engineering (H100),2025,100562,Home,No,4.8,6.3,5.7
+Engineering (H100),2025,100563,Home,No,4.8,6.3,5.6
+Engineering (H100),2025,100564,Home,No,4.8,6.3,5.3
+Engineering (H100),2025,100565,Home,No,4.8,6.3,4.5
+Engineering (H100),2025,100566,Home,No,4.8,6.3,4.5
+Engineering (H100),2025,100567,Home,No,4.8,6.3,3.7
+Engineering (H100),2025,100568,Home,No,4.8,6.3,2.5
+Engineering (H100),2025,100569,Home,No,4.8,6.0,5.0
+Engineering (H100),2025,100570,Home,No,4.8,6.0,3.1
+Engineering (H100),2025,100571,Home,No,4.8,5.9,6.4
+Engineering (H100),2025,100572,Home,No,4.8,5.9,6.0
+Engineering (H100),2025,100573,Home,No,4.8,5.9,4.9
+Engineering (H100),2025,100574,Home,No,4.8,5.9,4.9
+Engineering (H100),2025,100575,Home,No,4.8,5.9,4.5
+Engineering (H100),2025,100576,Home,No,4.8,5.6,4.1
+Engineering (H100),2025,100577,Home,No,4.8,5.6,4.1
+Engineering (H100),2025,100578,Home,No,4.8,5.6,4.1
+Engineering (H100),2025,100579,Home,No,4.8,5.6,3.7
+Engineering (H100),2025,100580,Home,No,4.8,5.6,3.3
+Engineering (H100),2025,100581,Home,No,4.8,5.2,5.7
+Engineering (H100),2025,100582,Home,No,4.8,5.2,5.7
+Engineering (H100),2025,100583,Home,No,4.8,5.2,5.6
+Engineering (H100),2025,100584,Home,No,4.8,5.2,5.6
+Engineering (H100),2025,100585,Home,No,4.8,5.2,5.6
+Engineering (H100),2025,100586,Home,No,4.8,5.2,5.6
+Engineering (H100),2025,100587,Home,No,4.8,5.2,5.4
+Engineering (H100),2025,100588,Home,No,4.8,5.2,5.3
+Engineering (H100),2025,100589,Home,No,4.8,5.2,4.6
+Engineering (H100),2025,100590,Home,No,4.8,5.2,4.5
+Engineering (H100),2025,100591,Home,No,4.8,5.2,4.1
+Engineering (H100),2025,100592,Home,No,4.8,5.2,4.1
+Engineering (H100),2025,100593,Home,No,4.8,5.2,3.7
+Engineering (H100),2025,100594,Home,No,4.8,5.2,3.3
+Engineering (H100),2025,100595,Home,No,4.8,5.2,3.3
+Engineering (H100),2025,100596,Home,No,4.8,5.2,2.8
+Engineering (H100),2025,100597,Home,No,4.8,5.2,2.5
+Engineering (H100),2025,100598,Home,No,4.8,5.2,2.5
+Engineering (H100),2025,100599,Home,No,4.8,4.9,6.4
+Engineering (H100),2025,100600,Home,No,4.8,4.9,6.0
+Engineering (H100),2025,100601,Home,No,4.8,4.9,5.6
+Engineering (H100),2025,100602,Home,No,4.8,4.9,3.7
+Engineering (H100),2025,100603,Home,No,4.8,4.9,3.7
+Engineering (H100),2025,100604,Home,No,4.8,4.9,3.3
+Engineering (H100),2025,100605,Home,No,4.8,4.9,2.8
+Engineering (H100),2025,100606,Home,No,4.8,4.9,2.8
+Engineering (H100),2025,100607,Home,No,4.8,4.8,7.2
+Engineering (H100),2025,100608,Home,No,4.8,4.8,5.4
+Engineering (H100),2025,100609,Home,No,4.8,4.8,4.1
+Engineering (H100),2025,100610,Home,No,4.8,4.8,4.1
+Engineering (H100),2025,100611,Home,No,4.8,4.8,3.7
+Engineering (H100),2025,100612,Home,No,4.8,4.5,8.0
+Engineering (H100),2025,100613,Home,No,4.8,4.5,6.0
+Engineering (H100),2025,100614,Home,No,4.8,4.5,5.6
+Engineering (H100),2025,100615,Home,No,4.8,4.5,4.1
+Engineering (H100),2025,100616,Home,No,4.8,4.5,3.3
+Engineering (H100),2025,100617,Home,No,4.8,4.5,2.8
+Engineering (H100),2025,100618,Home,No,4.8,4.5,1.8
+Engineering (H100),2025,100619,Home,No,4.8,4.4,6.1
+Engineering (H100),2025,100620,Home,No,4.8,4.4,5.7
+Engineering (H100),2025,100621,Home,No,4.8,4.4,5.4
+Engineering (H100),2025,100622,Home,No,4.8,4.4,4.6
+Engineering (H100),2025,100623,Home,No,4.8,4.4,4.1
+Engineering (H100),2025,100624,Home,No,4.8,4.4,4.1
+Engineering (H100),2025,100625,Home,No,4.8,4.4,4.1
+Engineering (H100),2025,100626,Home,No,4.8,4.4,3.7
+Engineering (H100),2025,100627,Home,No,4.8,4.4,3.1
+Engineering (H100),2025,100628,Home,No,4.8,4.4,3.1
+Engineering (H100),2025,100629,Home,No,4.8,4.4,1.7
+Engineering (H100),2025,100630,Home,No,4.8,4.1,6.8
+Engineering (H100),2025,100631,Home,No,4.8,4.1,6.4
+Engineering (H100),2025,100632,Home,No,4.8,4.1,4.9
+Engineering (H100),2025,100633,Home,No,4.8,4.1,4.9
+Engineering (H100),2025,100634,Home,No,4.8,4.1,4.5
+Engineering (H100),2025,100635,Home,No,4.8,4.1,4.1
+Engineering (H100),2025,100636,Home,No,4.8,4.1,4.1
+Engineering (H100),2025,100637,Home,No,4.8,4.1,3.7
+Engineering (H100),2025,100638,Home,No,4.8,4.1,3.3
+Engineering (H100),2025,100639,Home,No,4.8,4.0,5.4
+Engineering (H100),2025,100640,Home,No,4.8,4.0,5.0
+Engineering (H100),2025,100641,Home,No,4.8,4.0,4.6
+Engineering (H100),2025,100642,Home,No,4.8,4.0,4.6
+Engineering (H100),2025,100643,Home,No,4.8,4.0,4.1
+Engineering (H100),2025,100644,Home,No,4.8,4.0,3.1
+Engineering (H100),2025,100645,Home,No,4.8,3.8,5.6
+Engineering (H100),2025,100646,Home,No,4.8,3.8,4.5
+Engineering (H100),2025,100647,Home,No,4.8,3.8,4.1
+Engineering (H100),2025,100648,Home,No,4.8,3.8,2.3
+Engineering (H100),2025,100649,Home,No,4.8,3.6,5.7
+Engineering (H100),2025,100650,Home,No,4.8,3.6,5.0
+Engineering (H100),2025,100651,Home,No,4.8,3.6,4.6
+Engineering (H100),2025,100652,Home,No,4.8,3.6,4.1
+Engineering (H100),2025,100653,Home,No,4.8,3.6,4.1
+Engineering (H100),2025,100654,Home,No,4.8,3.6,4.1
+Engineering (H100),2025,100655,Home,No,4.8,3.4,4.9
+Engineering (H100),2025,100656,Home,No,4.8,3.4,4.9
+Engineering (H100),2025,100657,Home,No,4.8,3.4,4.5
+Engineering (H100),2025,100658,Home,No,4.8,3.4,3.3
+Engineering (H100),2025,100659,Home,No,4.8,3.2,5.7
+Engineering (H100),2025,100660,Home,No,4.8,3.2,4.6
+Engineering (H100),2025,100661,Home,No,4.8,3.2,4.6
+Engineering (H100),2025,100662,Home,No,4.8,3.2,4.1
+Engineering (H100),2025,100663,Home,No,4.8,3.2,4.1
+Engineering (H100),2025,100664,Home,No,4.8,3.2,4.1
+Engineering (H100),2025,100665,Home,No,4.8,3.2,3.7
+Engineering (H100),2025,100666,Home,No,4.8,3.2,3.7
+Engineering (H100),2025,100667,Home,No,4.8,3.1,5.3
+Engineering (H100),2025,100668,Home,No,4.8,3.1,5.3
+Engineering (H100),2025,100669,Home,No,4.8,3.1,3.7
+Engineering (H100),2025,100670,Home,No,4.8,3.1,3.7
+Engineering (H100),2025,100671,Home,No,4.8,3.1,3.7
+Engineering (H100),2025,100672,Home,No,4.8,3.1,2.8
+Engineering (H100),2025,100673,Home,No,4.8,2.8,5.0
+Engineering (H100),2025,100674,Home,No,4.8,2.8,5.0
+Engineering (H100),2025,100675,Home,No,4.8,2.8,3.7
+Engineering (H100),2025,100676,Home,No,4.8,2.7,4.9
+Engineering (H100),2025,100677,Home,No,4.8,2.7,1.8
+Engineering (H100),2025,100678,Home,No,4.8,1.1,3.3
+Engineering (H100),2025,100679,Home,No,4.5,7.2,6.5
+Engineering (H100),2025,100680,Home,No,4.5,7.2,4.1
+Engineering (H100),2025,100681,Home,No,4.5,6.8,4.1
+Engineering (H100),2025,100682,Home,No,4.5,6.8,3.7
+Engineering (H100),2025,100683,Home,No,4.5,6.3,4.1
+Engineering (H100),2025,100684,Home,No,4.5,6.3,3.3
+Engineering (H100),2025,100685,Home,No,4.5,6.0,3.7
+Engineering (H100),2025,100686,Home,No,4.5,5.9,6.8
+Engineering (H100),2025,100687,Home,No,4.5,5.9,5.6
+Engineering (H100),2025,100688,Home,No,4.5,5.9,4.9
+Engineering (H100),2025,100689,Home,No,4.5,5.9,4.5
+Engineering (H100),2025,100690,Home,No,4.5,5.9,4.1
+Engineering (H100),2025,100691,Home,No,4.5,5.6,5.0
+Engineering (H100),2025,100692,Home,No,4.5,5.6,4.6
+Engineering (H100),2025,100693,Home,No,4.5,5.6,4.1
+Engineering (H100),2025,100694,Home,No,4.5,5.6,3.7
+Engineering (H100),2025,100695,Home,No,4.5,5.6,2.5
+Engineering (H100),2025,100696,Home,No,4.5,5.2,5.4
+Engineering (H100),2025,100697,Home,No,4.5,5.2,5.4
+Engineering (H100),2025,100698,Home,No,4.5,5.2,5.3
+Engineering (H100),2025,100699,Home,No,4.5,5.2,5.0
+Engineering (H100),2025,100700,Home,No,4.5,5.2,4.5
+Engineering (H100),2025,100701,Home,No,4.5,5.2,4.5
+Engineering (H100),2025,100702,Home,No,4.5,5.2,4.1
+Engineering (H100),2025,100703,Home,No,4.5,5.2,4.1
+Engineering (H100),2025,100704,Home,No,4.5,5.2,4.1
+Engineering (H100),2025,100705,Home,No,4.5,5.2,4.1
+Engineering (H100),2025,100706,Home,No,4.5,5.2,2.5
+Engineering (H100),2025,100707,Home,No,4.5,5.2,2.5
+Engineering (H100),2025,100708,Home,No,4.5,5.2,1.2
+Engineering (H100),2025,100709,Home,No,4.5,4.9,6.0
+Engineering (H100),2025,100710,Home,No,4.5,4.9,4.9
+Engineering (H100),2025,100711,Home,No,4.5,4.9,4.5
+Engineering (H100),2025,100712,Home,No,4.5,4.9,4.5
+Engineering (H100),2025,100713,Home,No,4.5,4.9,3.7
+Engineering (H100),2025,100714,Home,No,4.5,4.9,2.8
+Engineering (H100),2025,100715,Home,No,4.5,4.8,5.4
+Engineering (H100),2025,100716,Home,No,4.5,4.8,5.0
+Engineering (H100),2025,100717,Home,No,4.5,4.8,4.6
+Engineering (H100),2025,100718,Home,No,4.5,4.8,4.6
+Engineering (H100),2025,100719,Home,No,4.5,4.8,4.1
+Engineering (H100),2025,100720,Home,No,4.5,4.8,3.7
+Engineering (H100),2025,100721,Home,No,4.5,4.8,3.1
+Engineering (H100),2025,100722,Home,No,4.5,4.8,3.1
+Engineering (H100),2025,100723,Home,No,4.5,4.8,2.5
+Engineering (H100),2025,100724,Home,No,4.5,4.8,2.5
+Engineering (H100),2025,100725,Home,No,4.5,4.8,2.5
+Engineering (H100),2025,100726,Home,No,4.5,4.8,2.5
+Engineering (H100),2025,100727,Home,No,4.5,4.5,4.9
+Engineering (H100),2025,100728,Home,No,4.5,4.5,4.5
+Engineering (H100),2025,100729,Home,No,4.5,4.5,4.5
+Engineering (H100),2025,100730,Home,No,4.5,4.5,4.1
+Engineering (H100),2025,100731,Home,No,4.5,4.5,4.1
+Engineering (H100),2025,100732,Home,No,4.5,4.5,3.7
+Engineering (H100),2025,100733,Home,No,4.5,4.5,3.7
+Engineering (H100),2025,100734,Home,No,4.5,4.5,3.7
+Engineering (H100),2025,100735,Home,No,4.5,4.5,3.3
+Engineering (H100),2025,100736,Home,No,4.5,4.4,5.7
+Engineering (H100),2025,100737,Home,No,4.5,4.4,5.0
+Engineering (H100),2025,100738,Home,No,4.5,4.4,4.1
+Engineering (H100),2025,100739,Home,No,4.5,4.4,4.1
+Engineering (H100),2025,100740,Home,No,4.5,4.4,3.7
+Engineering (H100),2025,100741,Home,No,4.5,4.4,2.5
+Engineering (H100),2025,100742,Home,No,4.5,4.4,2.5
+Engineering (H100),2025,100743,Home,No,4.5,4.1,5.6
+Engineering (H100),2025,100744,Home,No,4.5,4.1,5.3
+Engineering (H100),2025,100745,Home,No,4.5,4.1,5.3
+Engineering (H100),2025,100746,Home,No,4.5,4.1,4.9
+Engineering (H100),2025,100747,Home,No,4.5,4.1,4.5
+Engineering (H100),2025,100748,Home,No,4.5,4.1,4.5
+Engineering (H100),2025,100749,Home,No,4.5,4.1,4.1
+Engineering (H100),2025,100750,Home,No,4.5,4.1,3.7
+Engineering (H100),2025,100751,Home,No,4.5,4.1,3.3
+Engineering (H100),2025,100752,Home,No,4.5,4.1,3.3
+Engineering (H100),2025,100753,Home,No,4.5,4.1,3.3
+Engineering (H100),2025,100754,Home,No,4.5,4.1,3.3
+Engineering (H100),2025,100755,Home,No,4.5,4.1,1.8
+Engineering (H100),2025,100756,Home,No,4.5,4.0,5.0
+Engineering (H100),2025,100757,Home,No,4.5,4.0,5.0
+Engineering (H100),2025,100758,Home,No,4.5,4.0,5.0
+Engineering (H100),2025,100759,Home,No,4.5,4.0,4.6
+Engineering (H100),2025,100760,Home,No,4.5,4.0,4.6
+Engineering (H100),2025,100761,Home,No,4.5,4.0,4.6
+Engineering (H100),2025,100762,Home,No,4.5,4.0,4.1
+Engineering (H100),2025,100763,Home,No,4.5,4.0,4.1
+Engineering (H100),2025,100764,Home,No,4.5,4.0,3.7
+Engineering (H100),2025,100765,Home,No,4.5,4.0,3.7
+Engineering (H100),2025,100766,Home,No,4.5,4.0,3.7
+Engineering (H100),2025,100767,Home,No,4.5,4.0,3.7
+Engineering (H100),2025,100768,Home,No,4.5,4.0,1.7
+Engineering (H100),2025,100769,Home,No,4.5,4.0,1.7
+Engineering (H100),2025,100770,Home,No,4.5,3.8,7.2
+Engineering (H100),2025,100771,Home,No,4.5,3.8,6.4
+Engineering (H100),2025,100772,Home,No,4.5,3.8,6.0
+Engineering (H100),2025,100773,Home,No,4.5,3.8,5.3
+Engineering (H100),2025,100774,Home,No,4.5,3.8,5.3
+Engineering (H100),2025,100775,Home,No,4.5,3.8,4.9
+Engineering (H100),2025,100776,Home,No,4.5,3.8,4.5
+Engineering (H100),2025,100777,Home,No,4.5,3.8,4.5
+Engineering (H100),2025,100778,Home,No,4.5,3.8,3.7
+Engineering (H100),2025,100779,Home,No,4.5,3.6,6.1
+Engineering (H100),2025,100780,Home,No,4.5,3.6,5.7
+Engineering (H100),2025,100781,Home,No,4.5,3.6,5.7
+Engineering (H100),2025,100782,Home,No,4.5,3.6,5.0
+Engineering (H100),2025,100783,Home,No,4.5,3.6,5.0
+Engineering (H100),2025,100784,Home,No,4.5,3.6,4.1
+Engineering (H100),2025,100785,Home,No,4.5,3.6,4.1
+Engineering (H100),2025,100786,Home,No,4.5,3.6,4.1
+Engineering (H100),2025,100787,Home,No,4.5,3.6,3.7
+Engineering (H100),2025,100788,Home,No,4.5,3.6,3.1
+Engineering (H100),2025,100789,Home,No,4.5,3.6,3.1
+Engineering (H100),2025,100790,Home,No,4.5,3.6,3.1
+Engineering (H100),2025,100791,Home,No,4.5,3.4,4.5
+Engineering (H100),2025,100792,Home,No,4.5,3.4,4.1
+Engineering (H100),2025,100793,Home,No,4.5,3.4,4.1
+Engineering (H100),2025,100794,Home,No,4.5,3.4,3.7
+Engineering (H100),2025,100795,Home,No,4.5,3.4,3.7
+Engineering (H100),2025,100796,Home,No,4.5,3.4,3.7
+Engineering (H100),2025,100797,Home,No,4.5,3.2,5.4
+Engineering (H100),2025,100798,Home,No,4.5,3.2,4.6
+Engineering (H100),2025,100799,Home,No,4.5,3.2,4.6
+Engineering (H100),2025,100800,Home,No,4.5,3.2,3.7
+Engineering (H100),2025,100801,Home,No,4.5,3.2,3.1
+Engineering (H100),2025,100802,Home,No,4.5,3.2,3.1
+Engineering (H100),2025,100803,Home,No,4.5,3.1,5.3
+Engineering (H100),2025,100804,Home,No,4.5,3.1,4.1
+Engineering (H100),2025,100805,Home,No,4.5,3.1,3.7
+Engineering (H100),2025,100806,Home,No,4.5,3.1,2.8
+Engineering (H100),2025,100807,Home,No,4.5,3.1,2.3
+Engineering (H100),2025,100808,Home,No,4.5,3.1,2.3
+Engineering (H100),2025,100809,Home,No,4.5,2.8,5.4
+Engineering (H100),2025,100810,Home,No,4.5,2.8,3.7
+Engineering (H100),2025,100811,Home,No,4.5,2.8,1.7
+Engineering (H100),2025,100812,Home,No,4.5,2.7,4.5
+Engineering (H100),2025,100813,Home,No,4.5,2.7,4.5
+Engineering (H100),2025,100814,Home,No,4.5,2.7,4.1
+Engineering (H100),2025,100815,Home,No,4.5,2.7,4.1
+Engineering (H100),2025,100816,Home,No,4.5,2.7,4.1
+Engineering (H100),2025,100817,Home,No,4.5,2.2,5.3
+Engineering (H100),2025,100818,Home,No,4.5,1.8,4.1
+Engineering (H100),2025,100819,Home,No,4.5,1.8,1.7
+Engineering (H100),2025,100820,Home,No,4.5,1.0,1.7
+Engineering (H100),2025,100821,Home,No,4.2,7.2,5.6
+Engineering (H100),2025,100822,Home,No,4.2,7.2,5.6
+Engineering (H100),2025,100823,Home,No,4.2,6.8,3.3
+Engineering (H100),2025,100824,Home,No,4.2,6.7,5.7
+Engineering (H100),2025,100825,Home,No,4.2,6.3,5.6
+Engineering (H100),2025,100826,Home,No,4.2,6.3,5.3
+Engineering (H100),2025,100827,Home,No,4.2,6.3,4.5
+Engineering (H100),2025,100828,Home,No,4.2,6.3,3.7
+Engineering (H100),2025,100829,Home,No,4.2,5.9,6.0
+Engineering (H100),2025,100830,Home,No,4.2,5.9,4.1
+Engineering (H100),2025,100831,Home,No,4.2,5.6,4.9
+Engineering (H100),2025,100832,Home,No,4.2,5.6,4.9
+Engineering (H100),2025,100833,Home,No,4.2,5.6,4.5
+Engineering (H100),2025,100834,Home,No,4.2,5.6,2.8
+Engineering (H100),2025,100835,Home,No,4.2,5.6,2.5
+Engineering (H100),2025,100836,Home,No,4.2,5.6,2.3
+Engineering (H100),2025,100837,Home,No,4.2,5.2,6.4
+Engineering (H100),2025,100838,Home,No,4.2,5.2,5.6
+Engineering (H100),2025,100839,Home,No,4.2,5.2,5.6
+Engineering (H100),2025,100840,Home,No,4.2,5.2,5.6
+Engineering (H100),2025,100841,Home,No,4.2,5.2,4.1
+Engineering (H100),2025,100842,Home,No,4.2,5.2,4.1
+Engineering (H100),2025,100843,Home,No,4.2,5.2,4.1
+Engineering (H100),2025,100844,Home,No,4.2,5.2,4.1
+Engineering (H100),2025,100845,Home,No,4.2,5.2,3.3
+Engineering (H100),2025,100846,Home,No,4.2,5.2,3.1
+Engineering (H100),2025,100847,Home,No,4.2,5.2,3.1
+Engineering (H100),2025,100848,Home,No,4.2,5.2,2.5
+Engineering (H100),2025,100849,Home,No,4.2,5.2,2.5
+Engineering (H100),2025,100850,Home,No,4.2,5.2,1.8
+Engineering (H100),2025,100851,Home,No,4.2,4.9,6.4
+Engineering (H100),2025,100852,Home,No,4.2,4.9,5.6
+Engineering (H100),2025,100853,Home,No,4.2,4.9,5.3
+Engineering (H100),2025,100854,Home,No,4.2,4.9,4.9
+Engineering (H100),2025,100855,Home,No,4.2,4.9,4.5
+Engineering (H100),2025,100856,Home,No,4.2,4.9,4.5
+Engineering (H100),2025,100857,Home,No,4.2,4.9,4.1
+Engineering (H100),2025,100858,Home,No,4.2,4.9,3.7
+Engineering (H100),2025,100859,Home,No,4.2,4.9,3.7
+Engineering (H100),2025,100860,Home,No,4.2,4.9,3.3
+Engineering (H100),2025,100861,Home,No,4.2,4.9,2.8
+Engineering (H100),2025,100862,Home,No,4.2,4.8,5.7
+Engineering (H100),2025,100863,Home,No,4.2,4.8,5.4
+Engineering (H100),2025,100864,Home,No,4.2,4.8,5.0
+Engineering (H100),2025,100865,Home,No,4.2,4.8,3.7
+Engineering (H100),2025,100866,Home,No,4.2,4.8,3.7
+Engineering (H100),2025,100867,Home,No,4.2,4.8,3.1
+Engineering (H100),2025,100868,Home,No,4.2,4.5,6.4
+Engineering (H100),2025,100869,Home,No,4.2,4.5,5.6
+Engineering (H100),2025,100870,Home,No,4.2,4.5,5.3
+Engineering (H100),2025,100871,Home,No,4.2,4.5,5.3
+Engineering (H100),2025,100872,Home,No,4.2,4.5,4.9
+Engineering (H100),2025,100873,Home,No,4.2,4.5,4.5
+Engineering (H100),2025,100874,Home,No,4.2,4.5,4.5
+Engineering (H100),2025,100875,Home,No,4.2,4.5,4.5
+Engineering (H100),2025,100876,Home,No,4.2,4.5,4.1
+Engineering (H100),2025,100877,Home,No,4.2,4.5,4.1
+Engineering (H100),2025,100878,Home,No,4.2,4.5,3.7
+Engineering (H100),2025,100879,Home,No,4.2,4.5,3.7
+Engineering (H100),2025,100880,Home,No,4.2,4.5,3.3
+Engineering (H100),2025,100881,Home,No,4.2,4.5,3.3
+Engineering (H100),2025,100882,Home,No,4.2,4.5,3.3
+Engineering (H100),2025,100883,Home,No,4.2,4.5,2.3
+Engineering (H100),2025,100884,Home,No,4.2,4.4,4.6
+Engineering (H100),2025,100885,Home,No,4.2,4.4,4.6
+Engineering (H100),2025,100886,Home,No,4.2,4.4,3.1
+Engineering (H100),2025,100887,Home,No,4.2,4.4,3.1
+Engineering (H100),2025,100888,Home,No,4.2,4.4,3.1
+Engineering (H100),2025,100889,Home,No,4.2,4.1,5.3
+Engineering (H100),2025,100890,Home,No,4.2,4.1,4.9
+Engineering (H100),2025,100891,Home,No,4.2,4.1,4.9
+Engineering (H100),2025,100892,Home,No,4.2,4.1,4.9
+Engineering (H100),2025,100893,Home,No,4.2,4.1,4.5
+Engineering (H100),2025,100894,Home,No,4.2,4.1,4.5
+Engineering (H100),2025,100895,Home,No,4.2,4.1,4.5
+Engineering (H100),2025,100896,Home,No,4.2,4.1,4.5
+Engineering (H100),2025,100897,Home,No,4.2,4.1,4.5
+Engineering (H100),2025,100898,Home,No,4.2,4.1,4.5
+Engineering (H100),2025,100899,Home,No,4.2,4.1,4.1
+Engineering (H100),2025,100900,Home,No,4.2,4.1,4.1
+Engineering (H100),2025,100901,Home,No,4.2,4.1,3.7
+Engineering (H100),2025,100902,Home,No,4.2,4.1,3.7
+Engineering (H100),2025,100903,Home,No,4.2,4.1,3.7
+Engineering (H100),2025,100904,Home,No,4.2,4.1,3.3
+Engineering (H100),2025,100905,Home,No,4.2,4.1,3.3
+Engineering (H100),2025,100906,Home,No,4.2,4.1,3.3
+Engineering (H100),2025,100907,Home,No,4.2,4.1,3.3
+Engineering (H100),2025,100908,Home,No,4.2,4.1,2.3
+Engineering (H100),2025,100909,Home,No,4.2,4.0,5.4
+Engineering (H100),2025,100910,Home,No,4.2,4.0,5.4
+Engineering (H100),2025,100911,Home,No,4.2,4.0,5.4
+Engineering (H100),2025,100912,Home,No,4.2,4.0,4.1
+Engineering (H100),2025,100913,Home,No,4.2,4.0,4.1
+Engineering (H100),2025,100914,Home,No,4.2,4.0,3.7
+Engineering (H100),2025,100915,Home,No,4.2,4.0,3.1
+Engineering (H100),2025,100916,Home,No,4.2,4.0,1.7
+Engineering (H100),2025,100917,Home,No,4.2,3.8,6.0
+Engineering (H100),2025,100918,Home,No,4.2,3.8,5.6
+Engineering (H100),2025,100919,Home,No,4.2,3.8,5.6
+Engineering (H100),2025,100920,Home,No,4.2,3.8,5.6
+Engineering (H100),2025,100921,Home,No,4.2,3.8,5.3
+Engineering (H100),2025,100922,Home,No,4.2,3.8,4.9
+Engineering (H100),2025,100923,Home,No,4.2,3.8,4.5
+Engineering (H100),2025,100924,Home,No,4.2,3.8,3.7
+Engineering (H100),2025,100925,Home,No,4.2,3.8,3.7
+Engineering (H100),2025,100926,Home,No,4.2,3.8,3.3
+Engineering (H100),2025,100927,Home,No,4.2,3.8,3.3
+Engineering (H100),2025,100928,Home,No,4.2,3.8,3.3
+Engineering (H100),2025,100929,Home,No,4.2,3.6,5.7
+Engineering (H100),2025,100930,Home,No,4.2,3.6,5.7
+Engineering (H100),2025,100931,Home,No,4.2,3.6,5.4
+Engineering (H100),2025,100932,Home,No,4.2,3.6,5.0
+Engineering (H100),2025,100933,Home,No,4.2,3.6,4.6
+Engineering (H100),2025,100934,Home,No,4.2,3.6,4.1
+Engineering (H100),2025,100935,Home,No,4.2,3.6,4.1
+Engineering (H100),2025,100936,Home,No,4.2,3.6,3.7
+Engineering (H100),2025,100937,Home,No,4.2,3.6,3.7
+Engineering (H100),2025,100938,Home,No,4.2,3.6,3.7
+Engineering (H100),2025,100939,Home,No,4.2,3.4,4.1
+Engineering (H100),2025,100940,Home,No,4.2,3.4,3.7
+Engineering (H100),2025,100941,Home,No,4.2,3.4,3.7
+Engineering (H100),2025,100942,Home,No,4.2,3.4,3.3
+Engineering (H100),2025,100943,Home,No,4.2,3.4,2.8
+Engineering (H100),2025,100944,Home,No,4.2,3.4,2.8
+Engineering (H100),2025,100945,Home,No,4.2,3.4,2.3
+Engineering (H100),2025,100946,Home,No,4.2,3.2,5.4
+Engineering (H100),2025,100947,Home,No,4.2,3.2,5.0
+Engineering (H100),2025,100948,Home,No,4.2,3.2,4.6
+Engineering (H100),2025,100949,Home,No,4.2,3.2,4.6
+Engineering (H100),2025,100950,Home,No,4.2,3.2,4.1
+Engineering (H100),2025,100951,Home,No,4.2,3.2,3.1
+Engineering (H100),2025,100952,Home,No,4.2,3.2,2.5
+Engineering (H100),2025,100953,Home,No,4.2,3.1,6.0
+Engineering (H100),2025,100954,Home,No,4.2,3.1,6.0
+Engineering (H100),2025,100955,Home,No,4.2,3.1,5.6
+Engineering (H100),2025,100956,Home,No,4.2,3.1,5.6
+Engineering (H100),2025,100957,Home,No,4.2,3.1,4.1
+Engineering (H100),2025,100958,Home,No,4.2,3.1,4.1
+Engineering (H100),2025,100959,Home,No,4.2,3.1,3.7
+Engineering (H100),2025,100960,Home,No,4.2,3.1,2.3
+Engineering (H100),2025,100961,Home,No,4.2,2.8,5.4
+Engineering (H100),2025,100962,Home,No,4.2,2.8,4.1
+Engineering (H100),2025,100963,Home,No,4.2,2.8,3.1
+Engineering (H100),2025,100964,Home,No,4.2,2.8,3.1
+Engineering (H100),2025,100965,Home,No,4.2,2.8,3.1
+Engineering (H100),2025,100966,Home,No,4.2,2.8,3.1
+Engineering (H100),2025,100967,Home,No,4.2,2.7,4.5
+Engineering (H100),2025,100968,Home,No,4.2,2.7,4.5
+Engineering (H100),2025,100969,Home,No,4.2,2.7,4.1
+Engineering (H100),2025,100970,Home,No,4.2,2.7,3.7
+Engineering (H100),2025,100971,Home,No,4.2,2.7,3.7
+Engineering (H100),2025,100972,Home,No,4.2,2.2,4.9
+Engineering (H100),2025,100973,Home,No,4.2,2.2,4.5
+Engineering (H100),2025,100974,Home,No,4.2,2.2,3.3
+Engineering (H100),2025,100975,Home,No,4.2,2.2,3.3
+Engineering (H100),2025,100976,Home,No,4.2,1.8,4.1
+Engineering (H100),2025,100977,Home,No,4.2,1.8,2.5
+Engineering (H100),2025,100978,Home,No,4.2,1.2,3.1
+Engineering (H100),2025,100979,Home,No,4.0,7.2,3.3
+Engineering (H100),2025,100980,Home,No,4.0,6.8,4.1
+Engineering (H100),2025,100981,Home,No,4.0,6.3,5.3
+Engineering (H100),2025,100982,Home,No,4.0,5.9,4.9
+Engineering (H100),2025,100983,Home,No,4.0,5.9,3.3
+Engineering (H100),2025,100984,Home,No,4.0,5.6,4.9
+Engineering (H100),2025,100985,Home,No,4.0,5.6,4.1
+Engineering (H100),2025,100986,Home,No,4.0,5.6,3.7
+Engineering (H100),2025,100987,Home,No,4.0,5.6,2.3
+Engineering (H100),2025,100988,Home,No,4.0,5.2,5.3
+Engineering (H100),2025,100989,Home,No,4.0,5.2,4.9
+Engineering (H100),2025,100990,Home,No,4.0,5.2,4.5
+Engineering (H100),2025,100991,Home,No,4.0,5.2,3.7
+Engineering (H100),2025,100992,Home,No,4.0,5.2,3.3
+Engineering (H100),2025,100993,Home,No,4.0,5.2,2.8
+Engineering (H100),2025,100995,Home,No,4.0,4.9,4.9
+Engineering (H100),2025,100996,Home,No,4.0,4.9,4.9
+Engineering (H100),2025,100997,Home,No,4.0,4.9,4.9
+Engineering (H100),2025,100998,Home,No,4.0,4.9,4.9
+Engineering (H100),2025,100999,Home,No,4.0,4.9,4.9
+Engineering (H100),2025,101000,Home,No,4.0,4.9,4.5
+Engineering (H100),2025,101001,Home,No,4.0,4.9,4.1
+Engineering (H100),2025,101002,Home,No,4.0,4.9,3.7
+Engineering (H100),2025,101003,Home,No,4.0,4.9,2.8
+Engineering (H100),2025,101004,Home,No,4.0,4.9,2.3
+Engineering (H100),2025,101005,Home,No,4.0,4.5,6.0
+Engineering (H100),2025,101006,Home,No,4.0,4.5,5.6
+Engineering (H100),2025,101007,Home,No,4.0,4.5,5.3
+Engineering (H100),2025,101008,Home,No,4.0,4.5,5.3
+Engineering (H100),2025,101009,Home,No,4.0,4.5,4.9
+Engineering (H100),2025,101010,Home,No,4.0,4.5,4.9
+Engineering (H100),2025,101011,Home,No,4.0,4.5,4.5
+Engineering (H100),2025,101012,Home,No,4.0,4.5,4.5
+Engineering (H100),2025,101013,Home,No,4.0,4.5,4.5
+Engineering (H100),2025,101014,Home,No,4.0,4.5,3.3
+Engineering (H100),2025,101015,Home,No,4.0,4.5,3.3
+Engineering (H100),2025,101016,Home,No,4.0,4.5,3.3
+Engineering (H100),2025,101017,Home,No,4.0,4.5,3.3
+Engineering (H100),2025,101018,Home,No,4.0,4.5,3.3
+Engineering (H100),2025,101019,Home,No,4.0,4.5,2.3
+Engineering (H100),2025,101020,Home,No,4.0,4.5,2.3
+Engineering (H100),2025,101021,Home,No,4.0,4.5,1.8
+Engineering (H100),2025,101022,Home,No,4.0,4.5,1.8
+Engineering (H100),2025,101023,Home,No,4.0,4.5,1.8
+Engineering (H100),2025,101024,Home,No,4.0,4.1,5.3
+Engineering (H100),2025,101025,Home,No,4.0,4.1,4.9
+Engineering (H100),2025,101026,Home,No,4.0,4.1,4.5
+Engineering (H100),2025,101027,Home,No,4.0,4.1,4.1
+Engineering (H100),2025,101028,Home,No,4.0,4.1,4.1
+Engineering (H100),2025,101029,Home,No,4.0,4.1,4.1
+Engineering (H100),2025,101030,Home,No,4.0,4.1,4.1
+Engineering (H100),2025,101031,Home,No,4.0,4.1,4.1
+Engineering (H100),2025,101032,Home,No,4.0,4.1,3.7
+Engineering (H100),2025,101033,Home,No,4.0,4.1,3.3
+Engineering (H100),2025,101034,Home,No,4.0,4.1,3.3
+Engineering (H100),2025,101035,Home,No,4.0,4.1,3.3
+Engineering (H100),2025,101036,Home,No,4.0,4.1,2.8
+Engineering (H100),2025,101037,Home,No,4.0,4.1,2.8
+Engineering (H100),2025,101038,Home,No,4.0,4.1,2.3
+Engineering (H100),2025,101039,Home,No,4.0,4.1,2.3
+Engineering (H100),2025,101040,Home,No,4.0,4.1,2.3
+Engineering (H100),2025,101041,Home,No,4.0,3.8,7.2
+Engineering (H100),2025,101042,Home,No,4.0,3.8,4.9
+Engineering (H100),2025,101043,Home,No,4.0,3.8,4.9
+Engineering (H100),2025,101044,Home,No,4.0,3.8,4.9
+Engineering (H100),2025,101045,Home,No,4.0,3.8,4.5
+Engineering (H100),2025,101046,Home,No,4.0,3.8,4.5
+Engineering (H100),2025,101047,Home,No,4.0,3.8,4.1
+Engineering (H100),2025,101048,Home,No,4.0,3.8,4.1
+Engineering (H100),2025,101049,Home,No,4.0,3.8,4.1
+Engineering (H100),2025,101050,Home,No,4.0,3.8,3.7
+Engineering (H100),2025,101051,Home,No,4.0,3.8,3.7
+Engineering (H100),2025,101052,Home,No,4.0,3.8,3.7
+Engineering (H100),2025,101053,Home,No,4.0,3.8,3.7
+Engineering (H100),2025,101054,Home,No,4.0,3.8,3.7
+Engineering (H100),2025,101055,Home,No,4.0,3.8,3.3
+Engineering (H100),2025,101056,Home,No,4.0,3.8,2.8
+Engineering (H100),2025,101057,Home,No,4.0,3.8,2.8
+Engineering (H100),2025,101058,Home,No,4.0,3.8,2.8
+Engineering (H100),2025,101059,Home,No,4.0,3.4,6.0
+Engineering (H100),2025,101060,Home,No,4.0,3.4,5.6
+Engineering (H100),2025,101061,Home,No,4.0,3.4,5.3
+Engineering (H100),2025,101062,Home,No,4.0,3.4,5.3
+Engineering (H100),2025,101063,Home,No,4.0,3.4,4.9
+Engineering (H100),2025,101064,Home,No,4.0,3.4,4.9
+Engineering (H100),2025,101065,Home,No,4.0,3.4,4.9
+Engineering (H100),2025,101066,Home,No,4.0,3.4,4.5
+Engineering (H100),2025,101067,Home,No,4.0,3.4,4.1
+Engineering (H100),2025,101068,Home,No,4.0,3.4,3.7
+Engineering (H100),2025,101069,Home,No,4.0,3.4,3.7
+Engineering (H100),2025,101070,Home,No,4.0,3.4,3.3
+Engineering (H100),2025,101071,Home,No,4.0,3.4,3.3
+Engineering (H100),2025,101072,Home,No,4.0,3.4,2.8
+Engineering (H100),2025,101073,Home,No,4.0,3.4,2.3
+Engineering (H100),2025,101074,Home,No,4.0,3.1,3.7
+Engineering (H100),2025,101075,Home,No,4.0,3.1,3.7
+Engineering (H100),2025,101076,Home,No,4.0,3.1,3.3
+Engineering (H100),2025,101077,Home,No,4.0,3.1,2.8
+Engineering (H100),2025,101078,Home,No,4.0,3.1,1.8
+Engineering (H100),2025,101079,Home,No,4.0,3.1,1.8
+Engineering (H100),2025,101080,Home,No,4.0,2.7,6.0
+Engineering (H100),2025,101081,Home,No,4.0,2.7,5.3
+Engineering (H100),2025,101082,Home,No,4.0,2.7,4.9
+Engineering (H100),2025,101083,Home,No,4.0,2.7,3.3
+Engineering (H100),2025,101084,Home,No,4.0,2.7,1.2
+Engineering (H100),2025,101085,Home,No,4.0,2.2,4.5
+Engineering (H100),2025,101086,Home,No,4.0,2.2,3.3
+Engineering (H100),2025,101087,Home,No,3.9,6.0,5.0
+Engineering (H100),2025,101088,Home,No,3.9,5.6,3.7
+Engineering (H100),2025,101089,Home,No,3.9,5.2,5.0
+Engineering (H100),2025,101090,Home,No,3.9,5.2,4.1
+Engineering (H100),2025,101091,Home,No,3.9,5.2,4.1
+Engineering (H100),2025,101092,Home,No,3.9,5.2,3.7
+Engineering (H100),2025,101093,Home,No,3.9,4.8,6.8
+Engineering (H100),2025,101094,Home,No,3.9,4.8,4.6
+Engineering (H100),2025,101095,Home,No,3.9,4.8,4.1
+Engineering (H100),2025,101096,Home,No,3.9,4.8,3.7
+Engineering (H100),2025,101097,Home,No,3.9,4.8,3.1
+Engineering (H100),2025,101098,Home,No,3.9,4.4,5.7
+Engineering (H100),2025,101099,Home,No,3.9,4.4,5.0
+Engineering (H100),2025,101100,Home,No,3.9,4.4,4.6
+Engineering (H100),2025,101101,Home,No,3.9,4.4,4.6
+Engineering (H100),2025,101102,Home,No,3.9,4.4,4.6
+Engineering (H100),2025,101103,Home,No,3.9,4.4,4.1
+Engineering (H100),2025,101104,Home,No,3.9,4.4,4.1
+Engineering (H100),2025,101105,Home,No,3.9,4.4,4.1
+Engineering (H100),2025,101106,Home,No,3.9,4.4,2.5
+Engineering (H100),2025,101107,Home,No,3.9,4.0,6.8
+Engineering (H100),2025,101108,Home,No,3.9,4.0,5.4
+Engineering (H100),2025,101109,Home,No,3.9,4.0,5.4
+Engineering (H100),2025,101110,Home,No,3.9,4.0,5.0
+Engineering (H100),2025,101111,Home,No,3.9,4.0,5.0
+Engineering (H100),2025,101112,Home,No,3.9,4.0,4.1
+Engineering (H100),2025,101113,Home,No,3.9,4.0,3.7
+Engineering (H100),2025,101114,Home,No,3.9,4.0,3.7
+Engineering (H100),2025,101115,Home,No,3.9,4.0,3.7
+Engineering (H100),2025,101116,Home,No,3.9,4.0,3.7
+Engineering (H100),2025,101117,Home,No,3.9,4.0,3.7
+Engineering (H100),2025,101118,Home,No,3.9,4.0,2.5
+Engineering (H100),2025,101119,Home,No,3.9,4.0,1.0
+Engineering (H100),2025,101120,Home,No,3.9,3.6,5.7
+Engineering (H100),2025,101121,Home,No,3.9,3.6,4.6
+Engineering (H100),2025,101122,Home,No,3.9,3.6,4.1
+Engineering (H100),2025,101123,Home,No,3.9,3.6,4.1
+Engineering (H100),2025,101124,Home,No,3.9,3.6,3.7
+Engineering (H100),2025,101125,Home,No,3.9,3.6,2.5
+Engineering (H100),2025,101126,Home,No,3.9,3.2,5.4
+Engineering (H100),2025,101127,Home,No,3.9,3.2,4.6
+Engineering (H100),2025,101128,Home,No,3.9,3.2,4.1
+Engineering (H100),2025,101129,Home,No,3.9,3.2,4.1
+Engineering (H100),2025,101130,Home,No,3.9,3.2,4.1
+Engineering (H100),2025,101131,Home,No,3.9,3.2,4.1
+Engineering (H100),2025,101132,Home,No,3.9,3.2,3.7
+Engineering (H100),2025,101133,Home,No,3.9,3.2,3.7
+Engineering (H100),2025,101134,Home,No,3.9,3.2,3.7
+Engineering (H100),2025,101135,Home,No,3.9,3.2,3.1
+Engineering (H100),2025,101136,Home,No,3.9,3.2,3.1
+Engineering (H100),2025,101137,Home,No,3.9,3.2,1.7
+Engineering (H100),2025,101138,Home,No,3.9,2.8,6.5
+Engineering (H100),2025,101139,Home,No,3.9,2.8,4.6
+Engineering (H100),2025,101140,Home,No,3.9,2.8,4.6
+Engineering (H100),2025,101141,Home,No,3.9,2.8,3.7
+Engineering (H100),2025,101142,Home,No,3.9,2.8,3.1
+Engineering (H100),2025,101143,Home,No,3.9,1.8,1.7
+Engineering (H100),2025,101144,Home,No,3.9,1.1,5.0
+Engineering (H100),2025,101145,Home,No,3.7,6.8,5.3
+Engineering (H100),2025,101146,Home,No,3.7,6.3,5.6
+Engineering (H100),2025,101147,Home,No,3.7,6.3,3.7
+Engineering (H100),2025,101148,Home,No,3.7,6.3,2.8
+Engineering (H100),2025,101149,Home,No,3.7,5.9,4.9
+Engineering (H100),2025,101150,Home,No,3.7,5.6,3.3
+Engineering (H100),2025,101151,Home,No,3.7,5.6,2.8
+Engineering (H100),2025,101152,Home,No,3.7,5.6,1.0
+Engineering (H100),2025,101153,Home,No,3.7,5.2,5.3
+Engineering (H100),2025,101154,Home,No,3.7,5.2,5.3
+Engineering (H100),2025,101155,Home,No,3.7,5.2,4.9
+Engineering (H100),2025,101156,Home,No,3.7,5.2,4.5
+Engineering (H100),2025,101157,Home,No,3.7,5.2,1.2
+Engineering (H100),2025,101158,Home,No,3.7,4.9,6.8
+Engineering (H100),2025,101159,Home,No,3.7,4.9,5.3
+Engineering (H100),2025,101160,Home,No,3.7,4.9,5.3
+Engineering (H100),2025,101161,Home,No,3.7,4.9,5.3
+Engineering (H100),2025,101162,Home,No,3.7,4.9,5.3
+Engineering (H100),2025,101163,Home,No,3.7,4.9,4.9
+Engineering (H100),2025,101164,Home,No,3.7,4.9,4.5
+Engineering (H100),2025,101165,Home,No,3.7,4.9,4.1
+Engineering (H100),2025,101166,Home,No,3.7,4.9,4.1
+Engineering (H100),2025,101167,Home,No,3.7,4.9,4.1
+Engineering (H100),2025,101168,Home,No,3.7,4.9,3.7
+Engineering (H100),2025,101169,Home,No,3.7,4.9,2.8
+Engineering (H100),2025,101170,Home,No,3.7,4.9,1.8
+Engineering (H100),2025,101171,Home,No,3.7,4.5,4.9
+Engineering (H100),2025,101172,Home,No,3.7,4.5,4.5
+Engineering (H100),2025,101173,Home,No,3.7,4.5,4.1
+Engineering (H100),2025,101174,Home,No,3.7,4.5,3.7
+Engineering (H100),2025,101175,Home,No,3.7,4.5,3.3
+Engineering (H100),2025,101176,Home,No,3.7,4.5,3.3
+Engineering (H100),2025,101177,Home,No,3.7,4.5,3.3
+Engineering (H100),2025,101178,Home,No,3.7,4.5,2.8
+Engineering (H100),2025,101179,Home,No,3.7,4.5,2.8
+Engineering (H100),2025,101180,Home,No,3.7,4.5,2.3
+Engineering (H100),2025,101181,Home,No,3.7,4.1,5.3
+Engineering (H100),2025,101182,Home,No,3.7,4.1,4.9
+Engineering (H100),2025,101183,Home,No,3.7,4.1,4.9
+Engineering (H100),2025,101184,Home,No,3.7,4.1,4.5
+Engineering (H100),2025,101185,Home,No,3.7,4.1,4.5
+Engineering (H100),2025,101186,Home,No,3.7,4.1,3.7
+Engineering (H100),2025,101187,Home,No,3.7,4.1,3.3
+Engineering (H100),2025,101188,Home,No,3.7,4.1,2.3
+Engineering (H100),2025,101189,Home,No,3.7,4.1,2.3
+Engineering (H100),2025,101190,Home,No,3.7,4.1,1.2
+Engineering (H100),2025,101191,Home,No,3.7,3.8,6.4
+Engineering (H100),2025,101192,Home,No,3.7,3.8,5.3
+Engineering (H100),2025,101193,Home,No,3.7,3.8,4.9
+Engineering (H100),2025,101194,Home,No,3.7,3.8,4.5
+Engineering (H100),2025,101195,Home,No,3.7,3.8,3.7
+Engineering (H100),2025,101196,Home,No,3.7,3.8,3.3
+Engineering (H100),2025,101197,Home,No,3.7,3.8,2.8
+Engineering (H100),2025,101198,Home,No,3.7,3.8,2.8
+Engineering (H100),2025,101199,Home,No,3.7,3.8,2.8
+Engineering (H100),2025,101200,Home,No,3.7,3.8,2.3
+Engineering (H100),2025,101201,Home,No,3.7,3.4,4.9
+Engineering (H100),2025,101202,Home,No,3.7,3.4,4.5
+Engineering (H100),2025,101203,Home,No,3.7,3.4,4.1
+Engineering (H100),2025,101204,Home,No,3.7,3.4,4.1
+Engineering (H100),2025,101205,Home,No,3.7,3.4,3.7
+Engineering (H100),2025,101206,Home,No,3.7,3.4,3.7
+Engineering (H100),2025,101207,Home,No,3.7,3.4,3.7
+Engineering (H100),2025,101208,Home,No,3.7,3.4,3.7
+Engineering (H100),2025,101209,Home,No,3.7,3.4,3.3
+Engineering (H100),2025,101210,Home,No,3.7,3.4,3.3
+Engineering (H100),2025,101211,Home,No,3.7,3.4,3.3
+Engineering (H100),2025,101212,Home,No,3.7,3.4,3.3
+Engineering (H100),2025,101213,Home,No,3.7,3.4,2.8
+Engineering (H100),2025,101214,Home,No,3.7,3.4,2.8
+Engineering (H100),2025,101215,Home,No,3.7,3.4,2.8
+Engineering (H100),2025,101216,Home,No,3.7,3.4,2.8
+Engineering (H100),2025,101217,Home,No,3.7,3.4,1.8
+Engineering (H100),2025,101218,Home,No,3.7,3.4,1.2
+Engineering (H100),2025,101219,Home,No,3.7,3.1,4.5
+Engineering (H100),2025,101220,Home,No,3.7,3.1,4.5
+Engineering (H100),2025,101221,Home,No,3.7,3.1,4.1
+Engineering (H100),2025,101222,Home,No,3.7,3.1,4.1
+Engineering (H100),2025,101223,Home,No,3.7,3.1,4.1
+Engineering (H100),2025,101224,Home,No,3.7,3.1,4.1
+Engineering (H100),2025,101225,Home,No,3.7,3.1,3.7
+Engineering (H100),2025,101226,Home,No,3.7,3.1,3.7
+Engineering (H100),2025,101227,Home,No,3.7,3.1,3.3
+Engineering (H100),2025,101228,Home,No,3.7,3.1,2.8
+Engineering (H100),2025,101229,Home,No,3.7,2.7,4.5
+Engineering (H100),2025,101230,Home,No,3.7,2.7,3.7
+Engineering (H100),2025,101231,Home,No,3.7,2.7,3.3
+Engineering (H100),2025,101232,Home,No,3.7,2.2,3.7
+Engineering (H100),2025,101233,Home,No,3.7,2.2,3.3
+Engineering (H100),2025,101234,Home,No,3.7,1.8,3.7
+Engineering (H100),2025,101235,Home,No,3.6,6.3,3.1
+Engineering (H100),2025,101236,Home,No,3.6,5.6,4.6
+Engineering (H100),2025,101237,Home,No,3.6,5.6,1.7
+Engineering (H100),2025,101238,Home,No,3.6,5.2,2.5
+Engineering (H100),2025,101239,Home,No,3.6,4.8,7.5
+Engineering (H100),2025,101240,Home,No,3.6,4.8,5.4
+Engineering (H100),2025,101241,Home,No,3.6,4.8,4.1
+Engineering (H100),2025,101242,Home,No,3.6,4.8,4.1
+Engineering (H100),2025,101243,Home,No,3.6,4.8,3.7
+Engineering (H100),2025,101244,Home,No,3.6,4.4,3.7
+Engineering (H100),2025,101245,Home,No,3.6,4.4,3.1
+Engineering (H100),2025,101246,Home,No,3.6,4.4,2.5
+Engineering (H100),2025,101247,Home,No,3.6,4.4,1.7
+Engineering (H100),2025,101248,Home,No,3.6,4.0,5.0
+Engineering (H100),2025,101249,Home,No,3.6,4.0,4.6
+Engineering (H100),2025,101250,Home,No,3.6,4.0,4.1
+Engineering (H100),2025,101251,Home,No,3.6,4.0,4.1
+Engineering (H100),2025,101252,Home,No,3.6,4.0,1.1
+Engineering (H100),2025,101253,Home,No,3.6,3.6,5.4
+Engineering (H100),2025,101254,Home,No,3.6,3.6,5.0
+Engineering (H100),2025,101255,Home,No,3.6,3.6,4.1
+Engineering (H100),2025,101256,Home,No,3.6,3.6,3.7
+Engineering (H100),2025,101257,Home,No,3.6,3.6,3.7
+Engineering (H100),2025,101258,Home,No,3.6,3.6,2.5
+Engineering (H100),2025,101259,Home,No,3.6,3.6,2.5
+Engineering (H100),2025,101260,Home,No,3.6,3.6,2.5
+Engineering (H100),2025,101261,Home,No,3.6,3.2,5.0
+Engineering (H100),2025,101262,Home,No,3.6,3.2,5.0
+Engineering (H100),2025,101263,Home,No,3.6,3.2,4.6
+Engineering (H100),2025,101264,Home,No,3.6,3.2,4.1
+Engineering (H100),2025,101265,Home,No,3.6,3.2,4.1
+Engineering (H100),2025,101266,Home,No,3.6,3.2,3.1
+Engineering (H100),2025,101267,Home,No,3.6,3.2,3.1
+Engineering (H100),2025,101268,Home,No,3.6,2.8,3.1
+Engineering (H100),2025,101269,Home,No,3.6,2.3,4.6
+Engineering (H100),2025,101270,Home,No,3.6,2.3,4.6
+Engineering (H100),2025,101271,Home,No,3.6,2.3,4.1
+Engineering (H100),2025,101272,Home,No,3.6,2.3,4.1
+Engineering (H100),2025,101273,Home,No,3.6,2.3,4.1
+Engineering (H100),2025,101274,Home,No,3.6,2.3,3.7
+Engineering (H100),2025,101275,Home,No,3.6,2.3,3.7
+Engineering (H100),2025,101276,Home,No,3.6,2.3,3.1
+Engineering (H100),2025,101277,Home,No,3.6,2.3,2.5
+Engineering (H100),2025,101278,Home,No,3.6,2.3,1.7
+Engineering (H100),2025,101279,Home,No,3.6,1.8,3.7
+Engineering (H100),2025,101280,Home,No,3.6,1.8,3.7
+Engineering (H100),2025,101281,Home,No,3.6,1.8,3.1
+Engineering (H100),2025,101282,Home,No,3.4,5.9,3.7
+Engineering (H100),2025,101283,Home,No,3.4,5.2,4.5
+Engineering (H100),2025,101284,Home,No,3.4,5.2,4.1
+Engineering (H100),2025,101285,Home,No,3.4,5.2,4.1
+Engineering (H100),2025,101286,Home,No,3.4,5.2,2.3
+Engineering (H100),2025,101287,Home,No,3.4,4.9,5.3
+Engineering (H100),2025,101288,Home,No,3.4,4.9,4.1
+Engineering (H100),2025,101289,Home,No,3.4,4.9,3.7
+Engineering (H100),2025,101290,Home,No,3.4,4.9,3.3
+Engineering (H100),2025,101291,Home,No,3.4,4.9,2.8
+Engineering (H100),2025,101292,Home,No,3.4,4.9,2.3
+Engineering (H100),2025,101293,Home,No,3.4,4.5,5.3
+Engineering (H100),2025,101294,Home,No,3.4,4.5,5.3
+Engineering (H100),2025,101295,Home,No,3.4,4.5,4.5
+Engineering (H100),2025,101296,Home,No,3.4,4.5,4.5
+Engineering (H100),2025,101297,Home,No,3.4,4.5,4.5
+Engineering (H100),2025,101298,Home,No,3.4,4.5,4.5
+Engineering (H100),2025,101299,Home,No,3.4,4.5,4.1
+Engineering (H100),2025,101300,Home,No,3.4,4.5,3.7
+Engineering (H100),2025,101301,Home,No,3.4,4.5,3.7
+Engineering (H100),2025,101302,Home,No,3.4,4.5,3.7
+Engineering (H100),2025,101303,Home,No,3.4,4.5,3.3
+Engineering (H100),2025,101304,Home,No,3.4,4.5,2.8
+Engineering (H100),2025,101305,Home,No,3.4,4.5,1.2
+Engineering (H100),2025,101306,Home,No,3.4,4.5,1.2
+Engineering (H100),2025,101307,Home,No,3.4,4.1,5.3
+Engineering (H100),2025,101308,Home,No,3.4,4.1,5.3
+Engineering (H100),2025,101309,Home,No,3.4,4.1,4.9
+Engineering (H100),2025,101310,Home,No,3.4,4.1,4.9
+Engineering (H100),2025,101311,Home,No,3.4,4.1,4.9
+Engineering (H100),2025,101312,Home,No,3.4,4.1,4.1
+Engineering (H100),2025,101313,Home,No,3.4,4.1,4.1
+Engineering (H100),2025,101314,Home,No,3.4,4.1,4.1
+Engineering (H100),2025,101315,Home,No,3.4,4.1,3.7
+Engineering (H100),2025,101316,Home,No,3.4,4.1,3.3
+Engineering (H100),2025,101317,Home,No,3.4,4.1,3.3
+Engineering (H100),2025,101318,Home,No,3.4,4.1,2.8
+Engineering (H100),2025,101319,Home,No,3.4,4.1,2.3
+Engineering (H100),2025,101321,Home,No,3.4,3.8,4.5
+Engineering (H100),2025,101322,Home,No,3.4,3.8,4.5
+Engineering (H100),2025,101323,Home,No,3.4,3.8,4.5
+Engineering (H100),2025,101324,Home,No,3.4,3.8,3.7
+Engineering (H100),2025,101325,Home,No,3.4,3.8,3.7
+Engineering (H100),2025,101326,Home,No,3.4,3.8,3.7
+Engineering (H100),2025,101327,Home,No,3.4,3.8,3.7
+Engineering (H100),2025,101328,Home,No,3.4,3.8,2.8
+Engineering (H100),2025,101329,Home,No,3.4,3.8,2.8
+Engineering (H100),2025,101330,Home,No,3.4,3.8,2.8
+Engineering (H100),2025,101331,Home,No,3.4,3.8,2.8
+Engineering (H100),2025,101332,Home,No,3.4,3.4,4.9
+Engineering (H100),2025,101333,Home,No,3.4,3.4,4.1
+Engineering (H100),2025,101334,Home,No,3.4,3.4,4.1
+Engineering (H100),2025,101335,Home,No,3.4,3.4,3.7
+Engineering (H100),2025,101336,Home,No,3.4,3.4,3.7
+Engineering (H100),2025,101337,Home,No,3.4,3.4,3.7
+Engineering (H100),2025,101338,Home,No,3.4,3.4,3.3
+Engineering (H100),2025,101339,Home,No,3.4,3.4,3.3
+Engineering (H100),2025,101340,Home,No,3.4,3.1,5.6
+Engineering (H100),2025,101341,Home,No,3.4,3.1,5.3
+Engineering (H100),2025,101342,Home,No,3.4,3.1,4.9
+Engineering (H100),2025,101343,Home,No,3.4,3.1,4.5
+Engineering (H100),2025,101344,Home,No,3.4,3.1,4.5
+Engineering (H100),2025,101345,Home,No,3.4,3.1,4.5
+Engineering (H100),2025,101346,Home,No,3.4,3.1,4.1
+Engineering (H100),2025,101347,Home,No,3.4,3.1,4.1
+Engineering (H100),2025,101348,Home,No,3.4,3.1,4.1
+Engineering (H100),2025,101349,Home,No,3.4,3.1,4.1
+Engineering (H100),2025,101350,Home,No,3.4,3.1,3.7
+Engineering (H100),2025,101351,Home,No,3.4,3.1,3.3
+Engineering (H100),2025,101352,Home,No,3.4,3.1,2.8
+Engineering (H100),2025,101353,Home,No,3.4,3.1,2.8
+Engineering (H100),2025,101354,Home,No,3.4,3.1,2.3
+Engineering (H100),2025,101355,Home,No,3.4,3.1,2.3
+Engineering (H100),2025,101356,Home,No,3.4,3.1,2.3
+Engineering (H100),2025,101357,Home,No,3.4,3.1,1.2
+Engineering (H100),2025,101358,Home,No,3.4,2.7,5.6
+Engineering (H100),2025,101359,Home,No,3.4,2.7,5.6
+Engineering (H100),2025,101360,Home,No,3.4,2.7,4.9
+Engineering (H100),2025,101361,Home,No,3.4,2.7,4.5
+Engineering (H100),2025,101362,Home,No,3.4,2.7,4.1
+Engineering (H100),2025,101363,Home,No,3.4,2.7,4.1
+Engineering (H100),2025,101364,Home,No,3.4,2.7,3.7
+Engineering (H100),2025,101365,Home,No,3.4,2.7,3.7
+Engineering (H100),2025,101366,Home,No,3.4,2.7,3.3
+Engineering (H100),2025,101367,Home,No,3.4,2.7,2.8
+Engineering (H100),2025,101368,Home,No,3.4,2.2,3.7
+Engineering (H100),2025,101369,Home,No,3.4,2.2,3.7
+Engineering (H100),2025,101370,Home,No,3.4,2.2,3.3
+Engineering (H100),2025,101371,Home,No,3.4,2.2,2.8
+Engineering (H100),2025,101372,Home,No,3.4,2.2,2.3
+Engineering (H100),2025,101373,Home,No,3.4,1.3,4.9
+Engineering (H100),2025,101374,Home,No,3.4,1.3,3.3
+Engineering (H100),2025,101375,Home,No,3.4,1.3,2.3
+Engineering (H100),2025,101376,Home,No,3.4,1.3,1.8
+Engineering (H100),2025,101377,Home,No,3.4,1.0,4.1
+Engineering (H100),2025,101378,Home,No,3.3,6.3,5.4
+Engineering (H100),2025,101379,Home,No,3.3,5.6,4.1
+Engineering (H100),2025,101380,Home,No,3.3,5.2,5.0
+Engineering (H100),2025,101381,Home,No,3.3,5.2,5.0
+Engineering (H100),2025,101382,Home,No,3.3,4.8,5.0
+Engineering (H100),2025,101383,Home,No,3.3,4.8,4.6
+Engineering (H100),2025,101384,Home,No,3.3,4.8,4.6
+Engineering (H100),2025,101385,Home,No,3.3,4.8,4.1
+Engineering (H100),2025,101386,Home,No,3.3,4.8,3.7
+Engineering (H100),2025,101387,Home,No,3.3,4.4,4.1
+Engineering (H100),2025,101388,Home,No,3.3,4.4,4.1
+Engineering (H100),2025,101389,Home,No,3.3,4.4,3.7
+Engineering (H100),2025,101390,Home,No,3.3,4.4,2.5
+Engineering (H100),2025,101391,Home,No,3.3,4.0,6.5
+Engineering (H100),2025,101392,Home,No,3.3,4.0,6.1
+Engineering (H100),2025,101393,Home,No,3.3,4.0,5.0
+Engineering (H100),2025,101394,Home,No,3.3,4.0,4.6
+Engineering (H100),2025,101395,Home,No,3.3,4.0,4.6
+Engineering (H100),2025,101396,Home,No,3.3,4.0,4.6
+Engineering (H100),2025,101397,Home,No,3.3,4.0,4.6
+Engineering (H100),2025,101398,Home,No,3.3,4.0,4.1
+Engineering (H100),2025,101399,Home,No,3.3,4.0,4.1
+Engineering (H100),2025,101400,Home,No,3.3,4.0,3.7
+Engineering (H100),2025,101401,Home,No,3.3,4.0,3.1
+Engineering (H100),2025,101402,Home,No,3.3,4.0,3.1
+Engineering (H100),2025,101403,Home,No,3.3,4.0,2.5
+Engineering (H100),2025,101404,Home,No,3.3,3.6,3.7
+Engineering (H100),2025,101405,Home,No,3.3,3.6,3.1
+Engineering (H100),2025,101406,Home,No,3.3,3.6,2.5
+Engineering (H100),2025,101407,Home,No,3.3,3.6,1.7
+Engineering (H100),2025,101408,Home,No,3.3,3.2,5.0
+Engineering (H100),2025,101409,Home,No,3.3,3.2,4.6
+Engineering (H100),2025,101410,Home,No,3.3,2.8,5.0
+Engineering (H100),2025,101411,Home,No,3.3,2.3,5.4
+Engineering (H100),2025,101412,Home,No,3.3,2.3,4.6
+Engineering (H100),2025,101413,Home,No,3.3,2.3,4.6
+Engineering (H100),2025,101414,Home,No,3.3,2.3,4.6
+Engineering (H100),2025,101415,Home,No,3.1,6.8,5.6
+Engineering (H100),2025,101416,Home,No,3.1,5.6,4.1
+Engineering (H100),2025,101417,Home,No,3.1,5.2,4.9
+Engineering (H100),2025,101418,Home,No,3.1,5.2,3.7
+Engineering (H100),2025,101419,Home,No,3.1,5.2,3.7
+Engineering (H100),2025,101420,Home,No,3.1,5.2,3.3
+Engineering (H100),2025,101421,Home,No,3.1,5.2,3.3
+Engineering (H100),2025,101422,Home,No,3.1,4.9,5.3
+Engineering (H100),2025,101423,Home,No,3.1,4.9,3.7
+Engineering (H100),2025,101424,Home,No,3.1,4.9,3.3
+Engineering (H100),2025,101425,Home,No,3.1,4.9,2.8
+Engineering (H100),2025,101426,Home,No,3.1,4.9,2.3
+Engineering (H100),2025,101427,Home,No,3.1,4.5,5.6
+Engineering (H100),2025,101428,Home,No,3.1,4.5,5.6
+Engineering (H100),2025,101429,Home,No,3.1,4.5,4.1
+Engineering (H100),2025,101430,Home,No,3.1,4.5,4.1
+Engineering (H100),2025,101431,Home,No,3.1,4.5,3.7
+Engineering (H100),2025,101432,Home,No,3.1,4.5,3.3
+Engineering (H100),2025,101433,Home,No,3.1,4.5,3.3
+Engineering (H100),2025,101434,Home,No,3.1,4.5,2.3
+Engineering (H100),2025,101435,Home,No,3.1,4.5,1.1
+Engineering (H100),2025,101436,Home,No,3.1,4.1,4.9
+Engineering (H100),2025,101437,Home,No,3.1,4.1,4.5
+Engineering (H100),2025,101438,Home,No,3.1,4.1,3.7
+Engineering (H100),2025,101439,Home,No,3.1,4.1,3.7
+Engineering (H100),2025,101440,Home,No,3.1,4.1,2.8
+Engineering (H100),2025,101441,Home,No,3.1,4.1,2.8
+Engineering (H100),2025,101442,Home,No,3.1,4.1,1.2
+Engineering (H100),2025,101443,Home,No,3.1,4.1,1.2
+Engineering (H100),2025,101444,Home,No,3.1,3.8,4.9
+Engineering (H100),2025,101445,Home,No,3.1,3.8,4.1
+Engineering (H100),2025,101446,Home,No,3.1,3.8,3.3
+Engineering (H100),2025,101447,Home,No,3.1,3.8,3.3
+Engineering (H100),2025,101448,Home,No,3.1,3.8,2.3
+Engineering (H100),2025,101449,Home,No,3.1,3.8,2.3
+Engineering (H100),2025,101450,Home,No,3.1,3.8,1.8
+Engineering (H100),2025,101451,Home,No,3.1,3.8,1.8
+Engineering (H100),2025,101452,Home,No,3.1,3.4,5.3
+Engineering (H100),2025,101453,Home,No,3.1,3.4,4.5
+Engineering (H100),2025,101454,Home,No,3.1,3.4,4.1
+Engineering (H100),2025,101455,Home,No,3.1,3.4,3.7
+Engineering (H100),2025,101456,Home,No,3.1,3.4,3.3
+Engineering (H100),2025,101457,Home,No,3.1,3.4,2.8
+Engineering (H100),2025,101458,Home,No,3.1,3.4,2.8
+Engineering (H100),2025,101459,Home,No,3.1,3.4,2.3
+Engineering (H100),2025,101460,Home,No,3.1,3.1,5.6
+Engineering (H100),2025,101461,Home,No,3.1,3.1,4.5
+Engineering (H100),2025,101462,Home,No,3.1,3.1,3.7
+Engineering (H100),2025,101463,Home,No,3.1,3.1,3.7
+Engineering (H100),2025,101464,Home,No,3.1,3.1,3.3
+Engineering (H100),2025,101465,Home,No,3.1,3.1,3.3
+Engineering (H100),2025,101466,Home,No,3.1,3.1,2.8
+Engineering (H100),2025,101467,Home,No,3.1,3.1,2.8
+Engineering (H100),2025,101468,Home,No,3.1,3.1,2.3
+Engineering (H100),2025,101469,Home,No,3.1,3.1,1.8
+Engineering (H100),2025,101470,Home,No,3.1,3.1,1.2
+Engineering (H100),2025,101471,Home,No,3.1,3.1,1.2
+Engineering (H100),2025,101472,Home,No,3.1,3.1,1.0
+Engineering (H100),2025,101473,Home,No,3.1,2.7,4.9
+Engineering (H100),2025,101474,Home,No,3.1,2.7,4.1
+Engineering (H100),2025,101475,Home,No,3.1,2.7,2.3
+Engineering (H100),2025,101476,Home,No,3.1,2.7,1.1
+Engineering (H100),2025,101477,Home,No,3.1,2.2,6.0
+Engineering (H100),2025,101478,Home,No,3.1,2.2,5.3
+Engineering (H100),2025,101479,Home,No,3.1,2.2,4.5
+Engineering (H100),2025,101480,Home,No,3.1,2.2,3.7
+Engineering (H100),2025,101481,Home,No,3.1,2.2,3.7
+Engineering (H100),2025,101482,Home,No,3.1,2.2,3.3
+Engineering (H100),2025,101483,Home,No,3.1,2.2,2.8
+Engineering (H100),2025,101484,Home,No,3.1,2.2,2.8
+Engineering (H100),2025,101485,Home,No,3.1,2.2,2.3
+Engineering (H100),2025,101486,Home,No,3.1,1.8,2.8
+Engineering (H100),2025,101487,Home,No,3.1,1.3,2.3
+Engineering (H100),2025,101488,Home,No,3.1,1.1,1.2
+Engineering (H100),2025,101490,Home,No,3.0,7.6,3.7
+Engineering (H100),2025,101491,Home,No,3.0,4.8,5.0
+Engineering (H100),2025,101492,Home,No,3.0,4.8,4.6
+Engineering (H100),2025,101493,Home,No,3.0,4.8,3.7
+Engineering (H100),2025,101494,Home,No,3.0,4.4,4.6
+Engineering (H100),2025,101495,Home,No,3.0,4.4,4.1
+Engineering (H100),2025,101496,Home,No,3.0,4.4,3.1
+Engineering (H100),2025,101497,Home,No,3.0,4.0,4.6
+Engineering (H100),2025,101498,Home,No,3.0,4.0,3.7
+Engineering (H100),2025,101499,Home,No,3.0,4.0,2.5
+Engineering (H100),2025,101500,Home,No,3.0,4.0,2.5
+Engineering (H100),2025,101501,Home,No,3.0,3.6,5.7
+Engineering (H100),2025,101502,Home,No,3.0,3.6,5.4
+Engineering (H100),2025,101503,Home,No,3.0,3.6,4.1
+Engineering (H100),2025,101504,Home,No,3.0,3.6,3.1
+Engineering (H100),2025,101505,Home,No,3.0,3.6,2.5
+Engineering (H100),2025,101506,Home,No,3.0,3.6,1.7
+Engineering (H100),2025,101507,Home,No,3.0,3.2,3.7
+Engineering (H100),2025,101508,Home,No,3.0,3.2,3.1
+Engineering (H100),2025,101509,Home,No,3.0,3.2,3.1
+Engineering (H100),2025,101510,Home,No,3.0,2.8,4.6
+Engineering (H100),2025,101511,Home,No,3.0,2.8,4.1
+Engineering (H100),2025,101512,Home,No,3.0,2.8,3.7
+Engineering (H100),2025,101513,Home,No,3.0,2.8,2.5
+Engineering (H100),2025,101514,Home,No,3.0,2.3,4.1
+Engineering (H100),2025,101515,Home,No,3.0,2.3,3.7
+Engineering (H100),2025,101516,Home,No,3.0,2.3,3.1
+Engineering (H100),2025,101517,Home,No,3.0,2.3,3.1
+Engineering (H100),2025,101518,Home,No,3.0,2.3,2.5
+Engineering (H100),2025,101519,Home,No,3.0,2.3,2.5
+Engineering (H100),2025,101520,Home,No,3.0,2.3,2.5
+Engineering (H100),2025,101521,Home,No,3.0,2.3,1.7
+Engineering (H100),2025,101522,Home,No,3.0,1.8,3.1
+Engineering (H100),2025,101523,Home,No,3.0,1.1,5.0
+Engineering (H100),2025,101524,Home,No,3.0,1.1,1.1
+Engineering (H100),2025,101525,Home,No,2.8,4.9,4.5
+Engineering (H100),2025,101526,Home,No,2.8,4.9,4.1
+Engineering (H100),2025,101527,Home,No,2.8,4.9,3.7
+Engineering (H100),2025,101528,Home,No,2.8,4.9,3.3
+Engineering (H100),2025,101529,Home,No,2.8,4.9,1.1
+Engineering (H100),2025,101530,Home,No,2.8,4.5,3.3
+Engineering (H100),2025,101531,Home,No,2.8,4.5,2.3
+Engineering (H100),2025,101532,Home,No,2.8,4.1,3.7
+Engineering (H100),2025,101533,Home,No,2.8,4.1,2.8
+Engineering (H100),2025,101534,Home,No,2.8,4.1,1.8
+Engineering (H100),2025,101535,Home,No,2.8,4.1,1.8
+Engineering (H100),2025,101536,Home,No,2.8,3.8,4.5
+Engineering (H100),2025,101537,Home,No,2.8,3.8,4.1
+Engineering (H100),2025,101538,Home,No,2.8,3.8,4.1
+Engineering (H100),2025,101539,Home,No,2.8,3.8,4.1
+Engineering (H100),2025,101540,Home,No,2.8,3.8,3.7
+Engineering (H100),2025,101541,Home,No,2.8,3.8,3.7
+Engineering (H100),2025,101542,Home,No,2.8,3.8,3.7
+Engineering (H100),2025,101543,Home,No,2.8,3.8,3.3
+Engineering (H100),2025,101544,Home,No,2.8,3.8,2.8
+Engineering (H100),2025,101545,Home,No,2.8,3.8,2.8
+Engineering (H100),2025,101546,Home,No,2.8,3.8,2.3
+Engineering (H100),2025,101547,Home,No,2.8,3.8,1.8
+Engineering (H100),2025,101548,Home,No,2.8,3.4,4.9
+Engineering (H100),2025,101549,Home,No,2.8,3.4,4.1
+Engineering (H100),2025,101550,Home,No,2.8,3.4,4.1
+Engineering (H100),2025,101551,Home,No,2.8,3.4,4.1
+Engineering (H100),2025,101552,Home,No,2.8,3.4,4.1
+Engineering (H100),2025,101553,Home,No,2.8,3.4,3.3
+Engineering (H100),2025,101554,Home,No,2.8,3.4,3.3
+Engineering (H100),2025,101555,Home,No,2.8,3.4,2.8
+Engineering (H100),2025,101556,Home,No,2.8,3.4,2.3
+Engineering (H100),2025,101557,Home,No,2.8,3.4,2.3
+Engineering (H100),2025,101558,Home,No,2.8,3.4,2.3
+Engineering (H100),2025,101559,Home,No,2.8,3.1,2.8
+Engineering (H100),2025,101560,Home,No,2.8,3.1,2.3
+Engineering (H100),2025,101561,Home,No,2.8,3.1,2.3
+Engineering (H100),2025,101562,Home,No,2.8,2.2,3.7
+Engineering (H100),2025,101563,Home,No,2.8,2.2,2.3
+Engineering (H100),2025,101564,Home,No,2.8,2.2,1.1
+Engineering (H100),2025,101565,Home,No,2.8,1.8,3.7
+Engineering (H100),2025,101566,Home,No,2.8,1.8,2.3
+Engineering (H100),2025,101567,Home,No,2.8,1.8,1.8
+Engineering (H100),2025,101568,Home,No,2.8,1.8,1.2
+Engineering (H100),2025,101569,Home,No,2.8,1.3,1.2
+Engineering (H100),2025,101570,Home,No,2.7,5.6,3.1
+Engineering (H100),2025,101571,Home,No,2.7,5.2,5.0
+Engineering (H100),2025,101572,Home,No,2.7,4.4,4.1
+Engineering (H100),2025,101573,Home,No,2.7,4.4,4.1
+Engineering (H100),2025,101574,Home,No,2.7,4.4,3.7
+Engineering (H100),2025,101575,Home,No,2.7,4.0,5.0
+Engineering (H100),2025,101576,Home,No,2.7,4.0,3.7
+Engineering (H100),2025,101577,Home,No,2.7,4.0,3.1
+Engineering (H100),2025,101578,Home,No,2.7,4.0,1.1
+Engineering (H100),2025,101579,Home,No,2.7,3.6,6.1
+Engineering (H100),2025,101580,Home,No,2.7,3.6,4.1
+Engineering (H100),2025,101581,Home,No,2.7,3.6,3.7
+Engineering (H100),2025,101582,Home,No,2.7,3.6,2.5
+Engineering (H100),2025,101583,Home,No,2.7,3.6,1.0
+Engineering (H100),2025,101584,Home,No,2.7,3.2,3.7
+Engineering (H100),2025,101585,Home,No,2.7,3.2,3.7
+Engineering (H100),2025,101586,Home,No,2.7,3.2,3.7
+Engineering (H100),2025,101587,Home,No,2.7,2.8,5.4
+Engineering (H100),2025,101588,Home,No,2.7,2.8,4.1
+Engineering (H100),2025,101589,Home,No,2.7,2.8,3.7
+Engineering (H100),2025,101590,Home,No,2.7,2.8,2.5
+Engineering (H100),2025,101591,Home,No,2.7,2.8,2.5
+Engineering (H100),2025,101592,Home,No,2.7,2.3,5.0
+Engineering (H100),2025,101593,Home,No,2.7,2.3,4.1
+Engineering (H100),2025,101594,Home,No,2.7,2.3,3.1
+Engineering (H100),2025,101595,Home,No,2.7,2.3,3.1
+Engineering (H100),2025,101596,Home,No,2.7,2.3,3.1
+Engineering (H100),2025,101597,Home,No,2.7,2.3,2.5
+Engineering (H100),2025,101598,Home,No,2.7,2.3,1.7
+Engineering (H100),2025,101599,Home,No,2.7,1.8,6.1
+Engineering (H100),2025,101600,Home,No,2.7,1.8,4.1
+Engineering (H100),2025,101601,Home,No,2.7,1.1,3.7
+Engineering (H100),2025,101602,Home,No,2.5,5.6,4.9
+Engineering (H100),2025,101603,Home,No,2.5,5.6,4.1
+Engineering (H100),2025,101604,Home,No,2.5,5.6,2.3
+Engineering (H100),2025,101605,Home,No,2.5,5.2,4.5
+Engineering (H100),2025,101606,Home,No,2.5,5.2,3.3
+Engineering (H100),2025,101607,Home,No,2.5,4.9,3.3
+Engineering (H100),2025,101608,Home,No,2.5,4.9,1.2
+Engineering (H100),2025,101609,Home,No,2.5,4.5,4.5
+Engineering (H100),2025,101610,Home,No,2.5,4.5,4.1
+Engineering (H100),2025,101611,Home,No,2.5,4.5,3.3
+Engineering (H100),2025,101612,Home,No,2.5,4.5,2.8
+Engineering (H100),2025,101613,Home,No,2.5,4.5,1.2
+Engineering (H100),2025,101614,Home,No,2.5,4.1,4.1
+Engineering (H100),2025,101615,Home,No,2.5,4.1,4.1
+Engineering (H100),2025,101616,Home,No,2.5,4.1,2.3
+Engineering (H100),2025,101617,Home,No,2.5,3.8,2.8
+Engineering (H100),2025,101618,Home,No,2.5,3.4,4.1
+Engineering (H100),2025,101619,Home,No,2.5,3.4,3.7
+Engineering (H100),2025,101620,Home,No,2.5,3.4,3.3
+Engineering (H100),2025,101621,Home,No,2.5,3.4,2.3
+Engineering (H100),2025,101622,Home,No,2.5,3.4,1.8
+Engineering (H100),2025,101623,Home,No,2.5,3.4,1.2
+Engineering (H100),2025,101624,Home,No,2.5,3.4,1.2
+Engineering (H100),2025,101625,Home,No,2.5,3.4,1.0
+Engineering (H100),2025,101626,Home,No,2.5,3.1,5.3
+Engineering (H100),2025,101627,Home,No,2.5,3.1,3.3
+Engineering (H100),2025,101628,Home,No,2.5,3.1,2.8
+Engineering (H100),2025,101629,Home,No,2.5,3.1,2.8
+Engineering (H100),2025,101630,Home,No,2.5,3.1,1.8
+Engineering (H100),2025,101631,Home,No,2.5,3.1,1.8
+Engineering (H100),2025,101632,Home,No,2.5,2.7,5.3
+Engineering (H100),2025,101633,Home,No,2.5,2.7,3.3
+Engineering (H100),2025,101634,Home,No,2.5,2.7,3.3
+Engineering (H100),2025,101635,Home,No,2.5,2.7,2.3
+Engineering (H100),2025,101636,Home,No,2.5,2.7,1.8
+Engineering (H100),2025,101637,Home,No,2.5,2.7,1.8
+Engineering (H100),2025,101638,Home,No,2.5,2.7,1.8
+Engineering (H100),2025,101639,Home,No,2.5,2.2,4.1
+Engineering (H100),2025,101640,Home,No,2.5,2.2,3.7
+Engineering (H100),2025,101641,Home,No,2.5,2.2,3.7
+Engineering (H100),2025,101642,Home,No,2.5,2.2,3.7
+Engineering (H100),2025,101643,Home,No,2.5,2.2,2.3
+Engineering (H100),2025,101644,Home,No,2.5,2.2,1.2
+Engineering (H100),2025,101645,Home,No,2.5,1.8,2.3
+Engineering (H100),2025,101646,Home,No,2.5,1.8,1.8
+Engineering (H100),2025,101647,Home,No,2.5,1.8,1.1
+Engineering (H100),2025,101648,Home,No,2.5,1.8,1.1
+Engineering (H100),2025,101649,Home,No,2.5,1.3,2.8
+Engineering (H100),2025,101651,Home,No,2.3,5.2,3.7
+Engineering (H100),2025,101652,Home,No,2.3,5.2,1.7
+Engineering (H100),2025,101653,Home,No,2.3,4.8,5.0
+Engineering (H100),2025,101654,Home,No,2.3,4.8,2.5
+Engineering (H100),2025,101655,Home,No,2.3,4.4,4.6
+Engineering (H100),2025,101656,Home,No,2.3,4.4,3.7
+Engineering (H100),2025,101657,Home,No,2.3,3.6,4.6
+Engineering (H100),2025,101658,Home,No,2.3,3.2,3.7
+Engineering (H100),2025,101659,Home,No,2.3,3.2,3.7
+Engineering (H100),2025,101660,Home,No,2.3,3.2,3.1
+Engineering (H100),2025,101661,Home,No,2.3,3.2,1.7
+Engineering (H100),2025,101662,Home,No,2.3,3.2,1.1
+Engineering (H100),2025,101663,Home,No,2.3,2.8,4.6
+Engineering (H100),2025,101664,Home,No,2.3,2.8,4.1
+Engineering (H100),2025,101665,Home,No,2.3,2.8,3.7
+Engineering (H100),2025,101666,Home,No,2.3,2.8,3.7
+Engineering (H100),2025,101667,Home,No,2.3,2.3,5.0
+Engineering (H100),2025,101668,Home,No,2.3,2.3,4.1
+Engineering (H100),2025,101669,Home,No,2.3,2.3,3.7
+Engineering (H100),2025,101670,Home,No,2.3,1.8,1.1
+Engineering (H100),2025,101671,Home,No,2.3,1.2,4.1
+Engineering (H100),2025,101672,Home,No,2.3,1.2,3.1
+Engineering (H100),2025,101673,Home,No,2.3,1.2,1.7
+Engineering (H100),2025,101674,Home,No,2.2,5.2,2.8
+Engineering (H100),2025,101675,Home,No,2.2,4.9,5.3
+Engineering (H100),2025,101676,Home,No,2.2,4.5,3.7
+Engineering (H100),2025,101677,Home,No,2.2,4.1,4.5
+Engineering (H100),2025,101678,Home,No,2.2,4.1,4.1
+Engineering (H100),2025,101679,Home,No,2.2,4.1,4.1
+Engineering (H100),2025,101680,Home,No,2.2,4.1,2.8
+Engineering (H100),2025,101681,Home,No,2.2,4.1,2.3
+Engineering (H100),2025,101682,Home,No,2.2,3.8,3.3
+Engineering (H100),2025,101683,Home,No,2.2,3.8,2.3
+Engineering (H100),2025,101684,Home,No,2.2,3.4,2.8
+Engineering (H100),2025,101685,Home,No,2.2,3.4,2.3
+Engineering (H100),2025,101686,Home,No,2.2,3.4,2.3
+Engineering (H100),2025,101687,Home,No,2.2,3.4,1.2
+Engineering (H100),2025,101688,Home,No,2.2,3.1,4.9
+Engineering (H100),2025,101689,Home,No,2.2,3.1,4.5
+Engineering (H100),2025,101690,Home,No,2.2,3.1,3.7
+Engineering (H100),2025,101691,Home,No,2.2,3.1,2.8
+Engineering (H100),2025,101692,Home,No,2.2,3.1,1.8
+Engineering (H100),2025,101693,Home,No,2.2,3.1,1.2
+Engineering (H100),2025,101694,Home,No,2.2,2.7,5.3
+Engineering (H100),2025,101695,Home,No,2.2,2.7,3.3
+Engineering (H100),2025,101696,Home,No,2.2,2.7,2.8
+Engineering (H100),2025,101697,Home,No,2.2,2.7,2.8
+Engineering (H100),2025,101698,Home,No,2.2,2.7,1.0
+Engineering (H100),2025,101699,Home,No,2.2,2.2,3.3
+Engineering (H100),2025,101700,Home,No,2.2,2.2,2.3
+Engineering (H100),2025,101701,Home,No,2.2,2.2,1.2
+Engineering (H100),2025,101702,Home,No,2.0,4.8,3.7
+Engineering (H100),2025,101703,Home,No,2.0,4.8,2.5
+Engineering (H100),2025,101704,Home,No,2.0,4.4,3.1
+Engineering (H100),2025,101705,Home,No,2.0,4.0,4.1
+Engineering (H100),2025,101706,Home,No,2.0,3.6,3.7
+Engineering (H100),2025,101707,Home,No,2.0,3.6,3.1
+Engineering (H100),2025,101708,Home,No,2.0,3.2,3.1
+Engineering (H100),2025,101709,Home,No,2.0,2.8,2.5
+Engineering (H100),2025,101710,Home,No,2.0,2.8,1.7
+Engineering (H100),2025,101711,Home,No,2.0,2.3,3.1
+Engineering (H100),2025,101713,Home,No,2.0,1.8,3.1
+Engineering (H100),2025,101714,Home,No,2.0,1.1,2.5
+Engineering (H100),2025,101715,Home,No,1.8,4.9,1.2
+Engineering (H100),2025,101716,Home,No,1.8,4.1,3.3
+Engineering (H100),2025,101717,Home,No,1.8,3.8,1.8
+Engineering (H100),2025,101718,Home,No,1.8,3.4,3.3
+Engineering (H100),2025,101719,Home,No,1.8,3.4,2.8
+Engineering (H100),2025,101720,Home,No,1.8,3.1,3.7
+Engineering (H100),2025,101721,Home,No,1.8,3.1,1.0
+Engineering (H100),2025,101722,Home,No,1.8,2.7,2.8
+Engineering (H100),2025,101723,Home,No,1.8,2.2,3.3
+Engineering (H100),2025,101724,Home,No,1.8,2.2,2.3
+Engineering (H100),2025,101725,Home,No,1.8,2.2,2.3
+Engineering (H100),2025,101726,Home,No,1.8,2.2,1.2
+Engineering (H100),2025,101727,Home,No,1.8,1.8,2.3
+Engineering (H100),2025,101728,Home,No,1.8,1.8,1.0
+Engineering (H100),2025,101729,Home,No,1.6,3.2,3.7
+Engineering (H100),2025,101730,Home,No,1.6,2.8,3.1
+Engineering (H100),2025,101731,Home,No,1.6,2.3,1.7
+Engineering (H100),2025,101732,Home,No,1.6,1.8,3.7
+Engineering (H100),2025,101733,Home,No,1.6,1.2,3.1
+Engineering (H100),2025,101734,Home,No,1.6,1.2,1.7
+Engineering (H100),2025,101735,Home,No,1.6,1.1,4.1
+Engineering (H100),2025,101736,Home,No,1.6,1.1,3.7
+Engineering (H100),2025,101737,Home,No,1.6,1.1,2.5
+Engineering (H100),2025,101738,Home,No,1.4,3.4,2.3
+Engineering (H100),2025,101739,Home,No,1.4,3.1,2.3
+Engineering (H100),2025,101740,Home,No,1.4,2.7,4.5
+Engineering (H100),2025,101741,Home,No,1.4,2.7,2.3
+Engineering (H100),2025,101742,Home,No,1.4,2.2,3.7
+Engineering (H100),2025,101743,Home,No,1.4,2.2,2.8
+Engineering (H100),2025,101744,Home,No,1.4,2.2,2.3
+Engineering (H100),2025,101745,Home,No,1.4,1.3,1.8
+Engineering (H100),2025,101746,Home,No,1.4,1.3,1.2
+Engineering (H100),2025,101747,Home,No,1.4,1.3,1.1
+Engineering (H100),2025,101748,Home,No,1.2,3.2,1.1
+Engineering (H100),2025,101749,Home,No,1.2,2.8,2.5
+Engineering (H100),2025,101750,Home,No,1.2,1.1,4.1
+Engineering (H100),2025,101751,Home,No,1.2,1.1,1.0
+Engineering (H100),2025,101752,Home,No,1.1,3.8,1.2
+Engineering (H100),2025,101753,Home,No,1.1,3.1,1.1
+Engineering (H100),2025,101754,Home,No,1.1,2.7,1.2
+Engineering (H100),2025,101755,Home,No,1.1,2.3,3.1
+Engineering (H100),2025,101756,Home,No,1.1,2.3,2.5
+Engineering (H100),2025,101757,Home,No,1.1,2.2,3.3
+Engineering (H100),2025,101758,Home,No,1.1,2.2,2.8
+Engineering (H100),2025,101759,Home,No,1.1,2.2,1.0
+Engineering (H100),2025,101760,Home,No,1.1,1.3,3.3
+Engineering (H100),2025,101761,Home,No,1.1,1.3,2.8
+Engineering (H100),2025,101762,Home,No,1.1,1.3,2.8
+Engineering (H100),2025,101763,Home,No,1.1,1.2,3.7
+Engineering (H100),2025,101764,Home,No,1.0,3.8,1.1
+Engineering (H100),2025,101765,Home,No,1.0,3.8,1.0
+Engineering (H100),2025,101766,Home,No,1.0,3.2,1.7
+Engineering (H100),2025,101767,Home,No,1.0,3.1,1.2
+Engineering (H100),2025,101768,Home,No,1.0,2.7,1.1
+Engineering (H100),2025,101769,Home,No,1.0,2.3,4.1
+Engineering (H100),2025,101770,Home,No,1.0,2.2,1.1
+Engineering (H100),2025,101771,Home,No,1.0,1.1,1.2
+Engineering (H100),2025,101772,International (non-UK),Yes,9.0,9.0,9.0
+Engineering (H100),2025,101773,International (non-UK),Yes,9.0,9.0,9.0
+Engineering (H100),2025,101774,International (non-UK),Yes,9.0,9.0,9.0
+Engineering (H100),2025,101775,International (non-UK),Yes,9.0,9.0,9.0
+Engineering (H100),2025,101776,International (non-UK),Yes,9.0,9.0,8.9
+Engineering (H100),2025,101777,International (non-UK),Yes,9.0,9.0,8.9
+Engineering (H100),2025,101778,International (non-UK),Yes,9.0,9.0,8.6
+Engineering (H100),2025,101779,International (non-UK),Yes,9.0,9.0,8.2
+Engineering (H100),2025,101780,International (non-UK),Yes,9.0,9.0,8.2
+Engineering (H100),2025,101781,International (non-UK),Yes,9.0,8.9,9.0
+Engineering (H100),2025,101782,International (non-UK),Yes,9.0,8.9,9.0
+Engineering (H100),2025,101783,International (non-UK),Yes,9.0,8.9,7.6
+Engineering (H100),2025,101784,International (non-UK),Yes,9.0,8.6,9.0
+Engineering (H100),2025,101785,International (non-UK),Yes,9.0,8.6,6.6
+Engineering (H100),2025,101786,International (non-UK),Yes,9.0,8.6,6.3
+Engineering (H100),2025,101787,International (non-UK),Yes,9.0,8.3,9.0
+Engineering (H100),2025,101788,International (non-UK),Yes,9.0,8.3,9.0
+Engineering (H100),2025,101789,International (non-UK),Yes,9.0,8.3,9.0
+Engineering (H100),2025,101790,International (non-UK),Yes,9.0,8.0,8.7
+Engineering (H100),2025,101791,International (non-UK),Yes,9.0,7.7,8.6
+Engineering (H100),2025,101792,International (non-UK),Yes,9.0,7.5,9.0
+Engineering (H100),2025,101793,International (non-UK),Yes,9.0,7.5,9.0
+Engineering (H100),2025,101794,International (non-UK),Yes,9.0,7.5,8.9
+Engineering (H100),2025,101795,International (non-UK),Yes,9.0,7.5,8.7
+Engineering (H100),2025,101796,International (non-UK),Yes,9.0,7.2,9.0
+Engineering (H100),2025,101797,International (non-UK),Yes,9.0,6.8,9.0
+Engineering (H100),2025,101798,International (non-UK),Yes,9.0,6.8,8.0
+Engineering (H100),2025,101799,International (non-UK),Yes,9.0,6.8,7.6
+Engineering (H100),2025,101800,International (non-UK),Yes,9.0,6.3,9.0
+Engineering (H100),2025,101801,International (non-UK),Yes,9.0,6.1,7.0
+Engineering (H100),2025,101802,International (non-UK),Yes,9.0,5.7,8.7
+Engineering (H100),2025,101803,International (non-UK),Yes,8.9,9.0,9.0
+Engineering (H100),2025,101804,International (non-UK),Yes,8.9,9.0,8.9
+Engineering (H100),2025,101805,International (non-UK),Yes,8.9,8.9,8.9
+Engineering (H100),2025,101806,International (non-UK),Yes,8.9,8.9,8.0
+Engineering (H100),2025,101807,International (non-UK),Yes,8.9,8.9,7.8
+Engineering (H100),2025,101808,International (non-UK),Yes,8.9,8.9,7.6
+Engineering (H100),2025,101809,International (non-UK),Yes,8.9,8.6,7.8
+Engineering (H100),2025,101810,International (non-UK),Yes,8.9,8.3,9.0
+Engineering (H100),2025,101811,International (non-UK),Yes,8.9,8.0,7.0
+Engineering (H100),2025,101812,International (non-UK),Yes,8.9,7.6,8.9
+Engineering (H100),2025,101813,International (non-UK),Yes,8.9,7.2,8.0
+Engineering (H100),2025,101814,International (non-UK),Yes,8.9,7.2,6.4
+Engineering (H100),2025,101815,International (non-UK),Yes,8.9,6.3,7.6
+Engineering (H100),2025,101816,International (non-UK),Yes,8.9,6.3,6.4
+Engineering (H100),2025,101817,International (non-UK),Yes,8.9,5.7,8.7
+Engineering (H100),2025,101818,International (non-UK),Yes,8.9,5.7,7.4
+Engineering (H100),2025,101819,International (non-UK),Yes,8.9,5.3,6.3
+Engineering (H100),2025,101820,International (non-UK),Yes,8.5,8.9,7.8
+Engineering (H100),2025,101821,International (non-UK),Yes,8.5,8.6,9.0
+Engineering (H100),2025,101822,International (non-UK),Yes,8.5,8.0,8.9
+Engineering (H100),2025,101823,International (non-UK),Yes,8.5,6.1,6.6
+Engineering (H100),2025,101824,International (non-UK),Yes,8.3,9.0,9.0
+Engineering (H100),2025,101825,International (non-UK),Yes,8.3,9.0,8.9
+Engineering (H100),2025,101826,International (non-UK),Yes,8.3,7.7,8.9
+Engineering (H100),2025,101827,International (non-UK),Yes,8.3,7.2,7.6
+Engineering (H100),2025,101828,International (non-UK),Yes,8.3,7.2,6.8
+Engineering (H100),2025,101829,International (non-UK),Yes,8.3,6.3,6.8
+Engineering (H100),2025,101830,International (non-UK),Yes,8.3,6.3,6.8
+Engineering (H100),2025,101831,International (non-UK),Yes,8.3,5.2,7.6
+Engineering (H100),2025,101832,International (non-UK),Yes,8.0,8.6,9.0
+Engineering (H100),2025,101833,International (non-UK),Yes,8.0,8.6,7.4
+Engineering (H100),2025,101834,International (non-UK),Yes,7.6,8.3,8.9
+Engineering (H100),2025,101835,International (non-UK),Yes,7.6,8.3,6.4
+Engineering (H100),2025,101836,International (non-UK),Yes,7.6,7.7,6.4
+Engineering (H100),2025,101837,International (non-UK),Yes,7.6,7.2,6.8
+Engineering (H100),2025,101838,International (non-UK),Yes,7.6,6.8,8.6
+Engineering (H100),2025,101839,International (non-UK),Yes,7.6,6.8,8.6
+Engineering (H100),2025,101840,International (non-UK),Yes,7.5,9.0,6.6
+Engineering (H100),2025,101841,International (non-UK),Yes,7.5,8.0,7.4
+Engineering (H100),2025,101842,International (non-UK),Yes,7.5,7.5,7.0
+Engineering (H100),2025,101843,International (non-UK),Yes,7.5,7.5,5.5
+Engineering (H100),2025,101844,International (non-UK),Yes,7.5,7.0,6.6
+Engineering (H100),2025,101845,International (non-UK),Yes,7.5,6.6,7.0
+Engineering (H100),2025,101846,International (non-UK),Yes,7.5,6.6,6.3
+Engineering (H100),2025,101847,International (non-UK),Yes,7.5,6.1,6.6
+Engineering (H100),2025,101848,International (non-UK),Yes,7.1,9.0,7.4
+Engineering (H100),2025,101849,International (non-UK),Yes,7.1,8.9,4.4
+Engineering (H100),2025,101850,International (non-UK),Yes,7.1,8.6,7.8
+Engineering (H100),2025,101851,International (non-UK),Yes,7.1,8.0,7.0
+Engineering (H100),2025,101852,International (non-UK),Yes,7.1,7.0,6.6
+Engineering (H100),2025,101853,International (non-UK),Yes,7.0,8.9,7.2
+Engineering (H100),2025,101854,International (non-UK),Yes,7.0,8.3,8.9
+Engineering (H100),2025,101855,International (non-UK),Yes,7.0,7.2,6.8
+Engineering (H100),2025,101856,International (non-UK),Yes,7.0,7.2,6.4
+Engineering (H100),2025,101857,International (non-UK),Yes,7.0,6.8,6.4
+Engineering (H100),2025,101858,International (non-UK),Yes,7.0,6.8,5.3
+Engineering (H100),2025,101859,International (non-UK),Yes,7.0,6.3,5.4
+Engineering (H100),2025,101860,International (non-UK),Yes,7.0,5.6,6.4
+Engineering (H100),2025,101861,International (non-UK),Yes,6.7,8.9,7.0
+Engineering (H100),2025,101862,International (non-UK),Yes,6.7,8.0,7.0
+Engineering (H100),2025,101863,International (non-UK),Yes,6.7,7.0,7.0
+Engineering (H100),2025,101864,International (non-UK),Yes,6.7,7.0,5.9
+Engineering (H100),2025,101865,International (non-UK),Yes,6.7,6.1,4.4
+Engineering (H100),2025,101866,International (non-UK),Yes,6.7,4.9,7.0
+Engineering (H100),2025,101867,International (non-UK),Yes,6.6,7.6,6.5
+Engineering (H100),2025,101868,International (non-UK),Yes,6.5,7.7,8.9
+Engineering (H100),2025,101869,International (non-UK),Yes,6.5,6.8,6.4
+Engineering (H100),2025,101870,International (non-UK),Yes,6.5,6.3,5.3
+Engineering (H100),2025,101871,International (non-UK),Yes,6.5,5.9,6.4
+Engineering (H100),2025,101872,International (non-UK),Yes,6.5,5.9,4.1
+Engineering (H100),2025,101873,International (non-UK),Yes,6.5,5.2,6.8
+Engineering (H100),2025,101874,International (non-UK),Yes,6.4,8.9,5.9
+Engineering (H100),2025,101875,International (non-UK),Yes,6.4,6.1,7.8
+Engineering (H100),2025,101876,International (non-UK),Yes,6.1,8.9,5.3
+Engineering (H100),2025,101877,International (non-UK),Yes,6.1,7.7,6.8
+Engineering (H100),2025,101878,International (non-UK),Yes,6.1,5.9,7.6
+Engineering (H100),2025,101879,International (non-UK),Yes,6.0,8.0,7.0
+Engineering (H100),2025,101880,International (non-UK),Yes,6.0,7.0,8.7
+Engineering (H100),2025,101881,International (non-UK),Yes,6.0,5.3,5.5
+Engineering (H100),2025,101882,International (non-UK),Yes,5.8,7.2,6.0
+Engineering (H100),2025,101883,International (non-UK),Yes,5.8,6.3,8.6
+Engineering (H100),2025,101884,International (non-UK),Yes,5.8,5.9,6.4
+Engineering (H100),2025,101885,International (non-UK),Yes,5.8,5.9,6.0
+Engineering (H100),2025,101886,International (non-UK),Yes,5.8,5.6,5.3
+Engineering (H100),2025,101887,International (non-UK),Yes,5.8,5.2,6.8
+Engineering (H100),2025,101888,International (non-UK),Yes,5.8,4.4,5.4
+Engineering (H100),2025,101889,International (non-UK),Yes,5.8,4.1,6.0
+Engineering (H100),2025,101890,International (non-UK),Yes,5.5,6.0,4.1
+Engineering (H100),2025,101891,International (non-UK),Yes,5.5,5.6,6.1
+Engineering (H100),2025,101892,International (non-UK),Yes,5.4,7.7,6.4
+Engineering (H100),2025,101893,International (non-UK),Yes,5.4,7.2,5.6
+Engineering (H100),2025,101894,International (non-UK),Yes,5.4,5.6,6.4
+Engineering (H100),2025,101895,International (non-UK),Yes,5.4,4.1,4.5
+Engineering (H100),2025,101896,International (non-UK),Yes,5.1,6.3,5.6
+Engineering (H100),2025,101897,International (non-UK),Yes,5.1,6.3,5.4
+Engineering (H100),2025,101898,International (non-UK),Yes,5.1,5.6,4.1
+Engineering (H100),2025,101899,International (non-UK),Yes,5.1,5.2,4.6
+Engineering (H100),2025,101900,International (non-UK),Yes,4.8,5.6,6.5
+Engineering (H100),2025,101901,International (non-UK),Yes,4.8,5.2,6.4
+Engineering (H100),2025,101902,International (non-UK),Yes,4.8,5.2,4.5
+Engineering (H100),2025,101903,International (non-UK),Yes,4.8,4.4,7.5
+Engineering (H100),2025,101904,International (non-UK),Yes,4.8,3.8,5.6
+Engineering (H100),2025,101905,International (non-UK),Yes,4.5,6.0,6.1
+Engineering (H100),2025,101906,International (non-UK),Yes,4.2,6.3,6.4
+Engineering (H100),2025,101907,International (non-UK),Yes,4.2,5.9,6.8
+Engineering (H100),2025,101908,International (non-UK),Yes,4.2,5.9,4.5
+Engineering (H100),2025,101909,International (non-UK),Yes,4.0,7.7,6.4
+Engineering (H100),2025,101910,International (non-UK),No,9.0,9.0,9.0
+Engineering (H100),2025,101911,International (non-UK),No,9.0,9.0,9.0
+Engineering (H100),2025,101912,International (non-UK),No,9.0,9.0,7.0
+Engineering (H100),2025,101913,International (non-UK),No,9.0,8.9,9.0
+Engineering (H100),2025,101914,International (non-UK),No,9.0,8.9,8.9
+Engineering (H100),2025,101915,International (non-UK),No,9.0,8.6,9.0
+Engineering (H100),2025,101916,International (non-UK),No,9.0,8.6,7.8
+Engineering (H100),2025,101917,International (non-UK),No,9.0,8.6,7.8
+Engineering (H100),2025,101918,International (non-UK),No,9.0,8.3,9.0
+Engineering (H100),2025,101919,International (non-UK),No,9.0,8.3,8.9
+Engineering (H100),2025,101920,International (non-UK),No,9.0,8.3,8.0
+Engineering (H100),2025,101921,International (non-UK),No,9.0,8.0,7.8
+Engineering (H100),2025,101922,International (non-UK),No,9.0,7.7,9.0
+Engineering (H100),2025,101923,International (non-UK),No,9.0,7.5,8.7
+Engineering (H100),2025,101924,International (non-UK),No,9.0,7.5,7.8
+Engineering (H100),2025,101925,International (non-UK),No,9.0,7.2,9.0
+Engineering (H100),2025,101926,International (non-UK),No,9.0,7.2,9.0
+Engineering (H100),2025,101927,International (non-UK),No,9.0,7.2,9.0
+Engineering (H100),2025,101928,International (non-UK),No,9.0,7.2,9.0
+Engineering (H100),2025,101929,International (non-UK),No,9.0,7.2,6.4
+Engineering (H100),2025,101930,International (non-UK),No,9.0,7.2,6.0
+Engineering (H100),2025,101931,International (non-UK),No,9.0,7.0,9.0
+Engineering (H100),2025,101932,International (non-UK),No,9.0,7.0,8.7
+Engineering (H100),2025,101933,International (non-UK),No,9.0,7.0,7.0
+Engineering (H100),2025,101934,International (non-UK),No,9.0,6.8,9.0
+Engineering (H100),2025,101935,International (non-UK),No,9.0,6.8,7.2
+Engineering (H100),2025,101936,International (non-UK),No,9.0,6.6,8.9
+Engineering (H100),2025,101937,International (non-UK),No,9.0,6.6,6.6
+Engineering (H100),2025,101938,International (non-UK),No,9.0,6.3,9.0
+Engineering (H100),2025,101939,International (non-UK),No,9.0,6.3,8.6
+Engineering (H100),2025,101940,International (non-UK),No,9.0,6.1,7.0
+Engineering (H100),2025,101941,International (non-UK),No,9.0,5.9,7.6
+Engineering (H100),2025,101942,International (non-UK),No,9.0,5.9,6.8
+Engineering (H100),2025,101943,International (non-UK),No,9.0,5.9,6.4
+Engineering (H100),2025,101944,International (non-UK),No,9.0,5.9,5.6
+Engineering (H100),2025,101945,International (non-UK),No,9.0,5.7,7.8
+Engineering (H100),2025,101946,International (non-UK),No,9.0,5.3,9.0
+Engineering (H100),2025,101947,International (non-UK),No,8.9,9.0,5.9
+Engineering (H100),2025,101948,International (non-UK),No,8.9,8.9,6.8
+Engineering (H100),2025,101949,International (non-UK),No,8.9,8.6,7.8
+Engineering (H100),2025,101950,International (non-UK),No,8.9,8.3,8.6
+Engineering (H100),2025,101951,International (non-UK),No,8.9,8.3,7.6
+Engineering (H100),2025,101952,International (non-UK),No,8.9,8.0,9.0
+Engineering (H100),2025,101953,International (non-UK),No,8.9,8.0,8.2
+Engineering (H100),2025,101954,International (non-UK),No,8.9,7.7,9.0
+Engineering (H100),2025,101955,International (non-UK),No,8.9,7.7,9.0
+Engineering (H100),2025,101956,International (non-UK),No,8.9,7.5,7.0
+Engineering (H100),2025,101957,International (non-UK),No,8.9,7.5,6.3
+Engineering (H100),2025,101958,International (non-UK),No,8.9,7.2,8.9
+Engineering (H100),2025,101959,International (non-UK),No,8.9,7.2,8.0
+Engineering (H100),2025,101960,International (non-UK),No,8.9,7.2,7.6
+Engineering (H100),2025,101961,International (non-UK),No,8.9,6.8,9.0
+Engineering (H100),2025,101962,International (non-UK),No,8.9,6.6,7.8
+Engineering (H100),2025,101963,International (non-UK),No,8.9,6.6,7.0
+Engineering (H100),2025,101964,International (non-UK),No,8.9,6.6,3.6
+Engineering (H100),2025,101965,International (non-UK),No,8.9,6.3,9.0
+Engineering (H100),2025,101966,International (non-UK),No,8.9,6.1,8.9
+Engineering (H100),2025,101967,International (non-UK),No,8.9,6.1,7.4
+Engineering (H100),2025,101968,International (non-UK),No,8.9,6.1,6.3
+Engineering (H100),2025,101969,International (non-UK),No,8.9,5.9,8.9
+Engineering (H100),2025,101970,International (non-UK),No,8.9,5.9,8.0
+Engineering (H100),2025,101971,International (non-UK),No,8.9,5.9,6.8
+Engineering (H100),2025,101972,International (non-UK),No,8.9,5.6,8.0
+Engineering (H100),2025,101973,International (non-UK),No,8.9,5.6,7.2
+Engineering (H100),2025,101974,International (non-UK),No,8.9,5.6,7.2
+Engineering (H100),2025,101975,International (non-UK),No,8.9,5.6,6.4
+Engineering (H100),2025,101976,International (non-UK),No,8.9,5.6,5.6
+Engineering (H100),2025,101977,International (non-UK),No,8.9,5.2,6.4
+Engineering (H100),2025,101978,International (non-UK),No,8.9,4.8,6.1
+Engineering (H100),2025,101979,International (non-UK),No,8.9,4.2,7.4
+Engineering (H100),2025,101980,International (non-UK),No,8.5,8.9,8.7
+Engineering (H100),2025,101981,International (non-UK),No,8.5,8.6,8.7
+Engineering (H100),2025,101982,International (non-UK),No,8.5,8.0,9.0
+Engineering (H100),2025,101983,International (non-UK),No,8.5,8.0,6.6
+Engineering (H100),2025,101984,International (non-UK),No,8.5,7.5,8.9
+Engineering (H100),2025,101985,International (non-UK),No,8.5,7.5,6.6
+Engineering (H100),2025,101986,International (non-UK),No,8.5,7.5,5.5
+Engineering (H100),2025,101987,International (non-UK),No,8.5,7.0,6.3
+Engineering (H100),2025,101988,International (non-UK),No,8.5,7.0,6.3
+Engineering (H100),2025,101989,International (non-UK),No,8.5,7.0,5.9
+Engineering (H100),2025,101990,International (non-UK),No,8.5,6.6,8.7
+Engineering (H100),2025,101991,International (non-UK),No,8.5,6.6,8.2
+Engineering (H100),2025,101992,International (non-UK),No,8.5,6.6,7.8
+Engineering (H100),2025,101993,International (non-UK),No,8.5,6.6,7.8
+Engineering (H100),2025,101994,International (non-UK),No,8.5,6.6,7.8
+Engineering (H100),2025,101995,International (non-UK),No,8.5,6.6,6.6
+Engineering (H100),2025,101996,International (non-UK),No,8.5,6.1,8.2
+Engineering (H100),2025,101997,International (non-UK),No,8.5,6.1,7.0
+Engineering (H100),2025,101998,International (non-UK),No,8.5,5.7,6.6
+Engineering (H100),2025,101999,International (non-UK),No,8.3,9.0,6.8
+Engineering (H100),2025,102000,International (non-UK),No,8.3,8.9,8.6
+Engineering (H100),2025,102001,International (non-UK),No,8.3,8.3,8.9
+Engineering (H100),2025,102002,International (non-UK),No,8.3,8.3,8.6
+Engineering (H100),2025,102003,International (non-UK),No,8.3,8.1,7.2
+Engineering (H100),2025,102004,International (non-UK),No,8.3,7.7,8.0
+Engineering (H100),2025,102005,International (non-UK),No,8.3,7.7,7.6
+Engineering (H100),2025,102006,International (non-UK),No,8.3,7.7,7.2
+Engineering (H100),2025,102007,International (non-UK),No,8.3,7.7,6.4
+Engineering (H100),2025,102008,International (non-UK),No,8.3,7.2,9.0
+Engineering (H100),2025,102009,International (non-UK),No,8.3,7.2,8.0
+Engineering (H100),2025,102010,International (non-UK),No,8.3,6.8,8.6
+Engineering (H100),2025,102011,International (non-UK),No,8.3,6.8,8.0
+Engineering (H100),2025,102012,International (non-UK),No,8.3,6.8,8.0
+Engineering (H100),2025,102013,International (non-UK),No,8.3,6.8,7.6
+Engineering (H100),2025,102014,International (non-UK),No,8.3,6.7,8.7
+Engineering (H100),2025,102015,International (non-UK),No,8.3,6.3,9.0
+Engineering (H100),2025,102016,International (non-UK),No,8.3,6.3,9.0
+Engineering (H100),2025,102017,International (non-UK),No,8.3,6.3,8.6
+Engineering (H100),2025,102018,International (non-UK),No,8.3,6.3,8.6
+Engineering (H100),2025,102019,International (non-UK),No,8.3,6.3,7.6
+Engineering (H100),2025,102020,International (non-UK),No,8.3,6.3,6.8
+Engineering (H100),2025,102021,International (non-UK),No,8.3,6.3,6.8
+Engineering (H100),2025,102022,International (non-UK),No,8.3,6.3,6.0
+Engineering (H100),2025,102023,International (non-UK),No,8.3,6.3,5.3
+Engineering (H100),2025,102024,International (non-UK),No,8.3,5.9,9.0
+Engineering (H100),2025,102025,International (non-UK),No,8.3,5.9,7.6
+Engineering (H100),2025,102026,International (non-UK),No,8.3,5.9,7.2
+Engineering (H100),2025,102027,International (non-UK),No,8.3,5.6,8.9
+Engineering (H100),2025,102028,International (non-UK),No,8.3,5.6,8.6
+Engineering (H100),2025,102029,International (non-UK),No,8.3,5.6,8.6
+Engineering (H100),2025,102030,International (non-UK),No,8.3,5.6,8.0
+Engineering (H100),2025,102031,International (non-UK),No,8.3,5.6,6.8
+Engineering (H100),2025,102032,International (non-UK),No,8.3,5.2,8.0
+Engineering (H100),2025,102033,International (non-UK),No,8.3,5.2,7.5
+Engineering (H100),2025,102034,International (non-UK),No,8.3,5.2,5.3
+Engineering (H100),2025,102035,International (non-UK),No,8.3,4.5,6.0
+Engineering (H100),2025,102036,International (non-UK),No,8.3,4.4,7.5
+Engineering (H100),2025,102037,International (non-UK),No,8.3,4.4,7.2
+Engineering (H100),2025,102038,International (non-UK),No,8.0,8.6,7.0
+Engineering (H100),2025,102039,International (non-UK),No,8.0,8.6,7.0
+Engineering (H100),2025,102040,International (non-UK),No,8.0,7.0,8.7
+Engineering (H100),2025,102041,International (non-UK),No,8.0,7.0,7.4
+Engineering (H100),2025,102042,International (non-UK),No,8.0,7.0,6.3
+Engineering (H100),2025,102043,International (non-UK),No,8.0,6.6,7.4
+Engineering (H100),2025,102044,International (non-UK),No,8.0,6.6,7.0
+Engineering (H100),2025,102045,International (non-UK),No,8.0,6.6,6.6
+Engineering (H100),2025,102046,International (non-UK),No,8.0,6.6,6.6
+Engineering (H100),2025,102047,International (non-UK),No,8.0,6.6,6.6
+Engineering (H100),2025,102048,International (non-UK),No,8.0,6.1,7.4
+Engineering (H100),2025,102049,International (non-UK),No,8.0,6.1,7.0
+Engineering (H100),2025,102050,International (non-UK),No,8.0,6.1,5.5
+Engineering (H100),2025,102051,International (non-UK),No,8.0,6.1,5.2
+Engineering (H100),2025,102052,International (non-UK),No,8.0,5.7,6.6
+Engineering (H100),2025,102053,International (non-UK),No,8.0,5.7,5.9
+Engineering (H100),2025,102054,International (non-UK),No,8.0,5.3,7.4
+Engineering (H100),2025,102055,International (non-UK),No,8.0,5.3,5.2
+Engineering (H100),2025,102056,International (non-UK),No,8.0,4.9,6.3
+Engineering (H100),2025,102057,International (non-UK),No,8.0,4.2,7.8
+Engineering (H100),2025,102058,International (non-UK),No,8.0,4.2,5.5
+Engineering (H100),2025,102059,International (non-UK),No,7.6,8.9,7.6
+Engineering (H100),2025,102060,International (non-UK),No,7.6,7.7,6.4
+Engineering (H100),2025,102061,International (non-UK),No,7.6,7.7,5.6
+Engineering (H100),2025,102062,International (non-UK),No,7.6,7.7,4.5
+Engineering (H100),2025,102063,International (non-UK),No,7.6,7.2,8.0
+Engineering (H100),2025,102064,International (non-UK),No,7.6,7.2,6.4
+Engineering (H100),2025,102065,International (non-UK),No,7.6,6.8,7.2
+Engineering (H100),2025,102066,International (non-UK),No,7.6,6.3,7.6
+Engineering (H100),2025,102067,International (non-UK),No,7.6,6.3,6.8
+Engineering (H100),2025,102068,International (non-UK),No,7.6,6.3,5.3
+Engineering (H100),2025,102069,International (non-UK),No,7.6,5.9,6.8
+Engineering (H100),2025,102070,International (non-UK),No,7.6,5.9,6.0
+Engineering (H100),2025,102071,International (non-UK),No,7.6,5.6,6.8
+Engineering (H100),2025,102072,International (non-UK),No,7.6,5.6,5.3
+Engineering (H100),2025,102073,International (non-UK),No,7.6,5.2,6.8
+Engineering (H100),2025,102074,International (non-UK),No,7.6,4.9,6.4
+Engineering (H100),2025,102075,International (non-UK),No,7.6,4.9,5.6
+Engineering (H100),2025,102076,International (non-UK),No,7.6,4.9,5.3
+Engineering (H100),2025,102077,International (non-UK),No,7.6,4.5,8.9
+Engineering (H100),2025,102078,International (non-UK),No,7.6,4.5,6.0
+Engineering (H100),2025,102079,International (non-UK),No,7.6,4.4,5.0
+Engineering (H100),2025,102080,International (non-UK),No,7.5,9.0,8.7
+Engineering (H100),2025,102081,International (non-UK),No,7.5,8.6,6.6
+Engineering (H100),2025,102082,International (non-UK),No,7.5,8.0,9.0
+Engineering (H100),2025,102083,International (non-UK),No,7.5,8.0,5.9
+Engineering (H100),2025,102084,International (non-UK),No,7.5,7.0,8.7
+Engineering (H100),2025,102085,International (non-UK),No,7.5,7.0,5.5
+Engineering (H100),2025,102086,International (non-UK),No,7.5,7.0,4.8
+Engineering (H100),2025,102087,International (non-UK),No,7.5,6.6,7.0
+Engineering (H100),2025,102088,International (non-UK),No,7.5,6.6,6.3
+Engineering (H100),2025,102089,International (non-UK),No,7.5,6.6,5.9
+Engineering (H100),2025,102090,International (non-UK),No,7.5,6.6,5.5
+Engineering (H100),2025,102091,International (non-UK),No,7.5,6.6,5.2
+Engineering (H100),2025,102092,International (non-UK),No,7.5,6.1,6.6
+Engineering (H100),2025,102093,International (non-UK),No,7.5,6.1,4.4
+Engineering (H100),2025,102094,International (non-UK),No,7.5,5.7,7.8
+Engineering (H100),2025,102095,International (non-UK),No,7.5,5.7,7.8
+Engineering (H100),2025,102096,International (non-UK),No,7.5,5.7,7.0
+Engineering (H100),2025,102097,International (non-UK),No,7.5,5.3,8.7
+Engineering (H100),2025,102098,International (non-UK),No,7.5,5.3,7.8
+Engineering (H100),2025,102099,International (non-UK),No,7.5,5.3,6.3
+Engineering (H100),2025,102100,International (non-UK),No,7.5,5.3,6.3
+Engineering (H100),2025,102101,International (non-UK),No,7.5,5.3,5.9
+Engineering (H100),2025,102103,International (non-UK),No,7.1,8.9,7.4
+Engineering (H100),2025,102104,International (non-UK),No,7.1,7.5,7.8
+Engineering (H100),2025,102105,International (non-UK),No,7.1,7.5,5.9
+Engineering (H100),2025,102106,International (non-UK),No,7.1,7.0,7.0
+Engineering (H100),2025,102107,International (non-UK),No,7.1,7.0,6.6
+Engineering (H100),2025,102108,International (non-UK),No,7.1,7.0,5.2
+Engineering (H100),2025,102109,International (non-UK),No,7.1,6.6,6.6
+Engineering (H100),2025,102110,International (non-UK),No,7.1,6.1,5.5
+Engineering (H100),2025,102111,International (non-UK),No,7.1,5.7,7.4
+Engineering (H100),2025,102112,International (non-UK),No,7.1,5.7,6.6
+Engineering (H100),2025,102113,International (non-UK),No,7.1,5.7,6.6
+Engineering (H100),2025,102114,International (non-UK),No,7.1,5.7,6.6
+Engineering (H100),2025,102115,International (non-UK),No,7.1,5.7,5.9
+Engineering (H100),2025,102116,International (non-UK),No,7.1,5.7,5.5
+Engineering (H100),2025,102117,International (non-UK),No,7.1,5.3,6.6
+Engineering (H100),2025,102118,International (non-UK),No,7.1,5.3,6.6
+Engineering (H100),2025,102119,International (non-UK),No,7.1,5.3,5.9
+Engineering (H100),2025,102120,International (non-UK),No,7.1,5.3,5.5
+Engineering (H100),2025,102121,International (non-UK),No,7.1,5.3,4.8
+Engineering (H100),2025,102122,International (non-UK),No,7.1,5.3,3.6
+Engineering (H100),2025,102123,International (non-UK),No,7.1,4.9,5.5
+Engineering (H100),2025,102124,International (non-UK),No,7.1,4.6,5.9
+Engineering (H100),2025,102125,International (non-UK),No,7.1,4.2,5.2
+Engineering (H100),2025,102126,International (non-UK),No,7.1,3.8,5.9
+Engineering (H100),2025,102127,International (non-UK),No,7.1,3.8,4.4
+Engineering (H100),2025,102128,International (non-UK),No,7.0,8.9,6.8
+Engineering (H100),2025,102129,International (non-UK),No,7.0,8.9,6.4
+Engineering (H100),2025,102130,International (non-UK),No,7.0,8.3,8.0
+Engineering (H100),2025,102131,International (non-UK),No,7.0,7.7,7.6
+Engineering (H100),2025,102132,International (non-UK),No,7.0,7.7,7.2
+Engineering (H100),2025,102133,International (non-UK),No,7.0,7.2,8.9
+Engineering (H100),2025,102134,International (non-UK),No,7.0,7.2,8.6
+Engineering (H100),2025,102135,International (non-UK),No,7.0,7.2,8.6
+Engineering (H100),2025,102136,International (non-UK),No,7.0,7.2,6.8
+Engineering (H100),2025,102137,International (non-UK),No,7.0,7.2,6.8
+Engineering (H100),2025,102138,International (non-UK),No,7.0,7.2,6.4
+Engineering (H100),2025,102139,International (non-UK),No,7.0,7.2,5.6
+Engineering (H100),2025,102140,International (non-UK),No,7.0,6.8,9.0
+Engineering (H100),2025,102141,International (non-UK),No,7.0,6.8,8.0
+Engineering (H100),2025,102142,International (non-UK),No,7.0,6.8,8.0
+Engineering (H100),2025,102143,International (non-UK),No,7.0,6.8,7.2
+Engineering (H100),2025,102144,International (non-UK),No,7.0,6.8,6.8
+Engineering (H100),2025,102145,International (non-UK),No,7.0,6.8,5.3
+Engineering (H100),2025,102146,International (non-UK),No,7.0,6.7,6.8
+Engineering (H100),2025,102147,International (non-UK),No,7.0,6.3,8.6
+Engineering (H100),2025,102148,International (non-UK),No,7.0,6.3,8.0
+Engineering (H100),2025,102149,International (non-UK),No,7.0,6.3,7.6
+Engineering (H100),2025,102150,International (non-UK),No,7.0,6.3,7.2
+Engineering (H100),2025,102151,International (non-UK),No,7.0,5.9,7.6
+Engineering (H100),2025,102152,International (non-UK),No,7.0,5.9,7.2
+Engineering (H100),2025,102153,International (non-UK),No,7.0,5.9,6.8
+Engineering (H100),2025,102154,International (non-UK),No,7.0,5.9,6.0
+Engineering (H100),2025,102155,International (non-UK),No,7.0,5.9,5.6
+Engineering (H100),2025,102156,International (non-UK),No,7.0,5.9,3.3
+Engineering (H100),2025,102157,International (non-UK),No,7.0,5.6,7.6
+Engineering (H100),2025,102158,International (non-UK),No,7.0,5.6,7.2
+Engineering (H100),2025,102159,International (non-UK),No,7.0,5.6,7.2
+Engineering (H100),2025,102160,International (non-UK),No,7.0,5.6,6.0
+Engineering (H100),2025,102161,International (non-UK),No,7.0,5.6,6.0
+Engineering (H100),2025,102162,International (non-UK),No,7.0,5.2,7.2
+Engineering (H100),2025,102163,International (non-UK),No,7.0,5.2,7.2
+Engineering (H100),2025,102164,International (non-UK),No,7.0,5.2,7.2
+Engineering (H100),2025,102165,International (non-UK),No,7.0,5.2,6.8
+Engineering (H100),2025,102166,International (non-UK),No,7.0,4.9,6.0
+Engineering (H100),2025,102167,International (non-UK),No,7.0,4.9,5.6
+Engineering (H100),2025,102168,International (non-UK),No,7.0,4.8,5.4
+Engineering (H100),2025,102169,International (non-UK),No,7.0,4.5,6.8
+Engineering (H100),2025,102170,International (non-UK),No,7.0,4.1,9.0
+Engineering (H100),2025,102171,International (non-UK),No,6.7,8.9,8.7
+Engineering (H100),2025,102172,International (non-UK),No,6.7,8.0,7.8
+Engineering (H100),2025,102173,International (non-UK),No,6.7,8.0,6.6
+Engineering (H100),2025,102174,International (non-UK),No,6.7,8.0,6.3
+Engineering (H100),2025,102175,International (non-UK),No,6.7,7.5,9.0
+Engineering (H100),2025,102176,International (non-UK),No,6.7,7.5,5.9
+Engineering (H100),2025,102177,International (non-UK),No,6.7,7.5,5.5
+Engineering (H100),2025,102178,International (non-UK),No,6.7,7.0,7.4
+Engineering (H100),2025,102179,International (non-UK),No,6.7,7.0,5.2
+Engineering (H100),2025,102180,International (non-UK),No,6.7,6.6,6.6
+Engineering (H100),2025,102181,International (non-UK),No,6.7,6.6,6.6
+Engineering (H100),2025,102182,International (non-UK),No,6.7,6.6,4.8
+Engineering (H100),2025,102183,International (non-UK),No,6.7,6.1,7.8
+Engineering (H100),2025,102184,International (non-UK),No,6.7,6.1,6.3
+Engineering (H100),2025,102185,International (non-UK),No,6.7,6.1,6.3
+Engineering (H100),2025,102186,International (non-UK),No,6.7,6.1,5.5
+Engineering (H100),2025,102187,International (non-UK),No,6.7,5.7,7.8
+Engineering (H100),2025,102188,International (non-UK),No,6.7,5.7,6.3
+Engineering (H100),2025,102189,International (non-UK),No,6.7,5.3,6.3
+Engineering (H100),2025,102190,International (non-UK),No,6.7,5.3,5.5
+Engineering (H100),2025,102191,International (non-UK),No,6.7,5.3,5.5
+Engineering (H100),2025,102192,International (non-UK),No,6.7,5.3,4.8
+Engineering (H100),2025,102193,International (non-UK),No,6.7,4.9,7.0
+Engineering (H100),2025,102194,International (non-UK),No,6.7,4.9,5.5
+Engineering (H100),2025,102195,International (non-UK),No,6.7,4.9,4.0
+Engineering (H100),2025,102196,International (non-UK),No,6.7,4.6,4.0
+Engineering (H100),2025,102197,International (non-UK),No,6.7,4.2,4.0
+Engineering (H100),2025,102198,International (non-UK),No,6.7,3.0,6.6
+Engineering (H100),2025,102199,International (non-UK),No,6.6,6.0,7.9
+Engineering (H100),2025,102200,International (non-UK),No,6.6,4.4,5.4
+Engineering (H100),2025,102201,International (non-UK),No,6.6,4.0,5.4
+Engineering (H100),2025,102202,International (non-UK),No,6.5,7.2,6.4
+Engineering (H100),2025,102203,International (non-UK),No,6.5,7.2,5.6
+Engineering (H100),2025,102204,International (non-UK),No,6.5,7.2,5.3
+Engineering (H100),2025,102205,International (non-UK),No,6.5,6.8,9.0
+Engineering (H100),2025,102206,International (non-UK),No,6.5,6.8,8.0
+Engineering (H100),2025,102207,International (non-UK),No,6.5,6.8,8.0
+Engineering (H100),2025,102208,International (non-UK),No,6.5,6.8,7.6
+Engineering (H100),2025,102209,International (non-UK),No,6.5,6.8,7.2
+Engineering (H100),2025,102210,International (non-UK),No,6.5,6.8,6.4
+Engineering (H100),2025,102211,International (non-UK),No,6.5,6.8,6.0
+Engineering (H100),2025,102212,International (non-UK),No,6.5,6.3,5.3
+Engineering (H100),2025,102213,International (non-UK),No,6.5,5.9,8.9
+Engineering (H100),2025,102214,International (non-UK),No,6.5,5.9,8.0
+Engineering (H100),2025,102215,International (non-UK),No,6.5,5.9,7.2
+Engineering (H100),2025,102216,International (non-UK),No,6.5,5.9,6.0
+Engineering (H100),2025,102217,International (non-UK),No,6.5,5.9,5.6
+Engineering (H100),2025,102218,International (non-UK),No,6.5,5.9,5.6
+Engineering (H100),2025,102219,International (non-UK),No,6.5,5.9,4.9
+Engineering (H100),2025,102220,International (non-UK),No,6.5,5.6,7.2
+Engineering (H100),2025,102221,International (non-UK),No,6.5,5.6,6.8
+Engineering (H100),2025,102222,International (non-UK),No,6.5,5.6,5.3
+Engineering (H100),2025,102223,International (non-UK),No,6.5,5.2,6.4
+Engineering (H100),2025,102224,International (non-UK),No,6.5,5.2,4.5
+Engineering (H100),2025,102225,International (non-UK),No,6.5,5.2,3.7
+Engineering (H100),2025,102226,International (non-UK),No,6.5,4.9,7.2
+Engineering (H100),2025,102227,International (non-UK),No,6.5,4.9,6.8
+Engineering (H100),2025,102228,International (non-UK),No,6.5,4.9,5.6
+Engineering (H100),2025,102229,International (non-UK),No,6.5,4.9,4.9
+Engineering (H100),2025,102230,International (non-UK),No,6.5,4.5,8.0
+Engineering (H100),2025,102231,International (non-UK),No,6.5,4.1,6.8
+Engineering (H100),2025,102232,International (non-UK),No,6.5,3.8,6.8
+Engineering (H100),2025,102233,International (non-UK),No,6.5,3.8,5.3
+Engineering (H100),2025,102234,International (non-UK),No,6.5,3.1,8.9
+Engineering (H100),2025,102235,International (non-UK),No,6.4,8.6,5.5
+Engineering (H100),2025,102236,International (non-UK),No,6.4,8.6,5.5
+Engineering (H100),2025,102237,International (non-UK),No,6.4,8.0,8.7
+Engineering (H100),2025,102238,International (non-UK),No,6.4,8.0,5.2
+Engineering (H100),2025,102239,International (non-UK),No,6.4,8.0,3.1
+Engineering (H100),2025,102240,International (non-UK),No,6.4,7.0,5.5
+Engineering (H100),2025,102241,International (non-UK),No,6.4,6.6,6.6
+Engineering (H100),2025,102242,International (non-UK),No,6.4,6.6,5.5
+Engineering (H100),2025,102243,International (non-UK),No,6.4,6.1,6.6
+Engineering (H100),2025,102244,International (non-UK),No,6.4,6.1,6.6
+Engineering (H100),2025,102245,International (non-UK),No,6.4,5.7,6.6
+Engineering (H100),2025,102246,International (non-UK),No,6.4,5.7,5.5
+Engineering (H100),2025,102247,International (non-UK),No,6.4,5.7,4.0
+Engineering (H100),2025,102248,International (non-UK),No,6.4,5.3,6.6
+Engineering (H100),2025,102249,International (non-UK),No,6.4,5.3,5.5
+Engineering (H100),2025,102250,International (non-UK),No,6.4,5.3,5.5
+Engineering (H100),2025,102251,International (non-UK),No,6.4,5.3,5.2
+Engineering (H100),2025,102252,International (non-UK),No,6.4,5.3,5.2
+Engineering (H100),2025,102253,International (non-UK),No,6.4,5.3,4.4
+Engineering (H100),2025,102254,International (non-UK),No,6.4,5.3,4.4
+Engineering (H100),2025,102255,International (non-UK),No,6.4,4.9,5.2
+Engineering (H100),2025,102256,International (non-UK),No,6.4,4.9,4.8
+Engineering (H100),2025,102257,International (non-UK),No,6.4,4.6,5.5
+Engineering (H100),2025,102258,International (non-UK),No,6.4,4.6,4.8
+Engineering (H100),2025,102259,International (non-UK),No,6.4,4.6,4.4
+Engineering (H100),2025,102260,International (non-UK),No,6.4,4.2,4.8
+Engineering (H100),2025,102261,International (non-UK),No,6.2,6.7,6.5
+Engineering (H100),2025,102262,International (non-UK),No,6.2,6.3,4.1
+Engineering (H100),2025,102263,International (non-UK),No,6.2,6.0,6.5
+Engineering (H100),2025,102264,International (non-UK),No,6.2,5.6,6.1
+Engineering (H100),2025,102265,International (non-UK),No,6.2,5.6,5.4
+Engineering (H100),2025,102266,International (non-UK),No,6.2,5.2,5.0
+Engineering (H100),2025,102267,International (non-UK),No,6.2,4.8,5.7
+Engineering (H100),2025,102268,International (non-UK),No,6.2,4.4,6.8
+Engineering (H100),2025,102269,International (non-UK),No,6.2,4.4,5.7
+Engineering (H100),2025,102270,International (non-UK),No,6.2,4.0,6.5
+Engineering (H100),2025,102271,International (non-UK),No,6.2,4.0,6.1
+Engineering (H100),2025,102272,International (non-UK),No,6.2,4.0,5.4
+Engineering (H100),2025,102273,International (non-UK),No,6.1,8.3,5.3
+Engineering (H100),2025,102274,International (non-UK),No,6.1,7.2,6.8
+Engineering (H100),2025,102275,International (non-UK),No,6.1,7.2,6.0
+Engineering (H100),2025,102276,International (non-UK),No,6.1,7.2,4.9
+Engineering (H100),2025,102277,International (non-UK),No,6.1,6.8,6.8
+Engineering (H100),2025,102278,International (non-UK),No,6.1,6.8,6.4
+Engineering (H100),2025,102279,International (non-UK),No,6.1,6.8,5.3
+Engineering (H100),2025,102280,International (non-UK),No,6.1,6.8,4.9
+Engineering (H100),2025,102281,International (non-UK),No,6.1,6.3,6.8
+Engineering (H100),2025,102282,International (non-UK),No,6.1,6.3,6.0
+Engineering (H100),2025,102283,International (non-UK),No,6.1,6.3,5.3
+Engineering (H100),2025,102284,International (non-UK),No,6.1,5.9,7.6
+Engineering (H100),2025,102285,International (non-UK),No,6.1,5.9,6.8
+Engineering (H100),2025,102286,International (non-UK),No,6.1,5.9,5.6
+Engineering (H100),2025,102287,International (non-UK),No,6.1,5.6,6.8
+Engineering (H100),2025,102288,International (non-UK),No,6.1,5.6,6.4
+Engineering (H100),2025,102289,International (non-UK),No,6.1,5.6,6.0
+Engineering (H100),2025,102290,International (non-UK),No,6.1,5.6,6.0
+Engineering (H100),2025,102291,International (non-UK),No,6.1,5.6,4.5
+Engineering (H100),2025,102292,International (non-UK),No,6.1,5.2,8.0
+Engineering (H100),2025,102293,International (non-UK),No,6.1,5.2,6.8
+Engineering (H100),2025,102294,International (non-UK),No,6.1,5.2,5.6
+Engineering (H100),2025,102295,International (non-UK),No,6.1,5.2,4.9
+Engineering (H100),2025,102296,International (non-UK),No,6.1,5.2,4.5
+Engineering (H100),2025,102297,International (non-UK),No,6.1,4.9,4.9
+Engineering (H100),2025,102298,International (non-UK),No,6.1,4.5,6.8
+Engineering (H100),2025,102299,International (non-UK),No,6.1,4.5,6.8
+Engineering (H100),2025,102300,International (non-UK),No,6.1,4.5,6.0
+Engineering (H100),2025,102301,International (non-UK),No,6.1,3.8,6.4
+Engineering (H100),2025,102302,International (non-UK),No,6.1,3.8,6.4
+Engineering (H100),2025,102303,International (non-UK),No,6.1,3.8,5.3
+Engineering (H100),2025,102304,International (non-UK),No,6.1,3.4,5.6
+Engineering (H100),2025,102305,International (non-UK),No,6.1,3.4,5.3
+Engineering (H100),2025,102306,International (non-UK),No,6.0,8.0,3.6
+Engineering (H100),2025,102307,International (non-UK),No,6.0,7.5,5.5
+Engineering (H100),2025,102308,International (non-UK),No,6.0,7.5,5.2
+Engineering (H100),2025,102309,International (non-UK),No,6.0,7.5,4.8
+Engineering (H100),2025,102310,International (non-UK),No,6.0,7.0,7.4
+Engineering (H100),2025,102311,International (non-UK),No,6.0,7.0,7.0
+Engineering (H100),2025,102312,International (non-UK),No,6.0,7.0,6.3
+Engineering (H100),2025,102313,International (non-UK),No,6.0,7.0,5.5
+Engineering (H100),2025,102314,International (non-UK),No,6.0,7.0,4.8
+Engineering (H100),2025,102315,International (non-UK),No,6.0,6.6,6.3
+Engineering (H100),2025,102316,International (non-UK),No,6.0,6.6,6.3
+Engineering (H100),2025,102317,International (non-UK),No,6.0,6.6,5.5
+Engineering (H100),2025,102318,International (non-UK),No,6.0,6.1,6.3
+Engineering (H100),2025,102319,International (non-UK),No,6.0,6.1,5.5
+Engineering (H100),2025,102320,International (non-UK),No,6.0,6.1,4.8
+Engineering (H100),2025,102321,International (non-UK),No,6.0,5.7,5.2
+Engineering (H100),2025,102322,International (non-UK),No,6.0,5.3,7.4
+Engineering (H100),2025,102323,International (non-UK),No,6.0,5.3,7.0
+Engineering (H100),2025,102324,International (non-UK),No,6.0,5.3,7.0
+Engineering (H100),2025,102325,International (non-UK),No,6.0,5.3,5.9
+Engineering (H100),2025,102326,International (non-UK),No,6.0,5.3,5.2
+Engineering (H100),2025,102327,International (non-UK),No,6.0,5.3,5.2
+Engineering (H100),2025,102328,International (non-UK),No,6.0,5.3,5.2
+Engineering (H100),2025,102329,International (non-UK),No,6.0,5.3,4.8
+Engineering (H100),2025,102330,International (non-UK),No,6.0,5.3,4.8
+Engineering (H100),2025,102331,International (non-UK),No,6.0,5.3,3.6
+Engineering (H100),2025,102332,International (non-UK),No,6.0,4.9,6.3
+Engineering (H100),2025,102333,International (non-UK),No,6.0,4.2,4.0
+Engineering (H100),2025,102334,International (non-UK),No,6.0,4.2,4.0
+Engineering (H100),2025,102335,International (non-UK),No,6.0,3.8,4.4
+Engineering (H100),2025,102336,International (non-UK),No,6.0,3.4,5.2
+Engineering (H100),2025,102337,International (non-UK),No,5.8,8.3,6.4
+Engineering (H100),2025,102338,International (non-UK),No,5.8,7.2,6.0
+Engineering (H100),2025,102339,International (non-UK),No,5.8,7.2,6.0
+Engineering (H100),2025,102340,International (non-UK),No,5.8,6.8,6.8
+Engineering (H100),2025,102341,International (non-UK),No,5.8,6.8,6.4
+Engineering (H100),2025,102342,International (non-UK),No,5.8,6.8,6.4
+Engineering (H100),2025,102343,International (non-UK),No,5.8,6.8,6.0
+Engineering (H100),2025,102344,International (non-UK),No,5.8,6.8,5.6
+Engineering (H100),2025,102345,International (non-UK),No,5.8,6.8,5.3
+Engineering (H100),2025,102346,International (non-UK),No,5.8,6.7,6.8
+Engineering (H100),2025,102347,International (non-UK),No,5.8,6.3,8.6
+Engineering (H100),2025,102348,International (non-UK),No,5.8,6.3,8.0
+Engineering (H100),2025,102349,International (non-UK),No,5.8,6.3,7.2
+Engineering (H100),2025,102350,International (non-UK),No,5.8,6.3,6.8
+Engineering (H100),2025,102351,International (non-UK),No,5.8,6.3,5.3
+Engineering (H100),2025,102352,International (non-UK),No,5.8,5.9,6.8
+Engineering (H100),2025,102353,International (non-UK),No,5.8,5.9,6.4
+Engineering (H100),2025,102354,International (non-UK),No,5.8,5.9,6.0
+Engineering (H100),2025,102355,International (non-UK),No,5.8,5.9,5.6
+Engineering (H100),2025,102356,International (non-UK),No,5.8,5.9,5.3
+Engineering (H100),2025,102357,International (non-UK),No,5.8,5.9,4.9
+Engineering (H100),2025,102358,International (non-UK),No,5.8,5.9,4.9
+Engineering (H100),2025,102359,International (non-UK),No,5.8,5.9,4.5
+Engineering (H100),2025,102360,International (non-UK),No,5.8,5.6,7.2
+Engineering (H100),2025,102361,International (non-UK),No,5.8,5.6,7.2
+Engineering (H100),2025,102362,International (non-UK),No,5.8,5.6,5.6
+Engineering (H100),2025,102363,International (non-UK),No,5.8,5.6,5.3
+Engineering (H100),2025,102364,International (non-UK),No,5.8,5.6,4.6
+Engineering (H100),2025,102365,International (non-UK),No,5.8,5.6,3.1
+Engineering (H100),2025,102366,International (non-UK),No,5.8,5.2,7.9
+Engineering (H100),2025,102367,International (non-UK),No,5.8,5.2,7.2
+Engineering (H100),2025,102368,International (non-UK),No,5.8,5.2,6.8
+Engineering (H100),2025,102369,International (non-UK),No,5.8,5.2,6.0
+Engineering (H100),2025,102370,International (non-UK),No,5.8,5.2,5.3
+Engineering (H100),2025,102371,International (non-UK),No,5.8,5.2,4.1
+Engineering (H100),2025,102372,International (non-UK),No,5.8,4.9,7.2
+Engineering (H100),2025,102373,International (non-UK),No,5.8,4.9,7.2
+Engineering (H100),2025,102374,International (non-UK),No,5.8,4.9,6.0
+Engineering (H100),2025,102375,International (non-UK),No,5.8,4.9,5.3
+Engineering (H100),2025,102376,International (non-UK),No,5.8,4.9,4.9
+Engineering (H100),2025,102377,International (non-UK),No,5.8,4.5,7.6
+Engineering (H100),2025,102378,International (non-UK),No,5.8,4.5,6.8
+Engineering (H100),2025,102379,International (non-UK),No,5.8,4.5,5.3
+Engineering (H100),2025,102380,International (non-UK),No,5.8,4.5,4.9
+Engineering (H100),2025,102381,International (non-UK),No,5.8,4.5,4.1
+Engineering (H100),2025,102382,International (non-UK),No,5.8,4.4,4.6
+Engineering (H100),2025,102383,International (non-UK),No,5.8,4.1,5.3
+Engineering (H100),2025,102384,International (non-UK),No,5.8,4.1,5.3
+Engineering (H100),2025,102385,International (non-UK),No,5.8,4.1,4.9
+Engineering (H100),2025,102386,International (non-UK),No,5.8,4.1,3.7
+Engineering (H100),2025,102387,International (non-UK),No,5.8,4.1,3.7
+Engineering (H100),2025,102388,International (non-UK),No,5.8,4.0,4.6
+Engineering (H100),2025,102389,International (non-UK),No,5.8,4.0,4.1
+Engineering (H100),2025,102390,International (non-UK),No,5.8,3.6,4.6
+Engineering (H100),2025,102392,International (non-UK),No,5.8,2.7,5.6
+Engineering (H100),2025,102393,International (non-UK),No,5.7,7.0,5.9
+Engineering (H100),2025,102394,International (non-UK),No,5.7,7.0,4.4
+Engineering (H100),2025,102395,International (non-UK),No,5.7,7.0,3.6
+Engineering (H100),2025,102396,International (non-UK),No,5.7,6.6,7.4
+Engineering (H100),2025,102397,International (non-UK),No,5.7,6.6,5.9
+Engineering (H100),2025,102398,International (non-UK),No,5.7,6.6,5.5
+Engineering (H100),2025,102399,International (non-UK),No,5.7,6.6,4.4
+Engineering (H100),2025,102400,International (non-UK),No,5.7,6.1,5.5
+Engineering (H100),2025,102401,International (non-UK),No,5.7,6.1,5.2
+Engineering (H100),2025,102402,International (non-UK),No,5.7,6.1,5.2
+Engineering (H100),2025,102403,International (non-UK),No,5.7,5.7,6.6
+Engineering (H100),2025,102404,International (non-UK),No,5.7,5.7,5.5
+Engineering (H100),2025,102405,International (non-UK),No,5.7,5.7,4.8
+Engineering (H100),2025,102406,International (non-UK),No,5.7,5.7,3.6
+Engineering (H100),2025,102407,International (non-UK),No,5.7,5.3,6.6
+Engineering (H100),2025,102408,International (non-UK),No,5.7,5.3,6.6
+Engineering (H100),2025,102409,International (non-UK),No,5.7,5.3,6.3
+Engineering (H100),2025,102410,International (non-UK),No,5.7,5.3,5.9
+Engineering (H100),2025,102411,International (non-UK),No,5.7,5.3,5.9
+Engineering (H100),2025,102412,International (non-UK),No,5.7,5.3,5.5
+Engineering (H100),2025,102413,International (non-UK),No,5.7,5.3,5.2
+Engineering (H100),2025,102414,International (non-UK),No,5.7,5.3,5.2
+Engineering (H100),2025,102415,International (non-UK),No,5.7,5.3,5.2
+Engineering (H100),2025,102416,International (non-UK),No,5.7,5.3,4.8
+Engineering (H100),2025,102417,International (non-UK),No,5.7,5.3,4.8
+Engineering (H100),2025,102418,International (non-UK),No,5.7,5.3,3.6
+Engineering (H100),2025,102419,International (non-UK),No,5.7,4.9,5.5
+Engineering (H100),2025,102420,International (non-UK),No,5.7,4.6,5.9
+Engineering (H100),2025,102421,International (non-UK),No,5.7,4.6,5.5
+Engineering (H100),2025,102422,International (non-UK),No,5.7,4.6,4.4
+Engineering (H100),2025,102423,International (non-UK),No,5.7,4.2,5.2
+Engineering (H100),2025,102424,International (non-UK),No,5.7,3.8,4.4
+Engineering (H100),2025,102425,International (non-UK),No,5.7,3.4,5.2
+Engineering (H100),2025,102426,International (non-UK),No,5.7,3.4,4.8
+Engineering (H100),2025,102427,International (non-UK),No,5.7,3.0,5.5
+Engineering (H100),2025,102428,International (non-UK),No,5.5,6.7,5.0
+Engineering (H100),2025,102429,International (non-UK),No,5.5,6.3,5.4
+Engineering (H100),2025,102430,International (non-UK),No,5.5,5.6,5.7
+Engineering (H100),2025,102431,International (non-UK),No,5.5,4.4,7.2
+Engineering (H100),2025,102432,International (non-UK),No,5.5,4.0,5.7
+Engineering (H100),2025,102433,International (non-UK),No,5.5,3.6,4.6
+Engineering (H100),2025,102434,International (non-UK),No,5.4,7.7,6.0
+Engineering (H100),2025,102435,International (non-UK),No,5.4,7.7,4.1
+Engineering (H100),2025,102436,International (non-UK),No,5.4,7.2,7.2
+Engineering (H100),2025,102437,International (non-UK),No,5.4,7.2,6.4
+Engineering (H100),2025,102438,International (non-UK),No,5.4,7.2,3.7
+Engineering (H100),2025,102439,International (non-UK),No,5.4,6.8,7.6
+Engineering (H100),2025,102440,International (non-UK),No,5.4,6.8,6.0
+Engineering (H100),2025,102441,International (non-UK),No,5.4,6.8,4.5
+Engineering (H100),2025,102442,International (non-UK),No,5.4,6.3,7.6
+Engineering (H100),2025,102443,International (non-UK),No,5.4,6.3,5.6
+Engineering (H100),2025,102444,International (non-UK),No,5.4,6.3,3.7
+Engineering (H100),2025,102445,International (non-UK),No,5.4,5.9,7.6
+Engineering (H100),2025,102446,International (non-UK),No,5.4,5.9,6.4
+Engineering (H100),2025,102447,International (non-UK),No,5.4,5.9,6.4
+Engineering (H100),2025,102448,International (non-UK),No,5.4,5.9,5.6
+Engineering (H100),2025,102449,International (non-UK),No,5.4,5.9,5.3
+Engineering (H100),2025,102450,International (non-UK),No,5.4,5.9,5.3
+Engineering (H100),2025,102451,International (non-UK),No,5.4,5.9,4.9
+Engineering (H100),2025,102452,International (non-UK),No,5.4,5.9,4.5
+Engineering (H100),2025,102453,International (non-UK),No,5.4,5.6,6.4
+Engineering (H100),2025,102454,International (non-UK),No,5.4,5.6,6.4
+Engineering (H100),2025,102455,International (non-UK),No,5.4,5.6,6.4
+Engineering (H100),2025,102456,International (non-UK),No,5.4,5.6,6.4
+Engineering (H100),2025,102457,International (non-UK),No,5.4,5.6,5.6
+Engineering (H100),2025,102458,International (non-UK),No,5.4,5.6,5.3
+Engineering (H100),2025,102459,International (non-UK),No,5.4,5.6,5.3
+Engineering (H100),2025,102460,International (non-UK),No,5.4,5.6,4.9
+Engineering (H100),2025,102461,International (non-UK),No,5.4,5.6,4.5
+Engineering (H100),2025,102462,International (non-UK),No,5.4,5.2,6.4
+Engineering (H100),2025,102463,International (non-UK),No,5.4,5.2,6.0
+Engineering (H100),2025,102464,International (non-UK),No,5.4,4.9,5.6
+Engineering (H100),2025,102465,International (non-UK),No,5.4,4.9,5.6
+Engineering (H100),2025,102466,International (non-UK),No,5.4,4.9,5.6
+Engineering (H100),2025,102467,International (non-UK),No,5.4,4.9,5.3
+Engineering (H100),2025,102468,International (non-UK),No,5.4,4.9,4.1
+Engineering (H100),2025,102469,International (non-UK),No,5.4,4.9,4.1
+Engineering (H100),2025,102470,International (non-UK),No,5.4,4.9,4.1
+Engineering (H100),2025,102471,International (non-UK),No,5.4,4.9,3.3
+Engineering (H100),2025,102472,International (non-UK),No,5.4,4.5,4.5
+Engineering (H100),2025,102473,International (non-UK),No,5.4,4.5,4.5
+Engineering (H100),2025,102474,International (non-UK),No,5.4,4.1,6.0
+Engineering (H100),2025,102475,International (non-UK),No,5.4,4.1,4.5
+Engineering (H100),2025,102476,International (non-UK),No,5.4,4.1,4.1
+Engineering (H100),2025,102477,International (non-UK),No,5.4,4.1,2.8
+Engineering (H100),2025,102478,International (non-UK),No,5.4,3.8,5.6
+Engineering (H100),2025,102479,International (non-UK),No,5.4,3.8,5.6
+Engineering (H100),2025,102480,International (non-UK),No,5.4,3.8,4.9
+Engineering (H100),2025,102481,International (non-UK),No,5.4,3.8,4.5
+Engineering (H100),2025,102482,International (non-UK),No,5.4,3.4,6.8
+Engineering (H100),2025,102483,International (non-UK),No,5.4,3.4,6.8
+Engineering (H100),2025,102484,International (non-UK),No,5.4,3.4,5.6
+Engineering (H100),2025,102485,International (non-UK),No,5.4,3.4,5.6
+Engineering (H100),2025,102486,International (non-UK),No,5.4,3.4,4.5
+Engineering (H100),2025,102487,International (non-UK),No,5.4,3.1,5.3
+Engineering (H100),2025,102488,International (non-UK),No,5.4,2.2,5.6
+Engineering (H100),2025,102489,International (non-UK),No,5.4,2.2,5.6
+Engineering (H100),2025,102490,International (non-UK),No,5.4,2.2,4.9
+Engineering (H100),2025,102491,International (non-UK),No,5.3,8.6,6.3
+Engineering (H100),2025,102492,International (non-UK),No,5.3,7.5,5.2
+Engineering (H100),2025,102493,International (non-UK),No,5.3,7.0,6.3
+Engineering (H100),2025,102494,International (non-UK),No,5.3,7.0,6.3
+Engineering (H100),2025,102495,International (non-UK),No,5.3,6.6,6.3
+Engineering (H100),2025,102496,International (non-UK),No,5.3,6.6,5.5
+Engineering (H100),2025,102497,International (non-UK),No,5.3,6.1,5.2
+Engineering (H100),2025,102498,International (non-UK),No,5.3,6.1,5.2
+Engineering (H100),2025,102499,International (non-UK),No,5.3,6.1,4.4
+Engineering (H100),2025,102500,International (non-UK),No,5.3,6.1,2.6
+Engineering (H100),2025,102501,International (non-UK),No,5.3,6.1,2.0
+Engineering (H100),2025,102502,International (non-UK),No,5.3,5.7,6.3
+Engineering (H100),2025,102503,International (non-UK),No,5.3,5.7,5.5
+Engineering (H100),2025,102504,International (non-UK),No,5.3,5.7,5.2
+Engineering (H100),2025,102505,International (non-UK),No,5.3,5.7,4.4
+Engineering (H100),2025,102506,International (non-UK),No,5.3,5.7,4.0
+Engineering (H100),2025,102507,International (non-UK),No,5.3,5.7,2.6
+Engineering (H100),2025,102508,International (non-UK),No,5.3,5.3,5.9
+Engineering (H100),2025,102509,International (non-UK),No,5.3,4.9,4.4
+Engineering (H100),2025,102510,International (non-UK),No,5.3,4.9,4.4
+Engineering (H100),2025,102511,International (non-UK),No,5.3,4.9,4.4
+Engineering (H100),2025,102512,International (non-UK),No,5.3,4.6,5.9
+Engineering (H100),2025,102513,International (non-UK),No,5.3,4.6,3.6
+Engineering (H100),2025,102514,International (non-UK),No,5.3,4.6,3.6
+Engineering (H100),2025,102515,International (non-UK),No,5.3,4.6,2.6
+Engineering (H100),2025,102516,International (non-UK),No,5.3,4.2,4.0
+Engineering (H100),2025,102517,International (non-UK),No,5.3,4.2,3.6
+Engineering (H100),2025,102518,International (non-UK),No,5.3,3.8,5.5
+Engineering (H100),2025,102519,International (non-UK),No,5.3,3.8,5.5
+Engineering (H100),2025,102520,International (non-UK),No,5.3,3.8,5.2
+Engineering (H100),2025,102521,International (non-UK),No,5.3,3.8,4.8
+Engineering (H100),2025,102522,International (non-UK),No,5.3,3.4,2.0
+Engineering (H100),2025,102523,International (non-UK),No,5.3,3.0,5.2
+Engineering (H100),2025,102524,International (non-UK),No,5.3,1.1,4.4
+Engineering (H100),2025,102525,International (non-UK),No,5.1,8.3,4.9
+Engineering (H100),2025,102526,International (non-UK),No,5.1,7.7,6.0
+Engineering (H100),2025,102527,International (non-UK),No,5.1,6.8,6.4
+Engineering (H100),2025,102528,International (non-UK),No,5.1,6.8,4.5
+Engineering (H100),2025,102529,International (non-UK),No,5.1,6.3,6.8
+Engineering (H100),2025,102530,International (non-UK),No,5.1,6.3,5.3
+Engineering (H100),2025,102531,International (non-UK),No,5.1,6.3,4.9
+Engineering (H100),2025,102532,International (non-UK),No,5.1,6.3,2.8
+Engineering (H100),2025,102533,International (non-UK),No,5.1,5.9,6.4
+Engineering (H100),2025,102534,International (non-UK),No,5.1,5.9,6.0
+Engineering (H100),2025,102535,International (non-UK),No,5.1,5.9,6.0
+Engineering (H100),2025,102536,International (non-UK),No,5.1,5.9,5.3
+Engineering (H100),2025,102537,International (non-UK),No,5.1,5.9,5.3
+Engineering (H100),2025,102538,International (non-UK),No,5.1,5.9,5.3
+Engineering (H100),2025,102539,International (non-UK),No,5.1,5.9,5.3
+Engineering (H100),2025,102540,International (non-UK),No,5.1,5.9,5.3
+Engineering (H100),2025,102541,International (non-UK),No,5.1,5.9,4.9
+Engineering (H100),2025,102542,International (non-UK),No,5.1,5.9,4.9
+Engineering (H100),2025,102543,International (non-UK),No,5.1,5.6,7.6
+Engineering (H100),2025,102544,International (non-UK),No,5.1,5.6,6.8
+Engineering (H100),2025,102545,International (non-UK),No,5.1,5.6,6.0
+Engineering (H100),2025,102546,International (non-UK),No,5.1,5.6,5.7
+Engineering (H100),2025,102547,International (non-UK),No,5.1,5.6,5.0
+Engineering (H100),2025,102548,International (non-UK),No,5.1,5.6,4.9
+Engineering (H100),2025,102549,International (non-UK),No,5.1,5.2,6.8
+Engineering (H100),2025,102550,International (non-UK),No,5.1,5.2,6.4
+Engineering (H100),2025,102551,International (non-UK),No,5.1,5.2,5.7
+Engineering (H100),2025,102552,International (non-UK),No,5.1,5.2,5.0
+Engineering (H100),2025,102553,International (non-UK),No,5.1,5.2,4.9
+Engineering (H100),2025,102554,International (non-UK),No,5.1,5.2,4.5
+Engineering (H100),2025,102555,International (non-UK),No,5.1,5.2,3.7
+Engineering (H100),2025,102556,International (non-UK),No,5.1,4.9,6.0
+Engineering (H100),2025,102557,International (non-UK),No,5.1,4.9,6.0
+Engineering (H100),2025,102558,International (non-UK),No,5.1,4.9,5.6
+Engineering (H100),2025,102559,International (non-UK),No,5.1,4.9,4.9
+Engineering (H100),2025,102560,International (non-UK),No,5.1,4.9,4.5
+Engineering (H100),2025,102561,International (non-UK),No,5.1,4.9,4.1
+Engineering (H100),2025,102562,International (non-UK),No,5.1,4.9,3.3
+Engineering (H100),2025,102563,International (non-UK),No,5.1,4.8,5.0
+Engineering (H100),2025,102564,International (non-UK),No,5.1,4.8,4.6
+Engineering (H100),2025,102565,International (non-UK),No,5.1,4.8,4.1
+Engineering (H100),2025,102566,International (non-UK),No,5.1,4.8,3.1
+Engineering (H100),2025,102567,International (non-UK),No,5.1,4.5,6.0
+Engineering (H100),2025,102568,International (non-UK),No,5.1,4.5,5.3
+Engineering (H100),2025,102569,International (non-UK),No,5.1,4.5,5.3
+Engineering (H100),2025,102570,International (non-UK),No,5.1,4.5,4.9
+Engineering (H100),2025,102571,International (non-UK),No,5.1,4.5,3.7
+Engineering (H100),2025,102572,International (non-UK),No,5.1,4.4,5.4
+Engineering (H100),2025,102573,International (non-UK),No,5.1,4.1,6.0
+Engineering (H100),2025,102574,International (non-UK),No,5.1,4.1,4.9
+Engineering (H100),2025,102575,International (non-UK),No,5.1,4.1,4.5
+Engineering (H100),2025,102576,International (non-UK),No,5.1,4.0,5.7
+Engineering (H100),2025,102577,International (non-UK),No,5.1,4.0,3.7
+Engineering (H100),2025,102578,International (non-UK),No,5.1,3.8,6.8
+Engineering (H100),2025,102579,International (non-UK),No,5.1,3.8,3.7
+Engineering (H100),2025,102580,International (non-UK),No,5.1,3.6,2.5
+Engineering (H100),2025,102581,International (non-UK),No,5.1,3.4,5.3
+Engineering (H100),2025,102582,International (non-UK),No,5.1,3.4,3.7
+Engineering (H100),2025,102583,International (non-UK),No,5.1,3.1,5.6
+Engineering (H100),2025,102584,International (non-UK),No,5.1,2.8,5.0
+Engineering (H100),2025,102585,International (non-UK),No,5.1,2.8,4.1
+Engineering (H100),2025,102586,International (non-UK),No,5.1,2.7,6.4
+Engineering (H100),2025,102587,International (non-UK),No,5.0,8.9,6.3
+Engineering (H100),2025,102588,International (non-UK),No,5.0,7.0,2.6
+Engineering (H100),2025,102589,International (non-UK),No,5.0,6.6,7.0
+Engineering (H100),2025,102590,International (non-UK),No,5.0,6.6,5.9
+Engineering (H100),2025,102591,International (non-UK),No,5.0,6.1,4.8
+Engineering (H100),2025,102592,International (non-UK),No,5.0,6.1,4.4
+Engineering (H100),2025,102593,International (non-UK),No,5.0,6.1,3.6
+Engineering (H100),2025,102594,International (non-UK),No,5.0,5.7,5.2
+Engineering (H100),2025,102595,International (non-UK),No,5.0,5.7,3.6
+Engineering (H100),2025,102596,International (non-UK),No,5.0,5.3,5.9
+Engineering (H100),2025,102597,International (non-UK),No,5.0,5.3,5.5
+Engineering (H100),2025,102598,International (non-UK),No,5.0,5.3,3.6
+Engineering (H100),2025,102599,International (non-UK),No,5.0,4.9,6.3
+Engineering (H100),2025,102600,International (non-UK),No,5.0,4.9,4.8
+Engineering (H100),2025,102601,International (non-UK),No,5.0,4.9,4.4
+Engineering (H100),2025,102602,International (non-UK),No,5.0,4.9,4.4
+Engineering (H100),2025,102603,International (non-UK),No,5.0,4.9,3.6
+Engineering (H100),2025,102604,International (non-UK),No,5.0,4.6,7.0
+Engineering (H100),2025,102605,International (non-UK),No,5.0,4.6,6.6
+Engineering (H100),2025,102606,International (non-UK),No,5.0,4.6,4.0
+Engineering (H100),2025,102607,International (non-UK),No,5.0,4.2,7.4
+Engineering (H100),2025,102608,International (non-UK),No,5.0,4.2,5.9
+Engineering (H100),2025,102609,International (non-UK),No,5.0,4.2,5.5
+Engineering (H100),2025,102610,International (non-UK),No,5.0,4.2,4.8
+Engineering (H100),2025,102611,International (non-UK),No,5.0,4.2,4.4
+Engineering (H100),2025,102612,International (non-UK),No,5.0,3.0,2.6
+Engineering (H100),2025,102613,International (non-UK),No,5.0,2.7,4.0
+Engineering (H100),2025,102614,International (non-UK),No,5.0,2.6,4.4
+Engineering (H100),2025,102615,International (non-UK),No,4.8,6.8,5.3
+Engineering (H100),2025,102616,International (non-UK),No,4.8,6.7,5.7
+Engineering (H100),2025,102617,International (non-UK),No,4.8,6.3,5.6
+Engineering (H100),2025,102618,International (non-UK),No,4.8,5.9,6.4
+Engineering (H100),2025,102619,International (non-UK),No,4.8,5.9,5.6
+Engineering (H100),2025,102620,International (non-UK),No,4.8,5.9,5.3
+Engineering (H100),2025,102621,International (non-UK),No,4.8,5.9,5.3
+Engineering (H100),2025,102622,International (non-UK),No,4.8,5.6,7.2
+Engineering (H100),2025,102623,International (non-UK),No,4.8,5.6,6.8
+Engineering (H100),2025,102624,International (non-UK),No,4.8,5.6,6.4
+Engineering (H100),2025,102625,International (non-UK),No,4.8,5.6,5.3
+Engineering (H100),2025,102626,International (non-UK),No,4.8,5.6,5.0
+Engineering (H100),2025,102627,International (non-UK),No,4.8,5.6,4.9
+Engineering (H100),2025,102628,International (non-UK),No,4.8,5.6,4.5
+Engineering (H100),2025,102629,International (non-UK),No,4.8,5.2,5.6
+Engineering (H100),2025,102630,International (non-UK),No,4.8,5.2,5.6
+Engineering (H100),2025,102631,International (non-UK),No,4.8,5.2,4.9
+Engineering (H100),2025,102632,International (non-UK),No,4.8,5.2,4.9
+Engineering (H100),2025,102633,International (non-UK),No,4.8,4.9,5.6
+Engineering (H100),2025,102634,International (non-UK),No,4.8,4.9,4.1
+Engineering (H100),2025,102635,International (non-UK),No,4.8,4.8,5.7
+Engineering (H100),2025,102636,International (non-UK),No,4.8,4.8,5.0
+Engineering (H100),2025,102637,International (non-UK),No,4.8,4.8,3.7
+Engineering (H100),2025,102638,International (non-UK),No,4.8,4.5,7.6
+Engineering (H100),2025,102639,International (non-UK),No,4.8,4.5,7.2
+Engineering (H100),2025,102640,International (non-UK),No,4.8,4.5,5.6
+Engineering (H100),2025,102641,International (non-UK),No,4.8,4.5,5.3
+Engineering (H100),2025,102642,International (non-UK),No,4.8,4.5,4.9
+Engineering (H100),2025,102643,International (non-UK),No,4.8,4.5,4.5
+Engineering (H100),2025,102644,International (non-UK),No,4.8,4.4,4.6
+Engineering (H100),2025,102645,International (non-UK),No,4.8,4.4,4.6
+Engineering (H100),2025,102646,International (non-UK),No,4.8,4.4,4.1
+Engineering (H100),2025,102647,International (non-UK),No,4.8,4.4,3.7
+Engineering (H100),2025,102648,International (non-UK),No,4.8,4.1,6.0
+Engineering (H100),2025,102649,International (non-UK),No,4.8,4.1,5.6
+Engineering (H100),2025,102650,International (non-UK),No,4.8,4.1,5.3
+Engineering (H100),2025,102651,International (non-UK),No,4.8,4.1,4.9
+Engineering (H100),2025,102652,International (non-UK),No,4.8,4.1,4.9
+Engineering (H100),2025,102653,International (non-UK),No,4.8,4.1,4.9
+Engineering (H100),2025,102654,International (non-UK),No,4.8,4.1,4.5
+Engineering (H100),2025,102655,International (non-UK),No,4.8,4.0,5.7
+Engineering (H100),2025,102656,International (non-UK),No,4.8,4.0,5.0
+Engineering (H100),2025,102657,International (non-UK),No,4.8,4.0,4.6
+Engineering (H100),2025,102658,International (non-UK),No,4.8,3.8,5.3
+Engineering (H100),2025,102659,International (non-UK),No,4.8,3.8,5.3
+Engineering (H100),2025,102660,International (non-UK),No,4.8,3.8,4.1
+Engineering (H100),2025,102661,International (non-UK),No,4.8,3.8,4.1
+Engineering (H100),2025,102662,International (non-UK),No,4.8,3.8,3.3
+Engineering (H100),2025,102663,International (non-UK),No,4.8,3.4,6.0
+Engineering (H100),2025,102664,International (non-UK),No,4.8,3.4,4.9
+Engineering (H100),2025,102665,International (non-UK),No,4.8,3.4,4.1
+Engineering (H100),2025,102666,International (non-UK),No,4.8,3.4,2.8
+Engineering (H100),2025,102667,International (non-UK),No,4.8,3.2,5.4
+Engineering (H100),2025,102668,International (non-UK),No,4.8,3.1,6.4
+Engineering (H100),2025,102669,International (non-UK),No,4.8,3.1,4.9
+Engineering (H100),2025,102670,International (non-UK),No,4.8,3.1,4.5
+Engineering (H100),2025,102671,International (non-UK),No,4.8,3.1,4.1
+Engineering (H100),2025,102672,International (non-UK),No,4.8,2.8,5.7
+Engineering (H100),2025,102673,International (non-UK),No,4.8,2.7,3.7
+Engineering (H100),2025,102674,International (non-UK),No,4.8,2.2,5.3
+Engineering (H100),2025,102675,International (non-UK),No,4.8,2.2,4.5
+Engineering (H100),2025,102676,International (non-UK),No,4.8,2.2,4.1
+Engineering (H100),2025,102677,International (non-UK),No,4.8,1.8,4.1
+Engineering (H100),2025,102678,International (non-UK),No,4.7,7.5,4.8
+Engineering (H100),2025,102679,International (non-UK),No,4.7,7.5,4.0
+Engineering (H100),2025,102680,International (non-UK),No,4.7,6.6,5.9
+Engineering (H100),2025,102681,International (non-UK),No,4.7,6.6,5.5
+Engineering (H100),2025,102682,International (non-UK),No,4.7,6.6,4.8
+Engineering (H100),2025,102683,International (non-UK),No,4.7,6.6,4.0
+Engineering (H100),2025,102684,International (non-UK),No,4.7,6.1,7.0
+Engineering (H100),2025,102685,International (non-UK),No,4.7,6.1,6.3
+Engineering (H100),2025,102686,International (non-UK),No,4.7,6.1,5.9
+Engineering (H100),2025,102687,International (non-UK),No,4.7,6.1,4.4
+Engineering (H100),2025,102688,International (non-UK),No,4.7,5.3,5.5
+Engineering (H100),2025,102689,International (non-UK),No,4.7,4.6,5.5
+Engineering (H100),2025,102690,International (non-UK),No,4.7,4.6,4.4
+Engineering (H100),2025,102691,International (non-UK),No,4.7,4.6,3.1
+Engineering (H100),2025,102692,International (non-UK),No,4.7,4.2,5.2
+Engineering (H100),2025,102693,International (non-UK),No,4.7,3.8,6.3
+Engineering (H100),2025,102694,International (non-UK),No,4.7,3.8,5.2
+Engineering (H100),2025,102695,International (non-UK),No,4.7,3.8,4.8
+Engineering (H100),2025,102696,International (non-UK),No,4.7,3.8,4.4
+Engineering (H100),2025,102697,International (non-UK),No,4.7,3.8,4.0
+Engineering (H100),2025,102698,International (non-UK),No,4.7,3.8,4.0
+Engineering (H100),2025,102699,International (non-UK),No,4.7,3.8,3.6
+Engineering (H100),2025,102700,International (non-UK),No,4.7,3.8,3.6
+Engineering (H100),2025,102701,International (non-UK),No,4.7,3.4,4.8
+Engineering (H100),2025,102702,International (non-UK),No,4.7,3.4,4.8
+Engineering (H100),2025,102703,International (non-UK),No,4.7,3.4,4.4
+Engineering (H100),2025,102704,International (non-UK),No,4.7,2.6,6.3
+Engineering (H100),2025,102705,International (non-UK),No,4.7,2.1,3.1
+Engineering (H100),2025,102706,International (non-UK),No,4.7,1.0,3.1
+Engineering (H100),2025,102707,International (non-UK),No,4.5,6.8,7.2
+Engineering (H100),2025,102708,International (non-UK),No,4.5,6.8,5.3
+Engineering (H100),2025,102709,International (non-UK),No,4.5,6.8,4.5
+Engineering (H100),2025,102710,International (non-UK),No,4.5,6.0,5.4
+Engineering (H100),2025,102711,International (non-UK),No,4.5,5.9,6.4
+Engineering (H100),2025,102712,International (non-UK),No,4.5,5.9,6.4
+Engineering (H100),2025,102713,International (non-UK),No,4.5,5.9,5.3
+Engineering (H100),2025,102714,International (non-UK),No,4.5,5.9,4.9
+Engineering (H100),2025,102715,International (non-UK),No,4.5,5.6,5.3
+Engineering (H100),2025,102716,International (non-UK),No,4.5,5.6,4.1
+Engineering (H100),2025,102717,International (non-UK),No,4.5,5.6,3.7
+Engineering (H100),2025,102718,International (non-UK),No,4.5,5.6,3.3
+Engineering (H100),2025,102719,International (non-UK),No,4.5,5.2,7.6
+Engineering (H100),2025,102720,International (non-UK),No,4.5,5.2,6.1
+Engineering (H100),2025,102721,International (non-UK),No,4.5,5.2,5.4
+Engineering (H100),2025,102722,International (non-UK),No,4.5,5.2,5.3
+Engineering (H100),2025,102723,International (non-UK),No,4.5,5.2,5.3
+Engineering (H100),2025,102724,International (non-UK),No,4.5,5.2,4.5
+Engineering (H100),2025,102725,International (non-UK),No,4.5,5.2,4.5
+Engineering (H100),2025,102726,International (non-UK),No,4.5,5.2,4.5
+Engineering (H100),2025,102727,International (non-UK),No,4.5,5.2,4.5
+Engineering (H100),2025,102728,International (non-UK),No,4.5,5.2,4.5
+Engineering (H100),2025,102729,International (non-UK),No,4.5,5.2,4.5
+Engineering (H100),2025,102730,International (non-UK),No,4.5,5.2,4.5
+Engineering (H100),2025,102731,International (non-UK),No,4.5,5.2,3.7
+Engineering (H100),2025,102732,International (non-UK),No,4.5,5.2,3.7
+Engineering (H100),2025,102733,International (non-UK),No,4.5,5.2,3.7
+Engineering (H100),2025,102734,International (non-UK),No,4.5,5.2,3.7
+Engineering (H100),2025,102735,International (non-UK),No,4.5,4.9,6.0
+Engineering (H100),2025,102736,International (non-UK),No,4.5,4.9,5.6
+Engineering (H100),2025,102737,International (non-UK),No,4.5,4.9,5.3
+Engineering (H100),2025,102738,International (non-UK),No,4.5,4.9,4.9
+Engineering (H100),2025,102739,International (non-UK),No,4.5,4.9,4.5
+Engineering (H100),2025,102740,International (non-UK),No,4.5,4.9,3.3
+Engineering (H100),2025,102741,International (non-UK),No,4.5,4.8,5.0
+Engineering (H100),2025,102742,International (non-UK),No,4.5,4.8,4.1
+Engineering (H100),2025,102743,International (non-UK),No,4.5,4.5,5.6
+Engineering (H100),2025,102744,International (non-UK),No,4.5,4.5,5.6
+Engineering (H100),2025,102745,International (non-UK),No,4.5,4.5,5.3
+Engineering (H100),2025,102746,International (non-UK),No,4.5,4.5,5.3
+Engineering (H100),2025,102747,International (non-UK),No,4.5,4.5,5.3
+Engineering (H100),2025,102748,International (non-UK),No,4.5,4.5,4.9
+Engineering (H100),2025,102749,International (non-UK),No,4.5,4.5,4.9
+Engineering (H100),2025,102750,International (non-UK),No,4.5,4.5,4.5
+Engineering (H100),2025,102751,International (non-UK),No,4.5,4.5,3.7
+Engineering (H100),2025,102752,International (non-UK),No,4.5,4.5,3.3
+Engineering (H100),2025,102753,International (non-UK),No,4.5,4.4,4.6
+Engineering (H100),2025,102754,International (non-UK),No,4.5,4.4,4.1
+Engineering (H100),2025,102755,International (non-UK),No,4.5,4.4,4.1
+Engineering (H100),2025,102756,International (non-UK),No,4.5,4.4,4.1
+Engineering (H100),2025,102757,International (non-UK),No,4.5,4.4,3.7
+Engineering (H100),2025,102758,International (non-UK),No,4.5,4.4,3.1
+Engineering (H100),2025,102759,International (non-UK),No,4.5,4.1,4.9
+Engineering (H100),2025,102760,International (non-UK),No,4.5,4.1,4.9
+Engineering (H100),2025,102761,International (non-UK),No,4.5,4.1,4.5
+Engineering (H100),2025,102762,International (non-UK),No,4.5,4.1,2.3
+Engineering (H100),2025,102763,International (non-UK),No,4.5,4.0,4.1
+Engineering (H100),2025,102764,International (non-UK),No,4.5,4.0,4.1
+Engineering (H100),2025,102765,International (non-UK),No,4.5,3.8,5.6
+Engineering (H100),2025,102766,International (non-UK),No,4.5,3.8,4.1
+Engineering (H100),2025,102767,International (non-UK),No,4.5,3.8,4.1
+Engineering (H100),2025,102768,International (non-UK),No,4.5,3.6,3.1
+Engineering (H100),2025,102769,International (non-UK),No,4.5,3.6,2.5
+Engineering (H100),2025,102770,International (non-UK),No,4.5,3.4,6.0
+Engineering (H100),2025,102771,International (non-UK),No,4.5,3.4,4.9
+Engineering (H100),2025,102772,International (non-UK),No,4.5,3.4,3.3
+Engineering (H100),2025,102773,International (non-UK),No,4.5,3.4,2.8
+Engineering (H100),2025,102774,International (non-UK),No,4.5,3.2,6.1
+Engineering (H100),2025,102775,International (non-UK),No,4.5,3.2,5.0
+Engineering (H100),2025,102776,International (non-UK),No,4.5,3.2,4.6
+Engineering (H100),2025,102777,International (non-UK),No,4.5,3.2,4.1
+Engineering (H100),2025,102778,International (non-UK),No,4.5,3.1,5.3
+Engineering (H100),2025,102779,International (non-UK),No,4.5,2.8,4.1
+Engineering (H100),2025,102780,International (non-UK),No,4.5,2.7,4.5
+Engineering (H100),2025,102781,International (non-UK),No,4.5,2.7,1.2
+Engineering (H100),2025,102782,International (non-UK),No,4.5,2.2,5.6
+Engineering (H100),2025,102783,International (non-UK),No,4.5,1.2,4.1
+Engineering (H100),2025,102784,International (non-UK),No,4.3,6.1,5.5
+Engineering (H100),2025,102785,International (non-UK),No,4.3,5.7,4.8
+Engineering (H100),2025,102786,International (non-UK),No,4.3,5.3,6.3
+Engineering (H100),2025,102787,International (non-UK),No,4.3,5.3,5.2
+Engineering (H100),2025,102788,International (non-UK),No,4.3,4.9,4.4
+Engineering (H100),2025,102789,International (non-UK),No,4.3,4.6,4.0
+Engineering (H100),2025,102790,International (non-UK),No,4.3,4.6,4.0
+Engineering (H100),2025,102791,International (non-UK),No,4.3,4.6,4.0
+Engineering (H100),2025,102792,International (non-UK),No,4.3,4.2,5.2
+Engineering (H100),2025,102793,International (non-UK),No,4.3,4.2,3.6
+Engineering (H100),2025,102794,International (non-UK),No,4.3,3.8,4.8
+Engineering (H100),2025,102795,International (non-UK),No,4.3,3.8,4.8
+Engineering (H100),2025,102796,International (non-UK),No,4.3,3.8,4.4
+Engineering (H100),2025,102797,International (non-UK),No,4.3,3.4,5.2
+Engineering (H100),2025,102798,International (non-UK),No,4.3,3.4,4.8
+Engineering (H100),2025,102799,International (non-UK),No,4.3,3.4,3.1
+Engineering (H100),2025,102800,International (non-UK),No,4.3,2.6,6.3
+Engineering (H100),2025,102801,International (non-UK),No,4.3,2.1,5.2
+Engineering (H100),2025,102802,International (non-UK),No,4.2,6.8,4.5
+Engineering (H100),2025,102803,International (non-UK),No,4.2,6.0,5.0
+Engineering (H100),2025,102804,International (non-UK),No,4.2,5.9,3.7
+Engineering (H100),2025,102805,International (non-UK),No,4.2,5.6,5.3
+Engineering (H100),2025,102806,International (non-UK),No,4.2,5.6,5.3
+Engineering (H100),2025,102807,International (non-UK),No,4.2,5.6,4.9
+Engineering (H100),2025,102808,International (non-UK),No,4.2,5.6,4.5
+Engineering (H100),2025,102809,International (non-UK),No,4.2,5.6,4.5
+Engineering (H100),2025,102810,International (non-UK),No,4.2,5.6,4.5
+Engineering (H100),2025,102811,International (non-UK),No,4.2,5.6,3.7
+Engineering (H100),2025,102812,International (non-UK),No,4.2,5.6,3.3
+Engineering (H100),2025,102813,International (non-UK),No,4.2,5.2,4.6
+Engineering (H100),2025,102814,International (non-UK),No,4.2,5.2,4.1
+Engineering (H100),2025,102815,International (non-UK),No,4.2,5.2,3.7
+Engineering (H100),2025,102816,International (non-UK),No,4.2,5.2,3.7
+Engineering (H100),2025,102817,International (non-UK),No,4.2,4.9,6.0
+Engineering (H100),2025,102818,International (non-UK),No,4.2,4.9,6.0
+Engineering (H100),2025,102819,International (non-UK),No,4.2,4.9,5.6
+Engineering (H100),2025,102820,International (non-UK),No,4.2,4.9,5.3
+Engineering (H100),2025,102821,International (non-UK),No,4.2,4.9,4.9
+Engineering (H100),2025,102822,International (non-UK),No,4.2,4.9,4.9
+Engineering (H100),2025,102823,International (non-UK),No,4.2,4.9,4.9
+Engineering (H100),2025,102824,International (non-UK),No,4.2,4.8,5.0
+Engineering (H100),2025,102825,International (non-UK),No,4.2,4.5,5.3
+Engineering (H100),2025,102826,International (non-UK),No,4.2,4.5,4.9
+Engineering (H100),2025,102827,International (non-UK),No,4.2,4.5,4.1
+Engineering (H100),2025,102828,International (non-UK),No,4.2,4.5,3.3
+Engineering (H100),2025,102829,International (non-UK),No,4.2,4.5,3.3
+Engineering (H100),2025,102830,International (non-UK),No,4.2,4.4,6.1
+Engineering (H100),2025,102831,International (non-UK),No,4.2,4.4,5.4
+Engineering (H100),2025,102832,International (non-UK),No,4.2,4.4,3.1
+Engineering (H100),2025,102833,International (non-UK),No,4.2,4.1,5.6
+Engineering (H100),2025,102834,International (non-UK),No,4.2,4.1,4.5
+Engineering (H100),2025,102835,International (non-UK),No,4.2,4.1,3.7
+Engineering (H100),2025,102836,International (non-UK),No,4.2,4.1,3.7
+Engineering (H100),2025,102837,International (non-UK),No,4.2,4.1,3.7
+Engineering (H100),2025,102838,International (non-UK),No,4.2,4.1,3.3
+Engineering (H100),2025,102839,International (non-UK),No,4.2,4.0,5.7
+Engineering (H100),2025,102840,International (non-UK),No,4.2,4.0,4.1
+Engineering (H100),2025,102841,International (non-UK),No,4.2,4.0,3.7
+Engineering (H100),2025,102842,International (non-UK),No,4.2,4.0,2.5
+Engineering (H100),2025,102843,International (non-UK),No,4.2,4.0,2.5
+Engineering (H100),2025,102844,International (non-UK),No,4.2,3.8,5.6
+Engineering (H100),2025,102845,International (non-UK),No,4.2,3.8,5.6
+Engineering (H100),2025,102846,International (non-UK),No,4.2,3.8,4.5
+Engineering (H100),2025,102847,International (non-UK),No,4.2,3.8,4.1
+Engineering (H100),2025,102848,International (non-UK),No,4.2,3.8,4.1
+Engineering (H100),2025,102849,International (non-UK),No,4.2,3.8,2.8
+Engineering (H100),2025,102850,International (non-UK),No,4.2,3.8,2.8
+Engineering (H100),2025,102851,International (non-UK),No,4.2,3.6,5.0
+Engineering (H100),2025,102852,International (non-UK),No,4.2,3.6,4.6
+Engineering (H100),2025,102853,International (non-UK),No,4.2,3.4,5.3
+Engineering (H100),2025,102854,International (non-UK),No,4.2,3.4,4.5
+Engineering (H100),2025,102855,International (non-UK),No,4.2,3.4,4.1
+Engineering (H100),2025,102856,International (non-UK),No,4.2,3.4,3.7
+Engineering (H100),2025,102857,International (non-UK),No,4.2,3.4,2.8
+Engineering (H100),2025,102858,International (non-UK),No,4.2,3.2,4.6
+Engineering (H100),2025,102859,International (non-UK),No,4.2,3.2,4.1
+Engineering (H100),2025,102860,International (non-UK),No,4.2,2.8,5.0
+Engineering (H100),2025,102861,International (non-UK),No,4.2,2.8,4.6
+Engineering (H100),2025,102862,International (non-UK),No,4.2,2.8,4.1
+Engineering (H100),2025,102863,International (non-UK),No,4.2,2.7,4.9
+Engineering (H100),2025,102864,International (non-UK),No,4.2,2.7,4.1
+Engineering (H100),2025,102865,International (non-UK),No,4.2,2.7,4.1
+Engineering (H100),2025,102866,International (non-UK),No,4.2,2.2,4.1
+Engineering (H100),2025,102867,International (non-UK),No,4.2,1.8,1.2
+Engineering (H100),2025,102868,International (non-UK),No,4.2,1.2,5.7
+Engineering (H100),2025,102869,International (non-UK),No,4.0,5.9,5.6
+Engineering (H100),2025,102870,International (non-UK),No,4.0,5.9,4.1
+Engineering (H100),2025,102871,International (non-UK),No,4.0,5.6,5.6
+Engineering (H100),2025,102872,International (non-UK),No,4.0,5.6,4.9
+Engineering (H100),2025,102873,International (non-UK),No,4.0,5.6,4.9
+Engineering (H100),2025,102874,International (non-UK),No,4.0,5.2,6.0
+Engineering (H100),2025,102875,International (non-UK),No,4.0,4.9,8.0
+Engineering (H100),2025,102876,International (non-UK),No,4.0,4.9,5.6
+Engineering (H100),2025,102877,International (non-UK),No,4.0,4.9,4.9
+Engineering (H100),2025,102878,International (non-UK),No,4.0,4.9,4.1
+Engineering (H100),2025,102879,International (non-UK),No,4.0,4.9,4.0
+Engineering (H100),2025,102880,International (non-UK),No,4.0,4.9,3.7
+Engineering (H100),2025,102881,International (non-UK),No,4.0,4.9,3.7
+Engineering (H100),2025,102882,International (non-UK),No,4.0,4.9,3.3
+Engineering (H100),2025,102883,International (non-UK),No,4.0,4.9,2.6
+Engineering (H100),2025,102884,International (non-UK),No,4.0,4.6,5.5
+Engineering (H100),2025,102885,International (non-UK),No,4.0,4.6,5.2
+Engineering (H100),2025,102886,International (non-UK),No,4.0,4.6,4.0
+Engineering (H100),2025,102887,International (non-UK),No,4.0,4.5,4.9
+Engineering (H100),2025,102888,International (non-UK),No,4.0,4.5,4.5
+Engineering (H100),2025,102889,International (non-UK),No,4.0,4.5,4.5
+Engineering (H100),2025,102890,International (non-UK),No,4.0,4.5,4.5
+Engineering (H100),2025,102891,International (non-UK),No,4.0,4.5,4.5
+Engineering (H100),2025,102892,International (non-UK),No,4.0,4.5,4.5
+Engineering (H100),2025,102893,International (non-UK),No,4.0,4.5,4.1
+Engineering (H100),2025,102894,International (non-UK),No,4.0,4.5,4.1
+Engineering (H100),2025,102895,International (non-UK),No,4.0,4.5,2.8
+Engineering (H100),2025,102896,International (non-UK),No,4.0,4.2,6.6
+Engineering (H100),2025,102897,International (non-UK),No,4.0,4.2,4.4
+Engineering (H100),2025,102898,International (non-UK),No,4.0,4.1,4.5
+Engineering (H100),2025,102899,International (non-UK),No,4.0,4.1,3.7
+Engineering (H100),2025,102900,International (non-UK),No,4.0,4.1,3.7
+Engineering (H100),2025,102901,International (non-UK),No,4.0,4.1,3.7
+Engineering (H100),2025,102902,International (non-UK),No,4.0,4.1,2.8
+Engineering (H100),2025,102903,International (non-UK),No,4.0,3.8,5.6
+Engineering (H100),2025,102904,International (non-UK),No,4.0,3.8,4.9
+Engineering (H100),2025,102905,International (non-UK),No,4.0,3.8,4.1
+Engineering (H100),2025,102906,International (non-UK),No,4.0,3.8,3.3
+Engineering (H100),2025,102907,International (non-UK),No,4.0,3.8,2.8
+Engineering (H100),2025,102908,International (non-UK),No,4.0,3.4,4.5
+Engineering (H100),2025,102909,International (non-UK),No,4.0,3.4,4.4
+Engineering (H100),2025,102910,International (non-UK),No,4.0,3.4,3.7
+Engineering (H100),2025,102911,International (non-UK),No,4.0,3.4,2.3
+Engineering (H100),2025,102912,International (non-UK),No,4.0,3.4,2.3
+Engineering (H100),2025,102913,International (non-UK),No,4.0,3.4,2.3
+Engineering (H100),2025,102914,International (non-UK),No,4.0,3.1,4.9
+Engineering (H100),2025,102915,International (non-UK),No,4.0,2.7,4.1
+Engineering (H100),2025,102916,International (non-UK),No,4.0,2.2,3.7
+Engineering (H100),2025,102917,International (non-UK),No,4.0,2.2,2.8
+Engineering (H100),2025,102918,International (non-UK),No,4.0,1.8,1.2
+Engineering (H100),2025,102919,International (non-UK),No,4.0,1.1,3.1
+Engineering (H100),2025,102920,International (non-UK),No,4.0,1.1,1.2
+Engineering (H100),2025,102921,International (non-UK),No,3.9,6.3,4.1
+Engineering (H100),2025,102922,International (non-UK),No,3.9,5.2,3.7
+Engineering (H100),2025,102923,International (non-UK),No,3.9,4.8,6.1
+Engineering (H100),2025,102924,International (non-UK),No,3.9,4.8,5.4
+Engineering (H100),2025,102925,International (non-UK),No,3.9,4.8,3.1
+Engineering (H100),2025,102926,International (non-UK),No,3.9,4.4,1.1
+Engineering (H100),2025,102927,International (non-UK),No,3.9,4.0,5.4
+Engineering (H100),2025,102928,International (non-UK),No,3.9,4.0,4.1
+Engineering (H100),2025,102929,International (non-UK),No,3.9,4.0,3.7
+Engineering (H100),2025,102930,International (non-UK),No,3.9,4.0,3.1
+Engineering (H100),2025,102931,International (non-UK),No,3.9,3.6,3.7
+Engineering (H100),2025,102932,International (non-UK),No,3.9,2.8,4.1
+Engineering (H100),2025,102933,International (non-UK),No,3.9,2.8,3.1
+Engineering (H100),2025,102934,International (non-UK),No,3.9,2.3,6.5
+Engineering (H100),2025,102935,International (non-UK),No,3.9,1.8,5.0
+Engineering (H100),2025,102936,International (non-UK),No,3.9,1.8,4.1
+Engineering (H100),2025,102937,International (non-UK),No,3.7,6.3,4.9
+Engineering (H100),2025,102938,International (non-UK),No,3.7,6.3,4.5
+Engineering (H100),2025,102939,International (non-UK),No,3.7,5.9,5.3
+Engineering (H100),2025,102940,International (non-UK),No,3.7,5.6,6.0
+Engineering (H100),2025,102941,International (non-UK),No,3.7,5.6,4.5
+Engineering (H100),2025,102942,International (non-UK),No,3.7,5.6,4.5
+Engineering (H100),2025,102943,International (non-UK),No,3.7,5.2,5.3
+Engineering (H100),2025,102944,International (non-UK),No,3.7,5.2,4.5
+Engineering (H100),2025,102945,International (non-UK),No,3.7,5.2,4.1
+Engineering (H100),2025,102946,International (non-UK),No,3.7,5.2,3.7
+Engineering (H100),2025,102947,International (non-UK),No,3.7,4.9,5.3
+Engineering (H100),2025,102948,International (non-UK),No,3.7,4.9,4.9
+Engineering (H100),2025,102949,International (non-UK),No,3.7,4.9,4.5
+Engineering (H100),2025,102950,International (non-UK),No,3.7,4.9,4.5
+Engineering (H100),2025,102951,International (non-UK),No,3.7,4.9,4.5
+Engineering (H100),2025,102952,International (non-UK),No,3.7,4.9,4.1
+Engineering (H100),2025,102953,International (non-UK),No,3.7,4.9,3.3
+Engineering (H100),2025,102954,International (non-UK),No,3.7,4.5,4.1
+Engineering (H100),2025,102955,International (non-UK),No,3.7,4.1,4.9
+Engineering (H100),2025,102956,International (non-UK),No,3.7,4.1,2.8
+Engineering (H100),2025,102957,International (non-UK),No,3.7,4.1,2.3
+Engineering (H100),2025,102958,International (non-UK),No,3.7,3.8,5.6
+Engineering (H100),2025,102959,International (non-UK),No,3.7,3.8,5.3
+Engineering (H100),2025,102960,International (non-UK),No,3.7,3.8,3.3
+Engineering (H100),2025,102961,International (non-UK),No,3.7,3.8,3.3
+Engineering (H100),2025,102962,International (non-UK),No,3.7,3.4,5.3
+Engineering (H100),2025,102963,International (non-UK),No,3.7,3.4,4.5
+Engineering (H100),2025,102964,International (non-UK),No,3.7,3.4,3.7
+Engineering (H100),2025,102965,International (non-UK),No,3.7,3.1,4.9
+Engineering (H100),2025,102966,International (non-UK),No,3.7,3.1,4.5
+Engineering (H100),2025,102967,International (non-UK),No,3.7,2.7,3.7
+Engineering (H100),2025,102968,International (non-UK),No,3.7,2.7,2.8
+Engineering (H100),2025,102969,International (non-UK),No,3.7,2.2,4.5
+Engineering (H100),2025,102970,International (non-UK),No,3.7,2.2,3.3
+Engineering (H100),2025,102971,International (non-UK),No,3.6,6.0,3.1
+Engineering (H100),2025,102972,International (non-UK),No,3.6,5.6,5.4
+Engineering (H100),2025,102973,International (non-UK),No,3.6,5.6,4.6
+Engineering (H100),2025,102974,International (non-UK),No,3.6,5.6,3.1
+Engineering (H100),2025,102975,International (non-UK),No,3.6,5.3,5.9
+Engineering (H100),2025,102976,International (non-UK),No,3.6,5.3,5.5
+Engineering (H100),2025,102977,International (non-UK),No,3.6,5.2,5.0
+Engineering (H100),2025,102978,International (non-UK),No,3.6,4.8,6.1
+Engineering (H100),2025,102979,International (non-UK),No,3.6,4.4,5.4
+Engineering (H100),2025,102980,International (non-UK),No,3.6,4.4,5.0
+Engineering (H100),2025,102981,International (non-UK),No,3.6,4.4,2.5
+Engineering (H100),2025,102982,International (non-UK),No,3.6,4.4,2.5
+Engineering (H100),2025,102983,International (non-UK),No,3.6,4.4,1.7
+Engineering (H100),2025,102984,International (non-UK),No,3.6,4.4,1.1
+Engineering (H100),2025,102985,International (non-UK),No,3.6,4.0,3.7
+Engineering (H100),2025,102986,International (non-UK),No,3.6,4.0,3.1
+Engineering (H100),2025,102987,International (non-UK),No,3.6,3.8,4.8
+Engineering (H100),2025,102988,International (non-UK),No,3.6,3.8,4.4
+Engineering (H100),2025,102989,International (non-UK),No,3.6,3.8,3.1
+Engineering (H100),2025,102990,International (non-UK),No,3.6,3.6,5.4
+Engineering (H100),2025,102991,International (non-UK),No,3.6,3.6,5.0
+Engineering (H100),2025,102992,International (non-UK),No,3.6,3.0,4.8
+Engineering (H100),2025,102993,International (non-UK),No,3.6,3.0,2.0
+Engineering (H100),2025,102994,International (non-UK),No,3.6,2.3,4.1
+Engineering (H100),2025,102995,International (non-UK),No,3.6,2.3,3.7
+Engineering (H100),2025,102996,International (non-UK),No,3.6,1.8,5.0
+Engineering (H100),2025,102997,International (non-UK),No,3.6,1.8,4.1
+Engineering (H100),2025,102998,International (non-UK),No,3.6,1.7,2.6
+Engineering (H100),2025,102999,International (non-UK),No,3.6,1.2,2.5
+Engineering (H100),2025,103000,International (non-UK),No,3.6,1.1,4.4
+Engineering (H100),2025,103001,International (non-UK),No,3.6,1.1,1.1
+Engineering (H100),2025,103002,International (non-UK),No,3.4,5.9,5.3
+Engineering (H100),2025,103003,International (non-UK),No,3.4,5.9,2.8
+Engineering (H100),2025,103004,International (non-UK),No,3.4,5.6,3.7
+Engineering (H100),2025,103005,International (non-UK),No,3.4,5.6,2.8
+Engineering (H100),2025,103006,International (non-UK),No,3.4,5.2,1.8
+Engineering (H100),2025,103007,International (non-UK),No,3.4,4.9,4.5
+Engineering (H100),2025,103008,International (non-UK),No,3.4,4.5,3.3
+Engineering (H100),2025,103009,International (non-UK),No,3.4,4.1,2.8
+Engineering (H100),2025,103010,International (non-UK),No,3.4,4.1,2.3
+Engineering (H100),2025,103011,International (non-UK),No,3.4,3.8,4.1
+Engineering (H100),2025,103012,International (non-UK),No,3.4,3.8,3.7
+Engineering (H100),2025,103013,International (non-UK),No,3.4,3.8,3.3
+Engineering (H100),2025,103014,International (non-UK),No,3.4,3.4,4.9
+Engineering (H100),2025,103015,International (non-UK),No,3.4,3.4,2.8
+Engineering (H100),2025,103016,International (non-UK),No,3.4,3.4,2.3
+Engineering (H100),2025,103017,International (non-UK),No,3.4,3.1,7.6
+Engineering (H100),2025,103018,International (non-UK),No,3.4,3.1,5.6
+Engineering (H100),2025,103019,International (non-UK),No,3.4,3.1,5.3
+Engineering (H100),2025,103020,International (non-UK),No,3.4,3.1,3.3
+Engineering (H100),2025,103021,International (non-UK),No,3.4,2.7,4.5
+Engineering (H100),2025,103022,International (non-UK),No,3.4,2.7,2.3
+Engineering (H100),2025,103023,International (non-UK),No,3.4,2.7,2.3
+Engineering (H100),2025,103024,International (non-UK),No,3.4,2.7,1.8
+Engineering (H100),2025,103025,International (non-UK),No,3.4,2.7,1.2
+Engineering (H100),2025,103026,International (non-UK),No,3.4,2.2,4.9
+Engineering (H100),2025,103027,International (non-UK),No,3.4,2.2,4.5
+Engineering (H100),2025,103028,International (non-UK),No,3.4,2.2,2.3
+Engineering (H100),2025,103029,International (non-UK),No,3.4,1.8,4.1
+Engineering (H100),2025,103030,International (non-UK),No,3.4,1.0,3.7
+Engineering (H100),2025,103031,International (non-UK),No,3.3,6.0,4.6
+Engineering (H100),2025,103032,International (non-UK),No,3.3,4.4,4.6
+Engineering (H100),2025,103033,International (non-UK),No,3.3,4.4,2.5
+Engineering (H100),2025,103034,International (non-UK),No,3.3,4.4,2.5
+Engineering (H100),2025,103035,International (non-UK),No,3.3,4.0,1.7
+Engineering (H100),2025,103036,International (non-UK),No,3.3,4.0,1.1
+Engineering (H100),2025,103037,International (non-UK),No,3.3,3.6,4.1
+Engineering (H100),2025,103038,International (non-UK),No,3.3,3.6,3.1
+Engineering (H100),2025,103039,International (non-UK),No,3.3,3.2,5.4
+Engineering (H100),2025,103040,International (non-UK),No,3.3,2.8,4.6
+Engineering (H100),2025,103041,International (non-UK),No,3.3,2.8,3.1
+Engineering (H100),2025,103042,International (non-UK),No,3.3,2.8,2.5
+Engineering (H100),2025,103043,International (non-UK),No,3.3,2.8,1.7
+Engineering (H100),2025,103044,International (non-UK),No,3.3,2.3,5.0
+Engineering (H100),2025,103045,International (non-UK),No,3.3,2.3,4.1
+Engineering (H100),2025,103046,International (non-UK),No,3.3,2.3,1.1
+Engineering (H100),2025,103047,International (non-UK),No,3.3,1.8,5.0
+Engineering (H100),2025,103048,International (non-UK),No,3.2,4.9,5.2
+Engineering (H100),2025,103049,International (non-UK),No,3.2,4.9,4.0
+Engineering (H100),2025,103050,International (non-UK),No,3.2,4.2,4.8
+Engineering (H100),2025,103051,International (non-UK),No,3.2,4.2,4.4
+Engineering (H100),2025,103053,International (non-UK),No,3.2,2.1,2.6
+Engineering (H100),2025,103054,International (non-UK),No,3.1,6.3,4.9
+Engineering (H100),2025,103055,International (non-UK),No,3.1,5.2,3.7
+Engineering (H100),2025,103056,International (non-UK),No,3.1,4.9,5.6
+Engineering (H100),2025,103057,International (non-UK),No,3.1,4.5,4.5
+Engineering (H100),2025,103058,International (non-UK),No,3.1,4.5,4.1
+Engineering (H100),2025,103059,International (non-UK),No,3.1,4.1,5.3
+Engineering (H100),2025,103060,International (non-UK),No,3.1,3.8,3.7
+Engineering (H100),2025,103061,International (non-UK),No,3.1,3.8,2.8
+Engineering (H100),2025,103062,International (non-UK),No,3.1,3.8,2.3
+Engineering (H100),2025,103063,International (non-UK),No,3.1,3.4,4.1
+Engineering (H100),2025,103064,International (non-UK),No,3.1,3.4,3.7
+Engineering (H100),2025,103065,International (non-UK),No,3.1,3.4,3.3
+Engineering (H100),2025,103066,International (non-UK),No,3.1,2.7,3.3
+Engineering (H100),2025,103067,International (non-UK),No,3.1,2.7,2.3
+Engineering (H100),2025,103068,International (non-UK),No,3.1,2.7,2.3
+Engineering (H100),2025,103069,International (non-UK),No,3.1,2.7,1.0
+Engineering (H100),2025,103070,International (non-UK),No,3.1,1.8,3.7
+Engineering (H100),2025,103071,International (non-UK),No,3.1,1.3,1.8
+Engineering (H100),2025,103072,International (non-UK),No,3.1,1.0,4.9
+Engineering (H100),2025,103073,International (non-UK),No,3.0,6.3,5.0
+Engineering (H100),2025,103074,International (non-UK),No,3.0,5.2,3.7
+Engineering (H100),2025,103075,International (non-UK),No,3.0,4.8,3.1
+Engineering (H100),2025,103076,International (non-UK),No,3.0,4.8,2.5
+Engineering (H100),2025,103077,International (non-UK),No,3.0,4.0,3.7
+Engineering (H100),2025,103078,International (non-UK),No,3.0,3.6,4.1
+Engineering (H100),2025,103079,International (non-UK),No,3.0,3.6,3.7
+Engineering (H100),2025,103080,International (non-UK),No,3.0,3.6,3.7
+Engineering (H100),2025,103081,International (non-UK),No,3.0,3.6,3.7
+Engineering (H100),2025,103082,International (non-UK),No,3.0,3.2,3.7
+Engineering (H100),2025,103083,International (non-UK),No,3.0,3.2,3.1
+Engineering (H100),2025,103084,International (non-UK),No,3.0,3.2,2.5
+Engineering (H100),2025,103085,International (non-UK),No,3.0,2.8,3.1
+Engineering (H100),2025,103086,International (non-UK),No,3.0,2.8,1.7
+Engineering (H100),2025,103087,International (non-UK),No,3.0,2.8,1.1
+Engineering (H100),2025,103088,International (non-UK),No,3.0,1.8,2.5
+Engineering (H100),2025,103089,International (non-UK),No,3.0,1.0,4.6
+Engineering (H100),2025,103090,International (non-UK),No,2.8,5.2,1.8
+Engineering (H100),2025,103091,International (non-UK),No,2.8,4.6,3.6
+Engineering (H100),2025,103092,International (non-UK),No,2.8,4.5,1.0
+Engineering (H100),2025,103093,International (non-UK),No,2.8,4.2,3.6
+Engineering (H100),2025,103094,International (non-UK),No,2.8,3.8,4.5
+Engineering (H100),2025,103095,International (non-UK),No,2.8,3.8,4.1
+Engineering (H100),2025,103096,International (non-UK),No,2.8,3.8,4.1
+Engineering (H100),2025,103097,International (non-UK),No,2.8,3.8,4.1
+Engineering (H100),2025,103098,International (non-UK),No,2.8,3.8,2.8
+Engineering (H100),2025,103099,International (non-UK),No,2.8,3.4,4.1
+Engineering (H100),2025,103100,International (non-UK),No,2.8,3.1,4.1
+Engineering (H100),2025,103101,International (non-UK),No,2.8,3.1,1.2
+Engineering (H100),2025,103102,International (non-UK),No,2.8,2.7,4.1
+Engineering (H100),2025,103103,International (non-UK),No,2.8,2.7,1.2
+Engineering (H100),2025,103104,International (non-UK),No,2.8,2.2,3.3
+Engineering (H100),2025,103105,International (non-UK),No,2.8,2.2,1.8
+Engineering (H100),2025,103106,International (non-UK),No,2.8,2.1,2.6
+Engineering (H100),2025,103107,International (non-UK),No,2.8,1.1,2.8
+Engineering (H100),2025,103108,International (non-UK),No,2.7,4.4,2.5
+Engineering (H100),2025,103109,International (non-UK),No,2.7,4.0,4.6
+Engineering (H100),2025,103110,International (non-UK),No,2.7,4.0,3.1
+Engineering (H100),2025,103111,International (non-UK),No,2.7,3.6,3.7
+Engineering (H100),2025,103112,International (non-UK),No,2.7,3.6,3.1
+Engineering (H100),2025,103113,International (non-UK),No,2.7,3.6,2.5
+Engineering (H100),2025,103114,International (non-UK),No,2.7,3.2,3.7
+Engineering (H100),2025,103115,International (non-UK),No,2.7,2.8,1.7
+Engineering (H100),2025,103116,International (non-UK),No,2.7,1.1,2.5
+Engineering (H100),2025,103117,International (non-UK),No,2.5,4.9,1.8
+Engineering (H100),2025,103118,International (non-UK),No,2.5,3.8,3.3
+Engineering (H100),2025,103119,International (non-UK),No,2.5,3.4,1.8
+Engineering (H100),2025,103120,International (non-UK),No,2.5,3.1,2.8
+Engineering (H100),2025,103121,International (non-UK),No,2.5,2.7,1.2
+Engineering (H100),2025,103122,International (non-UK),No,2.5,1.8,3.3
+Engineering (H100),2025,103123,International (non-UK),No,2.5,1.8,1.1
+Engineering (H100),2025,103124,International (non-UK),No,2.5,1.3,3.7
+Engineering (H100),2025,103125,International (non-UK),No,2.5,1.3,1.1
+Engineering (H100),2025,103126,International (non-UK),No,2.4,3.0,3.6
+Engineering (H100),2025,103127,International (non-UK),No,2.4,2.1,4.0
+Engineering (H100),2025,103128,International (non-UK),No,2.3,4.0,1.7
+Engineering (H100),2025,103129,International (non-UK),No,2.3,3.6,4.1
+Engineering (H100),2025,103130,International (non-UK),No,2.3,3.2,2.5
+Engineering (H100),2025,103131,International (non-UK),No,2.3,3.2,1.7
+Engineering (H100),2025,103132,International (non-UK),No,2.3,2.8,2.5
+Engineering (H100),2025,103133,International (non-UK),No,2.3,2.3,3.1
+Engineering (H100),2025,103134,International (non-UK),No,2.3,2.3,2.5
+Engineering (H100),2025,103135,International (non-UK),No,2.3,2.3,1.7
+Engineering (H100),2025,103136,International (non-UK),No,2.3,1.8,1.7
+Engineering (H100),2025,103137,International (non-UK),No,2.3,1.8,1.1
+Engineering (H100),2025,103138,International (non-UK),No,2.3,1.0,3.1
+Engineering (H100),2025,103139,International (non-UK),No,2.2,4.9,2.8
+Engineering (H100),2025,103140,International (non-UK),No,2.2,4.5,2.8
+Engineering (H100),2025,103141,International (non-UK),No,2.2,3.4,3.7
+Engineering (H100),2025,103142,International (non-UK),No,2.2,3.4,3.3
+Engineering (H100),2025,103143,International (non-UK),No,2.2,3.1,2.8
+Engineering (H100),2025,103144,International (non-UK),No,2.2,2.7,4.1
+Engineering (H100),2025,103145,International (non-UK),No,2.2,2.2,2.8
+Engineering (H100),2025,103146,International (non-UK),No,2.2,2.2,2.3
+Engineering (H100),2025,103147,International (non-UK),No,2.2,1.3,2.3
+Engineering (H100),2025,103148,International (non-UK),No,2.2,1.1,2.3
+Engineering (H100),2025,103149,International (non-UK),No,2.0,3.6,4.1
+Engineering (H100),2025,103150,International (non-UK),No,2.0,3.4,2.0
+Engineering (H100),2025,103151,International (non-UK),No,2.0,3.2,1.7
+Engineering (H100),2025,103152,International (non-UK),No,2.0,2.3,4.6
+Engineering (H100),2025,103153,International (non-UK),No,2.0,1.8,3.7
+Engineering (H100),2025,103154,International (non-UK),No,2.0,1.8,3.1
+Engineering (H100),2025,103155,International (non-UK),No,2.0,1.8,1.0
+Engineering (H100),2025,103156,International (non-UK),No,1.8,4.9,3.3
+Engineering (H100),2025,103157,International (non-UK),No,1.8,4.5,2.8
+Engineering (H100),2025,103158,International (non-UK),No,1.8,3.8,2.3
+Engineering (H100),2025,103159,International (non-UK),No,1.8,2.2,1.8
+Engineering (H100),2025,103160,International (non-UK),No,1.8,2.2,1.0
+Engineering (H100),2025,103161,International (non-UK),No,1.8,1.8,1.2
+Engineering (H100),2025,103162,International (non-UK),No,1.8,1.1,1.2
+Engineering (H100),2025,103163,International (non-UK),No,1.6,3.6,1.7
+Engineering (H100),2025,103164,International (non-UK),No,1.6,2.8,2.5
+Engineering (H100),2025,103165,International (non-UK),No,1.6,2.8,1.1
+Engineering (H100),2025,103166,International (non-UK),No,1.6,2.3,2.5
+Engineering (H100),2025,103167,International (non-UK),No,1.6,1.2,2.5
+Engineering (H100),2025,103168,International (non-UK),No,1.5,2.6,3.1
+Engineering (H100),2025,103169,International (non-UK),No,1.4,4.1,2.8
+Engineering (H100),2025,103170,International (non-UK),No,1.4,2.7,1.0
+Engineering (H100),2025,103171,International (non-UK),No,1.4,2.2,1.1
+Engineering (H100),2025,103172,International (non-UK),No,1.4,1.8,2.8
+Engineering (H100),2025,103173,International (non-UK),No,1.4,1.8,2.3
+Engineering (H100),2025,103174,International (non-UK),No,1.4,1.1,2.3
+Engineering (H100),2025,103175,International (non-UK),No,1.2,4.8,1.0
+Engineering (H100),2025,103176,International (non-UK),No,1.2,3.2,4.6
+Engineering (H100),2025,103177,International (non-UK),No,1.2,2.8,2.5
+Engineering (H100),2025,103178,International (non-UK),No,1.2,1.2,1.7
+Engineering (H100),2025,103179,International (non-UK),No,1.2,1.1,1.1
+Engineering (H100),2025,103180,International (non-UK),No,1.1,3.1,2.8
+Engineering (H100),2025,103181,International (non-UK),No,1.1,1.3,1.8
+Engineering (H100),2025,103182,International (non-UK),No,1.1,1.2,1.0
+Engineering (H100),2025,103183,International (non-UK),No,1.1,1.1,3.7
+Engineering (H100),2025,103185,International (non-UK),No,1.0,2.8,3.7
+Engineering (H100),2025,103186,International (non-UK),No,1.0,2.8,1.1
+Engineering (H100),2025,103187,International (non-UK),No,1.0,1.8,1.7
+Engineering (H100),2025,103188,International (non-UK),No,1.0,1.0,1.2

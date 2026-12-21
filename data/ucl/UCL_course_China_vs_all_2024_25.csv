@@ -1,0 +1,147 @@
+﻿course,all_apps,all_offers,all_offer_rate,cn_apps,cn_offers,cn_offer_rate,gap_pp,cn_suppressed,cn_share_of_apps
+LLB Law,4143,539,13.0,66,13,19.7,6.7,False,1.6
+BSc Computer Science,4081,298,7.3,322,22,6.8,-0.5,False,7.9
+BSc(Econ) Economics,4000,1258,31.4,928,360,38.8,7.4,False,23.2
+"MB,BS Medicine",2987,616,20.6,37,7,18.9,-1.7,False,1.2
+BSc Architecture,2309,152,6.6,165,7,4.2,-2.4,False,7.1
+BSc Politics and International Relations,2270,753,33.2,85,49,57.6,24.4,False,3.7
+BSc Psychology,2229,368,16.5,318,89,28.0,11.5,False,14.3
+BSc Biomedical Sciences,1979,564,28.5,261,122,46.7,18.2,False,13.2
+MPharm Pharmacy,1969,506,25.7,30,11,36.7,11.0,False,1.5
+"BSc Statistics, Economics and Finance",1827,216,11.8,611,85,13.9,2.1,False,33.4
+BEng Mechanical Engineering,1799,348,19.3,501,180,35.9,16.6,False,27.8
+BSc Information Management for Business,1614,289,17.9,517,127,24.6,6.7,False,32.0
+BSc Mathematics,1493,664,44.5,757,303,40.0,-4.5,False,50.7
+MEng Mechanical Engineering,1353,323,23.9,133,42,31.6,7.7,False,9.8
+BEng Electronic and Electrical Engineering,1273,235,18.5,619,148,23.9,5.4,False,48.6
+MEng Computer Science,1240,143,11.5,48,6,12.5,1.0,False,3.9
+"BSc Philosophy, Politics and Economics",1173,185,15.8,145,31,21.4,5.6,False,12.4
+BSc Chemistry,980,497,50.7,509,233,45.8,-4.9,False,51.9
+BSc Biological Sciences,939,313,33.3,314,114,36.3,3.0,False,33.4
+BA History,933,749,80.3,81,60,74.1,-6.2,False,8.7
+BEng Chemical Engineering,847,213,25.1,258,95,36.8,11.7,False,30.5
+BSc Physics,830,402,48.4,389,225,57.8,9.4,False,46.9
+BSc Biochemistry,816,297,36.4,188,64,34.0,-2.4,False,23.0
+BA English,806,371,46.0,22,11,50.0,4.0,False,2.7
+BSc Management Science,798,166,20.8,305,71,23.3,2.5,False,38.2
+"BA History, Politics and Economics",790,347,43.9,203,77,37.9,-6.0,False,25.7
+BA Media,741,223,30.1,333,109,32.7,2.6,False,44.9
+BFA Fine Art,722,44,6.1,91,11,12.1,6.0,False,12.6
+BSc Applied Medical Sciences,719,531,73.9,172,146,84.9,11.0,False,23.9
+BASc Arts and Sciences,701,370,52.8,253,116,45.8,-7.0,False,36.1
+BSc Neuroscience,672,297,44.2,67,45,67.2,23.0,False,10.0
+BEng Civil Engineering,665,285,42.9,197,82,41.6,-1.3,False,29.6
+BSc Statistics,663,148,22.3,289,42,14.5,-7.8,False,43.6
+BSc Economics and Statistics,662,141,21.3,201,33,16.4,-4.9,False,30.4
+BSc Human Sciences,654,372,56.9,36,13,36.1,-20.8,False,5.5
+BSc Geography,638,402,63.0,121,61,50.4,-12.6,False,19.0
+BA Anthropology,604,383,63.4,71,34,47.9,-15.5,False,11.8
+BSc Pharmacology,578,156,27.0,65,35,53.8,26.8,False,11.2
+BSc Mathematics and Statistical Science,559,129,23.1,178,28,15.7,-7.4,False,31.8
+BEng Biomedical Engineering,552,245,44.4,148,52,35.1,-9.3,False,26.8
+BSc Archaeology,541,366,67.7,84,50,59.5,-8.2,False,15.5
+BSc Medical Innovation and Enterprise,529,344,65.0,26,15,57.7,-7.3,False,4.9
+BEng Engineering (Mechanical with Business Finance),512,142,27.7,158,42,26.6,-1.1,False,30.9
+BA History of Art,481,383,79.6,88,55,62.5,-17.1,False,18.3
+BSc Biochemical Engineering,473,341,72.1,96,55,57.3,-14.8,False,20.3
+BSc Cancer Biomedicine,455,342,75.2,54,42,77.8,2.6,False,11.9
+MSci Mathematics,448,320,71.4,201,132,65.7,-5.7,False,44.9
+BSc Infection and Immunity,442,344,77.8,21,19,90.5,12.7,False,4.8
+BSc Global Humanitarian Studies,438,264,60.3,62,24,38.7,-21.6,False,14.2
+BSc Nutrition and Medical Sciences,431,248,57.5,31,19,61.3,3.8,False,7.2
+BEng Robotics and Artificial Intelligence,429,96,22.4,143,33,23.1,0.7,False,33.3
+MSci Physics,418,361,86.4,189,152,80.4,-6.0,False,45.2
+BA Education Studies,417,249,59.7,88,41,46.6,-13.1,False,21.1
+BSc Sport and Exercise Medical Sciences,408,216,52.9,25,18,72.0,19.1,False,6.1
+BSc Security and Crime Science,402,178,44.3,76,24,31.6,-12.7,False,18.9
+MSci Chemistry,401,383,95.5,203,168,82.8,-12.7,False,50.6
+BA Philosophy,398,224,56.3,44,19,43.2,-13.1,False,11.1
+BSc Psychology with Education,388,233,60.1,61,27,44.3,-15.8,False,15.7
+BA Ancient History,373,297,79.6,55,40,72.7,-6.9,False,14.7
+BSc Sustainable Construction,371,213,57.4,79,31,39.2,-18.2,False,21.3
+BSc Environmental Science,362,156,43.1,71,24,33.8,-9.3,False,19.6
+BSc Science and Technology Studies,361,240,66.5,48,22,45.8,-20.7,False,13.3
+BA European Social and Political Studies,358,172,48.0,51,20,39.2,-8.8,False,14.2
+BSc Earth Sciences,351,206,58.7,62,25,40.3,-18.4,False,17.7
+BEng Electrical and Electronic Engineering with Business Finance,348,96,27.6,131,28,21.4,-6.2,False,37.6
+MSci Biological Sciences,341,276,80.9,25,15,60.0,-20.9,False,7.3
+BA Hebrew and Jewish Studies,338,288,85.2,42,33,78.6,-6.6,False,12.4
+BSc Population Health,331,214,64.7,37,22,59.5,-5.2,False,11.2
+BA Classics,329,268,81.5,41,30,73.2,-8.3,False,12.5
+"BSc Urban Planning, Design and Management",327,148,45.3,74,19,25.7,-19.6,False,22.6
+BSN Nursing,324,141,43.5,24,11,45.8,2.3,False,7.4
+BSc Midwifery,318,92,28.9,11,,,,True,3.5
+MSci Biochemistry,316,274,86.7,17,9,52.9,-33.8,False,5.4
+BA Comparative Literature,313,219,70.0,38,21,55.3,-14.7,False,12.1
+BSc Sociology,311,187,60.1,79,44,55.7,-4.4,False,25.4
+MSci Neuroscience,308,268,87.0,15,10,66.7,-20.3,False,4.9
+BSc Environmental Geoscience,307,189,61.6,46,18,39.1,-22.5,False,15.0
+BA Russian Studies,298,232,77.9,26,17,65.4,-12.5,False,8.7
+BSc Applied Medical Sciences with a Year in Industry,297,,,71,,,,True,23.9
+"BA Politics, Sociology and East European Studies",294,141,48.0,51,20,39.2,-8.8,False,17.3
+BSc Crime and Security Science,289,151,52.2,55,21,38.2,-14.0,False,19.0
+MEng Civil Engineering,288,187,64.9,71,39,54.9,-10.0,False,24.7
+MSci Earth Sciences,281,236,84.0,44,33,75.0,-9.0,False,15.7
+BA Spanish and Latin American Studies,279,214,76.7,33,20,60.6,-16.1,False,11.8
+BSc Global Health,277,178,64.3,42,24,57.1,-7.2,False,15.2
+MEng Chemical Engineering,276,148,53.6,79,34,43.0,-10.6,False,28.6
+BA French,274,201,73.4,29,17,58.6,-14.8,False,10.6
+BSc Medical Physics,268,187,69.8,41,24,58.5,-11.3,False,15.3
+MSci Pharmacology,266,219,82.3,9,,,,True,3.4
+BA Italian,263,211,80.2,24,15,62.5,-17.7,False,9.1
+BA German,258,196,76.0,21,12,57.1,-18.9,False,8.1
+BA Scandinavian Studies,251,189,75.3,19,11,57.9,-17.4,False,7.6
+MSci Applied Medical Sciences,249,211,84.7,54,42,77.8,-6.9,False,21.7
+BSc Psychology and Language Sciences,247,148,59.9,38,19,50.0,-9.9,False,15.4
+BA Portuguese,241,178,73.9,18,10,55.6,-18.3,False,7.5
+MSci Human Sciences,238,197,82.8,12,8,66.7,-16.1,False,5.0
+BA Dutch,234,171,73.1,15,9,60.0,-13.1,False,6.4
+BSc Development Planning Unit,231,128,55.4,42,18,42.9,-12.5,False,18.2
+MSci Geography,228,187,82.0,34,21,61.8,-20.2,False,14.9
+BSocSc Sociology and Politics,224,131,58.5,47,22,46.8,-11.7,False,21.0
+MSci Sport and Exercise Medical Sciences,219,178,81.3,14,9,64.3,-17.0,False,6.4
+BA Language and Culture,216,164,75.9,22,13,59.1,-16.8,False,10.2
+BSc Speech and Language Sciences,211,121,57.3,26,12,46.2,-11.1,False,12.3
+MSci Medical Physics,208,176,84.6,29,18,62.1,-22.5,False,13.9
+BA Film Studies,204,141,69.1,21,12,57.1,-12.0,False,10.3
+BSc Orthoptics,198,109,55.1,14,7,50.0,-5.1,False,7.1
+BA Fine Art and History of Art,193,121,62.7,18,9,50.0,-12.7,False,9.3
+BSc Applied Medical Sciences with a Year Abroad,189,,,48,,,,True,25.4
+MSci Statistics,187,141,75.4,71,48,67.6,-7.8,False,38.0
+BA Greek,182,148,81.3,12,8,66.7,-14.6,False,6.6
+BA Latin,179,141,78.8,11,7,63.6,-15.2,False,6.1
+BSc Infection and Immunity with a Year in Industry,176,,,19,,,,True,10.8
+MSci Security and Crime Science,171,128,74.9,31,18,58.1,-16.8,False,18.1
+BA Eastern European Studies,169,121,71.6,18,10,55.6,-16.0,False,10.7
+MSci Environmental Science,167,131,78.4,26,15,57.7,-20.7,False,15.6
+BSc Applied Medical Sciences with a Year Abroad and Industry,163,,,41,,,,True,25.2
+"MSci Urban Planning, Design and Management",161,118,73.3,29,14,48.3,-25.0,False,18.0
+MSci Global Humanitarian Studies,159,121,76.1,21,10,47.6,-28.5,False,13.2
+MSci Population Health,157,118,75.2,18,9,50.0,-25.2,False,11.5
+BA Archaeology and Anthropology,154,118,76.6,19,12,63.2,-13.4,False,12.3
+MSci Environmental Geoscience,152,121,79.6,21,12,57.1,-22.5,False,13.8
+MSci Psychology,151,118,78.1,19,11,57.9,-20.2,False,12.6
+BSc Diagnostic Radiography,149,89,59.7,11,,,,True,7.4
+BSc Occupational Therapy,147,84,57.1,9,,,,True,6.1
+BSc Physiotherapy,146,81,55.5,,,,,True,
+MSci Global Health,144,108,75.0,17,9,52.9,-22.1,False,11.8
+MSci Science and Technology Studies,141,111,78.7,15,8,53.3,-25.4,False,10.6
+BA Liberal Arts,139,98,70.5,14,8,57.1,-13.4,False,10.1
+MSci Crime and Security Science,136,101,74.3,18,9,50.0,-24.3,False,13.2
+MSci Applied Medical Sciences with Year in Industry,134,,,31,,,,True,23.1
+BSc Creative Arts and Humanities,131,89,67.9,14,8,57.1,-10.8,False,10.7
+MSci Development Planning Unit,128,94,73.4,21,11,52.4,-21.0,False,16.4
+BSc Business and Health,126,89,70.6,17,9,52.9,-17.7,False,13.5
+BA Heritage Studies,123,88,71.5,11,,,,True,8.9
+MSci Applied Medical Sciences with Year Abroad,119,,,26,,,,True,21.8
+MSci Psychology and Language Sciences,117,89,76.1,14,8,57.1,-19.0,False,12.0
+BSocSc Politics and Sociology,114,78,68.4,21,10,47.6,-20.8,False,18.4
+BSc Health Sciences,111,71,64.0,12,7,58.3,-5.7,False,10.8
+MSci Nutrition and Medical Sciences,108,81,75.0,11,6,54.5,-20.5,False,10.2
+MSci Cancer Biomedicine,106,81,76.4,14,8,57.1,-19.3,False,13.2
+MSci Orthoptics,103,71,68.9,9,,,,True,8.7
+MSci Speech and Language Sciences,101,74,73.3,12,7,58.3,-15.0,False,11.9
+BA Egyptian Archaeology,98,74,75.5,8,,,,True,8.2
+BSc Applied Health Studies,94,61,64.9,7,,,,True,7.4
+MSci Infection and Immunity,91,71,78.0,11,7,63.6,-14.4,False,12.1
+MSci Midwifery,88,,,,,,,True,

@@ -1,0 +1,113 @@
+﻿school,Year,Subject group HECoS CAH1,Main scheme applications,Main scheme offers,offer_rate,Accepted applicants,accept_rate
+Oxford,2019,"(CAH25) design, and creative and performing arts",435,120,0.28,95,0.2184
+Oxford,2020,"(CAH25) design, and creative and performing arts",350,120,0.339,110,0.3143
+Oxford,2021,"(CAH25) design, and creative and performing arts",345,105,0.299,95,0.2754
+Oxford,2022,"(CAH25) design, and creative and performing arts",360,115,0.316,95,0.2639
+Oxford,2023,"(CAH25) design, and creative and performing arts",360,115,0.314,100,0.2778
+Oxford,2024,"(CAH25) design, and creative and performing arts",400,120,0.296,95,0.2375
+Oxford,2025,"(CAH25) design, and creative and performing arts",380,120,0.317,95,0.25
+Oxford,2019,(CAH10) engineering and technology,1240,260,0.211,220,0.1774
+Oxford,2020,(CAH10) engineering and technology,1310,260,0.199,235,0.1794
+Oxford,2021,(CAH10) engineering and technology,1275,235,0.186,215,0.1686
+Oxford,2022,(CAH10) engineering and technology,1265,240,0.191,215,0.17
+Oxford,2023,(CAH10) engineering and technology,1400,250,0.177,210,0.15
+Oxford,2024,(CAH10) engineering and technology,1530,250,0.165,220,0.1438
+Oxford,2025,(CAH10) engineering and technology,1825,265,0.146,225,0.1233
+Oxford,2019,(CAH02) subjects allied to medicine,250,30,0.119,25,0.1
+Oxford,2020,(CAH02) subjects allied to medicine,270,30,0.112,30,0.1111
+Oxford,2021,(CAH02) subjects allied to medicine,340,25,0.078,25,0.0735
+Oxford,2022,(CAH02) subjects allied to medicine,315,30,0.088,25,0.0794
+Oxford,2023,(CAH02) subjects allied to medicine,295,30,0.094,25,0.0847
+Oxford,2024,(CAH02) subjects allied to medicine,295,30,0.099,25,0.0847
+Oxford,2025,(CAH02) subjects allied to medicine,355,30,0.089,30,0.0845
+Oxford,2019,(CAH19) language and area studies,2190,640,0.292,540,0.2466
+Oxford,2020,(CAH19) language and area studies,1955,615,0.316,590,0.3018
+Oxford,2021,(CAH19) language and area studies,1930,585,0.302,555,0.2876
+Oxford,2022,(CAH19) language and area studies,1900,580,0.304,535,0.2816
+Oxford,2023,(CAH19) language and area studies,1915,615,0.322,530,0.2768
+Oxford,2024,(CAH19) language and area studies,1825,605,0.33,505,0.2767
+Oxford,2025,(CAH19) language and area studies,1965,605,0.308,515,0.2621
+Oxford,2019,(CAH17) business and management,765,50,0.067,45,0.0588
+Oxford,2020,(CAH17) business and management,765,50,0.065,45,0.0588
+Oxford,2021,(CAH17) business and management,865,45,0.052,45,0.052
+Oxford,2022,(CAH17) business and management,860,45,0.055,40,0.0465
+Oxford,2023,(CAH17) business and management,770,45,0.058,40,0.0519
+Oxford,2024,(CAH17) business and management,755,45,0.061,40,0.053
+Oxford,2025,(CAH17) business and management,760,45,0.06,40,0.0526
+Oxford,2019,(CAH15) social sciences,2795,305,0.11,260,0.093
+Oxford,2020,(CAH15) social sciences,2755,305,0.111,290,0.1053
+Oxford,2021,(CAH15) social sciences,2925,285,0.097,255,0.0872
+Oxford,2022,(CAH15) social sciences,2690,295,0.11,260,0.0967
+Oxford,2023,(CAH15) social sciences,2575,295,0.115,255,0.099
+Oxford,2024,(CAH15) social sciences,2470,300,0.122,255,0.1032
+Oxford,2025,(CAH15) social sciences,2560,300,0.118,255,0.0996
+Oxford,2019,(CAH03) biological and sport sciences,1615,280,0.174,225,0.1393
+Oxford,2020,(CAH03) biological and sport sciences,1610,285,0.176,260,0.1615
+Oxford,2021,(CAH03) biological and sport sciences,1610,245,0.152,225,0.1398
+Oxford,2022,(CAH03) biological and sport sciences,1665,250,0.151,230,0.1381
+Oxford,2023,(CAH03) biological and sport sciences,1780,260,0.147,225,0.1264
+Oxford,2024,(CAH03) biological and sport sciences,1775,275,0.154,230,0.1296
+Oxford,2025,(CAH03) biological and sport sciences,1900,290,0.153,240,0.1263
+Oxford,2019,(CAH01) medicine and dentistry,2180,210,0.096,190,0.0872
+Oxford,2020,(CAH01) medicine and dentistry,2105,210,0.099,200,0.095
+Oxford,2021,(CAH01) medicine and dentistry,2370,195,0.082,185,0.0781
+Oxford,2022,(CAH01) medicine and dentistry,2145,200,0.092,180,0.0839
+Oxford,2023,(CAH01) medicine and dentistry,1950,200,0.102,175,0.0897
+Oxford,2024,(CAH01) medicine and dentistry,1690,210,0.125,200,0.1183
+Oxford,2025,(CAH01) medicine and dentistry,1390,215,0.156,195,0.1403
+Oxford,2019,"(CAH20) historical, philosophical and religious studies",3580,750,0.209,645,0.1802
+Oxford,2020,"(CAH20) historical, philosophical and religious studies",3565,790,0.222,765,0.2146
+Oxford,2021,"(CAH20) historical, philosophical and religious studies",3475,700,0.202,670,0.1928
+Oxford,2022,"(CAH20) historical, philosophical and religious studies",3360,730,0.217,660,0.1964
+Oxford,2023,"(CAH20) historical, philosophical and religious studies",3480,755,0.216,650,0.1868
+Oxford,2024,"(CAH20) historical, philosophical and religious studies",3445,760,0.221,640,0.1858
+Oxford,2025,"(CAH20) historical, philosophical and religious studies",3380,765,0.226,660,0.1953
+Oxford,2019,(CAH11) computing,985,85,0.084,70,0.0711
+Oxford,2020,(CAH11) computing,1020,75,0.075,70,0.0686
+Oxford,2021,(CAH11) computing,1220,75,0.062,60,0.0492
+Oxford,2022,(CAH11) computing,1250,90,0.073,75,0.06
+Oxford,2023,(CAH11) computing,1230,100,0.08,85,0.0691
+Oxford,2024,(CAH11) computing,1250,110,0.086,90,0.072
+Oxford,2025,(CAH11) computing,1070,115,0.109,100,0.0935
+Oxford,2019,"(CAH26) geography, earth and environmental studies",655,145,0.223,120,0.1832
+Oxford,2020,"(CAH26) geography, earth and environmental studies",590,145,0.25,135,0.2288
+Oxford,2021,"(CAH26) geography, earth and environmental studies",570,125,0.216,115,0.2018
+Oxford,2022,"(CAH26) geography, earth and environmental studies",470,125,0.268,110,0.234
+Oxford,2023,"(CAH26) geography, earth and environmental studies",500,130,0.261,105,0.21
+Oxford,2024,"(CAH26) geography, earth and environmental studies",465,140,0.302,115,0.2473
+Oxford,2025,"(CAH26) geography, earth and environmental studies",565,145,0.253,115,0.2035
+Oxford,2019,(CAH07) physical sciences,2135,430,0.202,370,0.1733
+Oxford,2020,(CAH07) physical sciences,2515,435,0.174,410,0.163
+Oxford,2021,(CAH07) physical sciences,2575,390,0.151,355,0.1379
+Oxford,2022,(CAH07) physical sciences,2590,415,0.16,375,0.1448
+Oxford,2023,(CAH07) physical sciences,2610,410,0.157,355,0.136
+Oxford,2024,(CAH07) physical sciences,2700,405,0.15,365,0.1352
+Oxford,2025,(CAH07) physical sciences,2820,415,0.148,355,0.1259
+Oxford,2019,(CAH04) psychology,605,95,0.161,75,0.124
+Oxford,2020,(CAH04) psychology,675,95,0.142,90,0.1333
+Oxford,2021,(CAH04) psychology,675,80,0.119,75,0.1111
+Oxford,2022,(CAH04) psychology,600,85,0.14,75,0.125
+Oxford,2023,(CAH04) psychology,570,80,0.141,65,0.114
+Oxford,2024,(CAH04) psychology,585,95,0.16,75,0.1282
+Oxford,2025,(CAH04) psychology,695,95,0.133,75,0.1079
+Oxford,2019,(CAH09) mathematical sciences,2170,255,0.118,220,0.1014
+Oxford,2020,(CAH09) mathematical sciences,2370,255,0.107,230,0.097
+Oxford,2021,(CAH09) mathematical sciences,2490,240,0.097,210,0.0843
+Oxford,2022,(CAH09) mathematical sciences,2480,235,0.095,210,0.0847
+Oxford,2023,(CAH09) mathematical sciences,2330,240,0.103,215,0.0923
+Oxford,2024,(CAH09) mathematical sciences,2335,250,0.106,220,0.0942
+Oxford,2025,(CAH09) mathematical sciences,2310,255,0.11,220,0.0952
+Oxford,2019,(CAH16) law,1885,260,0.137,210,0.1114
+Oxford,2020,(CAH16) law,1890,270,0.144,265,0.1402
+Oxford,2021,(CAH16) law,1975,250,0.126,240,0.1215
+Oxford,2022,(CAH16) law,2130,235,0.11,220,0.1033
+Oxford,2023,(CAH16) law,2465,250,0.102,220,0.0892
+Oxford,2024,(CAH16) law,2470,255,0.103,220,0.0891
+Oxford,2025,(CAH16) law,2420,270,0.111,220,0.0909
+Oxford,2019,All,23480,3920,0.167,3305,0.1408
+Oxford,2020,All,23735,3945,0.166,3720,0.1567
+Oxford,2021,All,24645,3580,0.145,3330,0.1351
+Oxford,2022,All,24080,3665,0.152,3300,0.137
+Oxford,2023,All,24230,3770,0.156,3260,0.1345
+Oxford,2024,All,23990,3845,0.16,3290,0.1371
+Oxford,2025,All,24400,3935,0.161,3340,0.1369

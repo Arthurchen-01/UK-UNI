@@ -1,0 +1,214 @@
+﻿Apply Year,Course,Domicile,Category,Sum(Applications),Sum(Offers),Sum(Acceptances)
+2016,Linguistics,Home,<AAA,15,1,0
+2016,Linguistics,Home,A*A*A,10,7,7
+2016,Linguistics,Home,A*A*A*,13,12,12
+2016,Linguistics,Home,A*A*B,1,0,0
+2016,Linguistics,Home,A*AA,8,5,5
+2016,Linguistics,Home,A*AB,4,1,1
+2016,Linguistics,Home,AAA,8,2,1
+2016,Natural Sciences,Home,<AAA,145,2,0
+2016,Natural Sciences,Home,A*A*A,287,58,55
+2016,Natural Sciences,Home,A*A*A*,605,340,333
+2016,Natural Sciences,Home,A*A*B,7,0,0
+2016,Natural Sciences,Home,A*AA,235,22,8
+2016,Natural Sciences,Home,A*AB,40,1,0
+2016,Natural Sciences,Home,AAA,99,5,0
+2016,Psychological & Behavioural Sciences,Home,<AAA,47,3,0
+2016,Psychological & Behavioural Sciences,Home,A*A*A,52,19,19
+2016,Psychological & Behavioural Sciences,Home,A*A*A*,11,6,6
+2016,Psychological & Behavioural Sciences,Home,A*A*B,8,1,1
+2016,Psychological & Behavioural Sciences,Home,A*AA,47,18,17
+2016,Psychological & Behavioural Sciences,Home,A*AB,23,1,0
+2016,Psychological & Behavioural Sciences,Home,AAA,28,4,0
+2017,Linguistics,Home,<AAA,13,1,0
+2017,Linguistics,Home,A*A*A,11,8,6
+2017,Linguistics,Home,A*A*A*,10,7,7
+2017,Linguistics,Home,A*AA,8,4,4
+2017,Linguistics,Home,A*AB,2,0,0
+2017,Linguistics,Home,AAA,10,3,1
+2017,Natural Sciences,Home,<AAA,199,15,0
+2017,Natural Sciences,Home,A*A*A,257,61,55
+2017,Natural Sciences,Home,A*A*A*,625,343,339
+2017,Natural Sciences,Home,A*A*B,4,1,0
+2017,Natural Sciences,Home,A*AA,234,33,8
+2017,Natural Sciences,Home,A*AB,38,5,1
+2017,Natural Sciences,Home,AAA,129,6,0
+2017,Psychological & Behavioural Sciences,Home,<AAA,74,8,0
+2017,Psychological & Behavioural Sciences,Home,A*A*A,23,4,4
+2017,Psychological & Behavioural Sciences,Home,A*A*A*,21,15,14
+2017,Psychological & Behavioural Sciences,Home,A*A*B,9,5,3
+2017,Psychological & Behavioural Sciences,Home,A*AA,35,11,10
+2017,Psychological & Behavioural Sciences,Home,A*AB,25,5,1
+2017,Psychological & Behavioural Sciences,Home,AAA,14,4,1
+2018,Linguistics,Home,<AAA,21,3,0
+2018,Linguistics,Home,A*A*A,7,5,5
+2018,Linguistics,Home,A*A*A*,11,10,10
+2018,Linguistics,Home,A*AA,10,4,4
+2018,Linguistics,Home,A*AB,4,1,0
+2018,Linguistics,Home,AAA,9,3,1
+2018,Natural Sciences,Home,<AAA,197,7,0
+2018,Natural Sciences,Home,A*A*A,229,51,45
+2018,Natural Sciences,Home,A*A*A*,571,325,322
+2018,Natural Sciences,Home,A*A*B,5,0,0
+2018,Natural Sciences,Home,A*AA,233,28,13
+2018,Natural Sciences,Home,A*AB,40,1,0
+2018,Natural Sciences,Home,AAA,148,14,0
+2018,Psychological & Behavioural Sciences,Home,<AAA,99,12,0
+2018,Psychological & Behavioural Sciences,Home,A*A*A,56,20,19
+2018,Psychological & Behavioural Sciences,Home,A*A*A*,21,13,12
+2018,Psychological & Behavioural Sciences,Home,A*A*B,5,0,0
+2018,Psychological & Behavioural Sciences,Home,A*A*C,1,0,0
+2018,Psychological & Behavioural Sciences,Home,A*AA,33,11,10
+2018,Psychological & Behavioural Sciences,Home,A*AB,21,4,1
+2018,Psychological & Behavioural Sciences,Home,AAA,18,3,1
+2019,Linguistics,Home,<AAA,19,8,0
+2019,Linguistics,Home,A*A*A,12,8,8
+2019,Linguistics,Home,A*A*A*,3,3,3
+2019,Linguistics,Home,A*A*B,1,0,0
+2019,Linguistics,Home,A*AA,10,5,4
+2019,Linguistics,Home,A*AB,4,1,0
+2019,Linguistics,Home,AAA,4,1,0
+2019,Natural Sciences,Home,<AAA,281,8,0
+2019,Natural Sciences,Home,A*A*A,228,61,56
+2019,Natural Sciences,Home,A*A*A*,557,309,308
+2019,Natural Sciences,Home,A*A*B,4,0,0
+2019,Natural Sciences,Home,A*AA,254,48,11
+2019,Natural Sciences,Home,A*AB,47,3,0
+2019,Natural Sciences,Home,AAA,124,12,0
+2019,Psychological & Behavioural Sciences,Home,<AAA,141,19,1
+2019,Psychological & Behavioural Sciences,Home,A*A*A,28,13,15
+2019,Psychological & Behavioural Sciences,Home,A*A*A*,22,11,12
+2019,Psychological & Behavioural Sciences,Home,A*A*B,9,3,1
+2019,Psychological & Behavioural Sciences,Home,A*A*C,1,0,0
+2019,Psychological & Behavioural Sciences,Home,A*AA,51,15,15
+2019,Psychological & Behavioural Sciences,Home,A*AB,29,5,3
+2019,Psychological & Behavioural Sciences,Home,AAA,19,4,0
+2020,Linguistics,Home,<AAA,8,1,0
+2020,Linguistics,Home,A*A*A,12,8,8
+2020,Linguistics,Home,A*A*A*,16,14,14
+2020,Linguistics,Home,A*AA,19,8,8
+2020,Linguistics,Home,A*AB,1,0,0
+2020,Linguistics,Home,AAA,2,0,0
+2020,Natural Sciences,Home,<AAA,108,1,0
+2020,Natural Sciences,Home,A*A*A,259,31,29
+2020,Natural Sciences,Home,A*A*A*,858,388,380
+2020,Natural Sciences,Home,A*A*B,5,0,0
+2020,Natural Sciences,Home,A*AA,204,12,4
+2020,Natural Sciences,Home,A*AB,30,1,0
+2020,Natural Sciences,Home,AAA,90,5,1
+2020,Psychological & Behavioural Sciences,Home,<AAA,62,3,1
+2020,Psychological & Behavioural Sciences,Home,A*A*A,76,22,21
+2020,Psychological & Behavioural Sciences,Home,A*A*A*,50,26,26
+2020,Psychological & Behavioural Sciences,Home,A*A*B,8,2,1
+2020,Psychological & Behavioural Sciences,Home,A*A*C,1,0,0
+2020,Psychological & Behavioural Sciences,Home,A*AA,63,16,14
+2020,Psychological & Behavioural Sciences,Home,A*AB,26,1,1
+2020,Psychological & Behavioural Sciences,Home,AAA,24,1,0
+2021,Linguistics,Home,<AAA,6,0,0
+2021,Linguistics,Home,A*A*A,15,7,7
+2021,Linguistics,Home,A*A*A*,29,20,19
+2021,Linguistics,Home,A*A*B,4,1,1
+2021,Linguistics,Home,A*AA,12,4,4
+2021,Linguistics,Home,A*AB,2,1,0
+2021,Linguistics,Home,AAA,5,0,0
+2021,Natural Sciences,Home,<AAA,113,2,0
+2021,Natural Sciences,Home,A*A*A,237,33,32
+2021,Natural Sciences,Home,A*A*A*,927,323,327
+2021,Natural Sciences,Home,A*A*B,4,0,0
+2021,Natural Sciences,Home,A*AA,143,8,4
+2021,Natural Sciences,Home,A*AB,23,0,0
+2021,Natural Sciences,Home,AAA,79,4,0
+2021,Psychological & Behavioural Sciences,Home,<AAA,70,6,2
+2021,Psychological & Behavioural Sciences,Home,A*A*A,110,23,20
+2021,Psychological & Behavioural Sciences,Home,A*A*A*,104,32,31
+2021,Psychological & Behavioural Sciences,Home,A*A*B,4,0,0
+2021,Psychological & Behavioural Sciences,Home,A*A*C,2,0,0
+2021,Psychological & Behavioural Sciences,Home,A*AA,80,11,10
+2021,Psychological & Behavioural Sciences,Home,A*AB,28,0,0
+2021,Psychological & Behavioural Sciences,Home,AAA,25,1,1
+2022,Linguistics,Home,<AAA,17,5,0
+2022,Linguistics,Home,A*A*A,12,4,3
+2022,Linguistics,Home,A*A*A*,25,19,18
+2022,Linguistics,Home,A*A*B,2,0,0
+2022,Linguistics,Home,A*AA,14,2,3
+2022,Linguistics,Home,A*AB,4,1,0
+2022,Linguistics,Home,AAA,6,1,0
+2022,Natural Sciences,Home,<AAA,128,3,0
+2022,Natural Sciences,Home,A*A*A,185,37,33
+2022,Natural Sciences,Home,A*A*A*,706,325,331
+2022,Natural Sciences,Home,A*A*B,4,0,0
+2022,Natural Sciences,Home,A*AA,167,18,6
+2022,Natural Sciences,Home,A*AB,31,1,0
+2022,Natural Sciences,Home,AAA,80,2,0
+2022,Psychological & Behavioural Sciences,Home,<AAA,142,4,0
+2022,Psychological & Behavioural Sciences,Home,A*A*A,109,17,20
+2022,Psychological & Behavioural Sciences,Home,A*A*A*,100,32,33
+2022,Psychological & Behavioural Sciences,Home,A*A*B,18,3,1
+2022,Psychological & Behavioural Sciences,Home,A*A*C,1,0,0
+2022,Psychological & Behavioural Sciences,Home,A*AA,77,7,5
+2022,Psychological & Behavioural Sciences,Home,A*AB,41,2,0
+2022,Psychological & Behavioural Sciences,Home,AAA,39,4,1
+2023,Linguistics,Home,<AAA,19,7,0
+2023,Linguistics,Home,A*A*A,15,7,7
+2023,Linguistics,Home,A*A*A*,15,9,9
+2023,Linguistics,Home,A*A*B,1,0,0
+2023,Linguistics,Home,A*AA,6,1,1
+2023,Linguistics,Home,A*AB,3,0,0
+2023,Linguistics,Home,AAA,5,3,0
+2023,Natural Sciences,Home,<AAA,219,11,0
+2023,Natural Sciences,Home,A*A*A,173,37,37
+2023,Natural Sciences,Home,A*A*A*,506,280,288
+2023,Natural Sciences,Home,A*A*B,3,2,1
+2023,Natural Sciences,Home,A*AA,176,33,19
+2023,Natural Sciences,Home,A*AB,25,2,1
+2023,Natural Sciences,Home,AAA,95,8,0
+2023,Psychological & Behavioural Sciences,Home,<AAA,209,11,0
+2023,Psychological & Behavioural Sciences,Home,A*A*A,78,19,22
+2023,Psychological & Behavioural Sciences,Home,A*A*A*,47,17,18
+2023,Psychological & Behavioural Sciences,Home,A*A*B,17,1,0
+2023,Psychological & Behavioural Sciences,Home,A*A*C,1,0,0
+2023,Psychological & Behavioural Sciences,Home,A*AA,60,9,9
+2023,Psychological & Behavioural Sciences,Home,A*AB,35,3,1
+2023,Psychological & Behavioural Sciences,Home,AAA,34,4,0
+2024,Linguistics,Home,<AAA,21,2,0
+2024,Linguistics,Home,A*A*A,8,5,5
+2024,Linguistics,Home,A*A*A*,11,10,10
+2024,Linguistics,Home,A*AA,11,8,8
+2024,Linguistics,Home,A*AB,5,3,1
+2024,Linguistics,Home,AAA,9,5,2
+2024,Natural Sciences,Home,<AAA,205,5,0
+2024,Natural Sciences,Home,A*A*A,194,42,39
+2024,Natural Sciences,Home,A*A*A*,572,318,318
+2024,Natural Sciences,Home,A*A*B,2,0,0
+2024,Natural Sciences,Home,A*AA,177,21,10
+2024,Natural Sciences,Home,A*AB,27,3,1
+2024,Natural Sciences,Home,AAA,126,7,0
+2024,Psychological & Behavioural Sciences,Home,<AAA,158,13,0
+2024,Psychological & Behavioural Sciences,Home,A*A*A,61,12,13
+2024,Psychological & Behavioural Sciences,Home,A*A*A*,51,22,22
+2024,Psychological & Behavioural Sciences,Home,A*A*B,11,1,1
+2024,Psychological & Behavioural Sciences,Home,A*A*C,1,0,0
+2024,Psychological & Behavioural Sciences,Home,A*AA,62,7,6
+2024,Psychological & Behavioural Sciences,Home,A*AB,49,5,1
+2024,Psychological & Behavioural Sciences,Home,AAA,35,8,1
+2025,Linguistics,Home,<AAA,25,7,0
+2025,Linguistics,Home,A*A*A,14,11,10
+2025,Linguistics,Home,A*A*A*,13,11,11
+2025,Linguistics,Home,A*A*B,2,2,2
+2025,Linguistics,Home,A*AA,10,4,4
+2025,Linguistics,Home,A*AB,4,2,1
+2025,Linguistics,Home,AAA,4,3,1
+2025,Natural Sciences,Home,<AAA,173,9,0
+2025,Natural Sciences,Home,A*A*A,196,55,46
+2025,Natural Sciences,Home,A*A*A*,602,330,326
+2025,Natural Sciences,Home,A*A*B,4,0,0
+2025,Natural Sciences,Home,A*AA,201,28,7
+2025,Natural Sciences,Home,A*AB,27,0,0
+2025,Natural Sciences,Home,AAA,114,13,1
+2025,Psychological & Behavioural Sciences,Home,<AAA,87,8,0
+2025,Psychological & Behavioural Sciences,Home,A*A*A,44,14,12
+2025,Psychological & Behavioural Sciences,Home,A*A*A*,41,19,21
+2025,Psychological & Behavioural Sciences,Home,A*A*B,5,2,2
+2025,Psychological & Behavioural Sciences,Home,A*AA,34,12,8
+2025,Psychological & Behavioural Sciences,Home,A*AB,17,4,0
+2025,Psychological & Behavioural Sciences,Home,AAA,24,8,1

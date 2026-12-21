@@ -1,0 +1,170 @@
+﻿college,school,selection_area,cycle,acceptances_Overseas,acceptances_Rest_of_UK_ROI,acceptances_Scotland,applications_Overseas,applications_Rest_of_UK_ROI,applications_Scotland,offer_rate_pct_Overseas,offer_rate_pct_Rest_of_UK_ROI,offer_rate_pct_Scotland,offers_Overseas,offers_Rest_of_UK_ROI,offers_Scotland
+HSS,Business School,Accounting,2025,97.0,31.0,41.0,976.0,303.0,500.0,67.0,49.0,26.0,651.0,147.0,128.0
+HSS,Business School,Accounting,2026,87.0,33.0,39.0,896.0,321.0,539.0,82.0,46.0,20.0,736.0,148.0,108.0
+HSS,Business School,Business Studies,2025,119.0,55.0,47.0,1783.0,539.0,601.0,51.0,44.0,18.0,907.0,235.0,111.0
+HSS,Business School,Business Studies,2026,126.0,44.0,30.0,1825.0,587.0,558.0,79.0,38.0,18.0,1443.0,222.0,98.0
+HSS,Business School,International Business,2025,32.0,19.0,20.0,335.0,193.0,231.0,65.0,44.0,22.0,217.0,84.0,51.0
+HSS,Business School,International Business,2026,40.0,18.0,12.0,380.0,232.0,237.0,76.0,38.0,20.0,290.0,89.0,48.0
+HSS,Edinburgh College of Art,Architectural History,2025,,0.0,,17.0,12.0,10.0,100.0,42.0,50.0,17.0,5.0,5.0
+HSS,Edinburgh College of Art,Architectural History,2026,5.0,,0.0,16.0,23.0,12.0,81.0,61.0,,13.0,14.0,
+HSS,Edinburgh College of Art,Architecture,2025,59.0,47.0,36.0,490.0,435.0,353.0,66.0,50.0,25.0,325.0,219.0,88.0
+HSS,Edinburgh College of Art,Architecture,2026,60.0,34.0,34.0,548.0,399.0,302.0,72.0,40.0,33.0,397.0,161.0,99.0
+HSS,Edinburgh College of Art,Art,2025,,50.0,,,390.0,,,33.0,,,127.0,
+HSS,Edinburgh College of Art,Art,2026,,54.0,,,416.0,,,54.0,,,223.0,
+HSS,Edinburgh College of Art,Art*,2025,18.0,,28.0,175.0,,323.0,62.0,,17.0,108.0,,56.0
+HSS,Edinburgh College of Art,Art*,2026,22.0,,58.0,200.0,,338.0,78.0,,40.0,156.0,,136.0
+HSS,Edinburgh College of Art,Fine Art,2025,,18.0,,,105.0,,,45.0,,,47.0,
+HSS,Edinburgh College of Art,Fine Art,2026,,9.0,,,87.0,,,38.0,,,33.0,
+HSS,Edinburgh College of Art,Fine Art*,2025,0.0,,6.0,42.0,,96.0,29.0,,21.0,12.0,,20.0
+HSS,Edinburgh College of Art,Fine Art*,2026,,,12.0,33.0,,120.0,55.0,,20.0,18.0,,24.0
+HSS,Edinburgh College of Art,History of Art,2025,7.0,55.0,10.0,92.0,216.0,42.0,85.0,78.0,69.0,78.0,168.0,29.0
+HSS,Edinburgh College of Art,History of Art,2026,9.0,53.0,,106.0,211.0,39.0,81.0,85.0,44.0,86.0,179.0,17.0
+HSS,Edinburgh College of Art,History of Art Joint,2025,9.0,20.0,,55.0,73.0,28.0,75.0,78.0,21.0,41.0,57.0,6.0
+HSS,Edinburgh College of Art,History of Art Joint,2026,,19.0,,42.0,81.0,31.0,74.0,80.0,35.0,31.0,65.0,11.0
+HSS,Edinburgh College of Art,Landscape Architecture,2025,11.0,,16.0,46.0,52.0,45.0,65.0,54.0,73.0,30.0,28.0,33.0
+HSS,Edinburgh College of Art,Landscape Architecture,2026,,7.0,7.0,28.0,56.0,45.0,54.0,45.0,33.0,15.0,25.0,15.0
+HSS,Edinburgh College of Art,Music,2025,19.0,11.0,33.0,105.0,171.0,315.0,74.0,69.0,37.0,78.0,118.0,118.0
+HSS,Edinburgh College of Art,Music,2026,5.0,10.0,33.0,112.0,157.0,259.0,73.0,69.0,41.0,82.0,108.0,106.0
+HSS,Edinburgh Futures Institute,Edinburgh Futures Institute,2025,11.0,15.0,12.0,88.0,64.0,21.0,94.0,73.0,71.0,83.0,47.0,15.0
+HSS,Edinburgh Futures Institute,Edinburgh Futures Institute,2026,7.0,17.0,7.0,87.0,52.0,29.0,91.0,85.0,55.0,79.0,44.0,16.0
+HSS,Moray House School of Education and Sport,Community Education,2025,0.0,,11.0,20.0,,31.0,,,52.0,,,16.0
+HSS,Moray House School of Education and Sport,Community Education,2026,0.0,,,30.0,,26.0,27.0,,42.0,8.0,,11.0
+HSS,Moray House School of Education and Sport,Gaelic,2025,0.0,0.0,,7.0,7.0,63.0,,,19.0,,,12.0
+HSS,Moray House School of Education and Sport,Gaelic,2026,0.0,,9.0,7.0,13.0,78.0,,,32.0,,,25.0
+HSS,Moray House School of Education and Sport,Physical Education,2025,0.0,0.0,95.0,9.0,13.0,410.0,0.0,,41.0,0.0,,167.0
+HSS,Moray House School of Education and Sport,Physical Education,2026,0.0,,89.0,,17.0,352.0,0.0,,47.0,0.0,,164.0
+HSS,Moray House School of Education and Sport,Sport Science,2025,6.0,15.0,39.0,88.0,169.0,261.0,84.0,54.0,53.0,74.0,91.0,139.0
+HSS,Moray House School of Education and Sport,Sport Science,2026,12.0,11.0,27.0,128.0,223.0,320.0,84.0,38.0,33.0,107.0,84.0,107.0
+HSS,Moray House School of Education and Sport,Sport and Recreation Management,2025,19.0,8.0,19.0,162.0,133.0,136.0,75.0,33.0,40.0,122.0,44.0,55.0
+HSS,Moray House School of Education and Sport,Sport and Recreation Management,2026,12.0,9.0,17.0,170.0,195.0,228.0,84.0,31.0,23.0,143.0,61.0,53.0
+HSS,School of Divinity,Divinity,2025,,,22.0,51.0,323.0,86.0,86.0,90.0,65.0,44.0,291.0,56.0
+HSS,School of Economics,Economics,2025,249.0,67.0,71.0,1960.0,758.0,358.0,76.0,38.0,46.0,1489.0,290.0,166.0
+HSS,School of Economics,Economics,2026,146.0,61.0,68.0,1630.0,782.0,447.0,84.0,35.0,36.0,1377.0,271.0,160.0
+HSS,School of Health in Social Science,"Health, Science and Society",2025,13.0,,9.0,142.0,20.0,26.0,86.0,85.0,81.0,122.0,17.0,21.0
+HSS,School of Health in Social Science,"Health, Science and Society",2026,8.0,,12.0,143.0,28.0,48.0,91.0,86.0,60.0,130.0,24.0,29.0
+HSS,School of Health in Social Science,Nursing,2025,5.0,6.0,38.0,143.0,161.0,321.0,12.0,21.0,33.0,17.0,34.0,106.0
+HSS,School of Health in Social Science,Nursing,2026,,10.0,52.0,177.0,186.0,344.0,13.0,26.0,38.0,23.0,49.0,132.0
+HSS,"School of History, Classics and Archaeology",Archaeology,2025,11.0,15.0,9.0,131.0,156.0,72.0,84.0,62.0,49.0,110.0,97.0,35.0
+HSS,"School of History, Classics and Archaeology",Archaeology,2026,9.0,16.0,23.0,113.0,130.0,90.0,78.0,68.0,56.0,88.0,89.0,50.0
+HSS,"School of History, Classics and Archaeology",Classics,2025,6.0,67.0,25.0,109.0,425.0,151.0,83.0,80.0,54.0,91.0,341.0,81.0
+HSS,"School of History, Classics and Archaeology",Classics,2026,6.0,76.0,30.0,130.0,489.0,147.0,86.0,82.0,56.0,112.0,403.0,83.0
+HSS,"School of History, Classics and Archaeology",History,2025,23.0,112.0,48.0,192.0,613.0,206.0,89.0,77.0,66.0,170.0,471.0,135.0
+HSS,"School of History, Classics and Archaeology",History,2026,26.0,95.0,49.0,212.0,674.0,258.0,94.0,68.0,55.0,200.0,461.0,141.0
+HSS,"School of History, Classics and Archaeology",History & Politics,2025,26.0,28.0,25.0,166.0,307.0,107.0,93.0,27.0,54.0,154.0,83.0,58.0
+HSS,"School of History, Classics and Archaeology",History & Politics,2026,24.0,25.0,26.0,211.0,364.0,127.0,95.0,31.0,54.0,200.0,113.0,69.0
+HSS,"School of History, Classics and Archaeology",History Joint,2025,25.0,31.0,19.0,157.0,133.0,84.0,82.0,66.0,58.0,129.0,88.0,49.0
+HSS,"School of History, Classics and Archaeology",History Joint,2026,17.0,20.0,26.0,147.0,182.0,90.0,85.0,49.0,57.0,125.0,89.0,51.0
+HSS,School of Law,Global Law,2025,16.0,15.0,10.0,149.0,105.0,53.0,52.0,38.0,34.0,77.0,40.0,18.0
+HSS,School of Law,Global Law,2026,19.0,6.0,12.0,176.0,108.0,66.0,64.0,23.0,30.0,113.0,25.0,20.0
+HSS,School of Law,Law,2025,77.0,30.0,141.0,835.0,587.0,1104.0,49.0,23.0,29.0,405.0,137.0,318.0
+HSS,School of Law,Law,2026,74.0,31.0,159.0,903.0,652.0,1303.0,55.0,21.0,26.0,501.0,137.0,334.0
+HSS,School of Law,Law Graduate Entry,2025,23.0,52.0,0.0,151.0,155.0,6.0,56.0,77.0,,85.0,119.0,
+HSS,School of Law,Law Graduate Entry,2026,20.0,52.0,0.0,197.0,160.0,6.0,53.0,71.0,,105.0,113.0,
+HSS,"School of Literatures,",Celtic,2025,0.0,5.0,,20.0,25.0,19.0,50.0,60.0,42.0,10.0,15.0,8.0
+HSS,"School of Literatures,",Celtic,2026,,21.0,12.0,12.0,18.0,28.0,42.0,39.0,32.0,5.0,7.0,9.0
+HSS,"School of Literatures,",English Literature,2025,22.0,65.0,32.0,173.0,690.0,194.0,64.0,50.0,68.0,110.0,342.0,132.0
+HSS,"School of Literatures,",English Literature,2026,10.0,55.0,36.0,150.0,562.0,224.0,72.0,68.0,71.0,108.0,384.0,159.0
+HSS,"School of Literatures,",English Literature Joint,2025,11.0,34.0,23.0,92.0,228.0,104.0,74.0,66.0,64.0,68.0,151.0,67.0
+HSS,"School of Literatures,",English Literature Joint,2026,8.0,35.0,18.0,94.0,199.0,90.0,76.0,78.0,63.0,71.0,156.0,57.0
+HSS,"School of Literatures,",French,2025,5.0,53.0,16.0,58.0,270.0,115.0,64.0,72.0,53.0,37.0,195.0,61.0
+HSS,"School of Literatures,",French,2026,5.0,48.0,28.0,55.0,294.0,94.0,65.0,69.0,70.0,36.0,202.0,66.0
+HSS,"School of Literatures,",German,2025,,26.0,6.0,33.0,142.0,50.0,70.0,68.0,50.0,23.0,96.0,25.0
+HSS,"School of Literatures,",German,2026,,19.0,12.0,24.0,147.0,45.0,88.0,79.0,53.0,21.0,116.0,24.0
+HSS,"School of Literatures,",Islamic Studies,2025,,31.0,,40.0,134.0,28.0,53.0,68.0,29.0,21.0,91.0,8.0
+HSS,"School of Literatures,",Islamic Studies,2026,,20.0,7.0,29.0,119.0,38.0,66.0,73.0,37.0,19.0,87.0,14.0
+HSS,"School of Literatures,",Italian,2025,,19.0,,10.0,71.0,21.0,70.0,76.0,24.0,7.0,54.0,5.0
+HSS,"School of Literatures,",Italian,2026,,19.0,5.0,12.0,70.0,23.0,75.0,79.0,52.0,9.0,55.0,12.0
+HSS,"School of Literatures,",Japanese,2025,0.0,12.0,10.0,15.0,61.0,46.0,53.0,54.0,35.0,8.0,33.0,16.0
+HSS,"School of Literatures,",Japanese,2026,,10.0,11.0,12.0,54.0,39.0,58.0,69.0,41.0,7.0,37.0,16.0
+HSS,"School of Literatures,",Modern European Languages,2025,0.0,45.0,19.0,17.0,280.0,107.0,59.0,78.0,61.0,10.0,217.0,65.0
+HSS,"School of Literatures,",Modern European Languages,2026,,32.0,14.0,10.0,282.0,85.0,70.0,91.0,67.0,7.0,256.0,57.0
+HSS,"School of Literatures,",Russian,2025,,9.0,6.0,20.0,72.0,19.0,55.0,67.0,58.0,11.0,48.0,11.0
+HSS,"School of Literatures,",Russian,2026,,10.0,6.0,31.0,57.0,16.0,52.0,77.0,56.0,16.0,44.0,9.0
+HSS,"School of Literatures,",Scandinavian Studies,2025,,6.0,,9.0,20.0,11.0,67.0,55.0,45.0,6.0,11.0,5.0
+HSS,"School of Literatures,",Scandinavian Studies,2026,0.0,5.0,5.0,6.0,36.0,22.0,100.0,53.0,41.0,6.0,19.0,9.0
+HSS,"School of Literatures,",Scottish Ethnology,2025,0.0,0.0,7.0,,,21.0,,0.0,67.0,,0.0,14.0
+HSS,"School of Literatures,",Scottish Ethnology,2026,0.0,,,,5.0,23.0,,,26.0,,,6.0
+HSS,"School of Literatures,",Scottish Literature,2025,,,6.0,,,18.0,,,61.0,,,11.0
+HSS,"School of Literatures,",Spanish,2025,,34.0,21.0,36.0,225.0,111.0,83.0,62.0,49.0,30.0,139.0,54.0
+HSS,"School of Literatures,",Spanish,2026,,48.0,12.0,28.0,228.0,114.0,75.0,70.0,49.0,21.0,159.0,56.0
+HSS,"School of Philosophy, Psychology and Language Sciences",Cognitive Science,2025,5.0,16.0,8.0,50.0,48.0,23.0,88.0,90.0,83.0,44.0,43.0,19.0
+HSS,"School of Philosophy, Psychology and Language Sciences",Cognitive Science,2026,18.0,18.0,10.0,95.0,64.0,30.0,96.0,75.0,77.0,91.0,48.0,23.0
+HSS,"School of Philosophy, Psychology and Language Sciences",English Language,2025,,,5.0,35.0,30.0,20.0,83.0,73.0,45.0,29.0,22.0,9.0
+HSS,"School of Philosophy, Psychology and Language Sciences",English Language,2026,,,,38.0,27.0,12.0,76.0,74.0,50.0,29.0,20.0,6.0
+HSS,"School of Philosophy, Psychology and Language Sciences",English Language & Linguistics,2025,,16.0,,24.0,60.0,21.0,63.0,90.0,62.0,15.0,54.0,13.0
+HSS,"School of Philosophy, Psychology and Language Sciences",English Language & Linguistics,2026,,7.0,,20.0,45.0,16.0,75.0,87.0,50.0,15.0,39.0,8.0
+HSS,"School of Philosophy, Psychology and Language Sciences",English Language & Literature,2025,10.0,12.0,7.0,160.0,118.0,48.0,76.0,45.0,56.0,121.0,53.0,27.0
+HSS,"School of Philosophy, Psychology and Language Sciences",English Language & Literature,2026,11.0,13.0,10.0,159.0,83.0,38.0,84.0,78.0,76.0,133.0,65.0,29.0
+HSS,"School of Philosophy, Psychology and Language Sciences",Linguistics,2025,10.0,17.0,,85.0,86.0,27.0,80.0,84.0,44.0,68.0,72.0,12.0
+HSS,"School of Philosophy, Psychology and Language Sciences",Linguistics,2026,8.0,18.0,7.0,84.0,100.0,25.0,83.0,84.0,64.0,70.0,84.0,16.0
+HSS,"School of Philosophy, Psychology and Language Sciences",Philosophy,2025,10.0,30.0,12.0,108.0,179.0,55.0,88.0,71.0,60.0,95.0,127.0,33.0
+HSS,"School of Philosophy, Psychology and Language Sciences",Philosophy,2026,12.0,44.0,13.0,126.0,185.0,68.0,87.0,84.0,66.0,110.0,155.0,45.0
+HSS,"School of Philosophy, Psychology and Language Sciences",Philosophy & English Literature,2025,5.0,9.0,6.0,36.0,72.0,26.0,92.0,50.0,54.0,33.0,36.0,14.0
+HSS,"School of Philosophy, Psychology and Language Sciences",Philosophy & English Literature,2026,,12.0,7.0,37.0,75.0,23.0,81.0,69.0,65.0,30.0,52.0,15.0
+HSS,"School of Philosophy, Psychology and Language Sciences",Philosophy & Politics,2025,18.0,14.0,5.0,102.0,127.0,35.0,94.0,44.0,31.0,96.0,56.0,11.0
+HSS,"School of Philosophy, Psychology and Language Sciences",Philosophy & Politics,2026,19.0,21.0,,165.0,159.0,32.0,95.0,38.0,47.0,157.0,61.0,15.0
+HSS,"School of Philosophy, Psychology and Language Sciences",Philosophy & Psychology,2025,6.0,8.0,,48.0,82.0,22.0,81.0,40.0,36.0,39.0,33.0,8.0
+HSS,"School of Philosophy, Psychology and Language Sciences",Philosophy & Psychology,2026,5.0,14.0,5.0,89.0,96.0,44.0,65.0,39.0,30.0,58.0,37.0,13.0
+HSS,"School of Philosophy, Psychology and Language Sciences",Philosophy Joint,2025,24.0,17.0,,127.0,156.0,33.0,89.0,44.0,45.0,113.0,69.0,15.0
+HSS,"School of Philosophy, Psychology and Language Sciences",Philosophy Joint,2026,18.0,14.0,5.0,114.0,126.0,28.0,85.0,54.0,61.0,97.0,68.0,17.0
+HSS,"School of Philosophy, Psychology and Language Sciences",Psychology BSc,2025,78.0,24.0,52.0,808.0,554.0,394.0,71.0,21.0,42.0,575.0,119.0,164.0
+HSS,"School of Philosophy, Psychology and Language Sciences",Psychology BSc,2026,,29.0,59.0,,564.0,493.0,,30.0,43.0,,172.0,210.0
+HSS,"School of Philosophy, Psychology and Language Sciences",Psychology MA,2025,21.0,,,194.0,,,73.0,,,142.0,,
+HSS,"School of Philosophy, Psychology and Language Sciences",Psychology MA,2026,22.0,,,317.0,,,80.0,,,255.0,,
+HSS,School of Social and Political Science,International Relations,2025,73.0,17.0,23.0,500.0,362.0,182.0,75.0,15.0,30.0,375.0,53.0,54.0
+HSS,School of Social and Political Science,International Relations,2026,78.0,14.0,25.0,604.0,450.0,195.0,91.0,12.0,34.0,551.0,54.0,67.0
+HSS,School of Social and Political Science,Politics,2025,20.0,23.0,25.0,131.0,250.0,125.0,79.0,30.0,51.0,103.0,75.0,64.0
+HSS,School of Social and Political Science,Politics,2026,25.0,15.0,32.0,164.0,251.0,162.0,90.0,28.0,44.0,147.0,71.0,71.0
+HSS,School of Social and Political Science,Politics Philosophy and Economics,2025,21.0,18.0,24.0,328.0,296.0,58.0,66.0,39.0,72.0,216.0,116.0,42.0
+HSS,School of Social and Political Science,Politics Philosophy and Economics,2026,27.0,17.0,12.0,363.0,294.0,74.0,89.0,37.0,38.0,323.0,108.0,28.0
+HSS,School of Social and Political Science,Social Anthropology,2025,14.0,36.0,18.0,139.0,192.0,84.0,91.0,63.0,49.0,126.0,121.0,41.0
+HSS,School of Social and Political Science,Social Anthropology,2026,14.0,31.0,16.0,134.0,177.0,91.0,92.0,64.0,42.0,123.0,113.0,38.0
+HSS,School of Social and Political Science,Social Policy,2025,41.0,16.0,17.0,259.0,98.0,115.0,87.0,55.0,60.0,226.0,54.0,69.0
+HSS,School of Social and Political Science,Social Policy,2026,27.0,21.0,26.0,267.0,87.0,148.0,90.0,79.0,49.0,241.0,69.0,73.0
+HSS,School of Social and Political Science,Social Work,2025,0.0,,19.0,43.0,58.0,193.0,21.0,16.0,43.0,9.0,9.0,83.0
+HSS,School of Social and Political Science,Social Work,2026,,0.0,28.0,40.0,79.0,208.0,18.0,14.0,38.0,7.0,11.0,80.0
+HSS,School of Social and Political Science,Sociology,2025,50.0,26.0,46.0,410.0,190.0,205.0,89.0,53.0,51.0,365.0,101.0,105.0
+HSS,School of Social and Political Science,Sociology,2026,39.0,18.0,33.0,351.0,167.0,133.0,94.0,56.0,69.0,331.0,94.0,92.0
+HSS,School of Social and Political Science,Sustainable Development,2025,12.0,17.0,9.0,87.0,68.0,36.0,87.0,56.0,56.0,76.0,38.0,20.0
+HSS,School of Social and Political Science,Sustainable Development,2026,9.0,9.0,13.0,97.0,68.0,28.0,90.0,62.0,93.0,87.0,42.0,26.0
+MVM,Edinburgh Medical School,Biomedical Sciences,2025,,59.0,,,755.0,,,37.0,,,279.0,
+MVM,Edinburgh Medical School,Biomedical Sciences,2026,,35.0,,,764.0,,,36.0,,,272.0,
+MVM,Edinburgh Medical School,Biomedical Sciences**,2025,58.0,,139.0,1248.0,,782.0,51.0,,78.0,635.0,,610.0
+MVM,Edinburgh Medical School,Biomedical Sciences**,2026,49.0,,166.0,1321.0,,883.0,51.0,,83.0,677.0,,736.0
+MVM,Edinburgh Medical School,Medical Sciences,2025,7.0,,15.0,123.0,23.0,76.0,57.0,61.0,83.0,70.0,14.0,63.0
+MVM,Edinburgh Medical School,Medicine,2025,,75.0,,,526.0,,,34.0,,,181.0,
+MVM,Edinburgh Medical School,Medicine,2026,,78.0,,,1029.0,,,19.0,,,199.0,
+MVM,Edinburgh Medical School,Medicine**,2025,23.0,,191.0,669.0,,688.0,10.0,,60.0,66.0,,414.0
+MVM,Edinburgh Medical School,Medicine**,2026,20.0,,200.0,939.0,,920.0,7.0,,47.0,70.0,,434.0
+MVM,Edinburgh Medical School,Veterinary Medicine,2025,,34.0,46.0,,596.0,159.0,,12.0,49.0,,70.0,78.0
+SCE,School of Biological Sciences,Biological Sciences,2025,174.0,67.0,100.0,1720.0,852.0,594.0,67.0,53.0,64.0,1144.0,451.0,380.0
+SCE,School of Biological Sciences,Biological Sciences,2026,154.0,71.0,101.0,1817.0,854.0,641.0,70.0,57.0,72.0,1276.0,488.0,459.0
+SCE,School of Chemistry,Chemistry,2025,83.0,52.0,64.0,754.0,607.0,277.0,83.0,49.0,79.0,628.0,299.0,218.0
+SCE,School of Chemistry,Chemistry,2026,84.0,62.0,49.0,718.0,556.0,258.0,82.0,68.0,87.0,589.0,376.0,224.0
+SCE,School of Engineering,Chemical Engineering,2025,59.0,18.0,42.0,751.0,354.0,198.0,77.0,56.0,75.0,579.0,197.0,149.0
+SCE,School of Engineering,Chemical Engineering,2026,73.0,28.0,49.0,858.0,397.0,262.0,82.0,53.0,59.0,701.0,209.0,155.0
+SCE,School of Engineering,Civil Engineering,2025,22.0,11.0,20.0,278.0,208.0,219.0,67.0,59.0,71.0,185.0,122.0,155.0
+SCE,School of Engineering,Civil Engineering,2026,23.0,16.0,44.0,372.0,235.0,273.0,69.0,54.0,75.0,256.0,126.0,205.0
+SCE,School of Engineering,Electrical Engineering,2025,140.0,16.0,21.0,1484.0,157.0,206.0,55.0,81.0,41.0,822.0,127.0,84.0
+SCE,School of Engineering,Electrical Engineering,2026,172.0,14.0,34.0,1395.0,162.0,200.0,64.0,67.0,60.0,894.0,108.0,119.0
+SCE,School of Engineering,Electrical and Mechanical Engineering,2025,19.0,13.0,16.0,266.0,75.0,132.0,42.0,72.0,56.0,111.0,54.0,74.0
+SCE,School of Engineering,Electrical and Mechanical Engineering,2026,14.0,,22.0,327.0,86.0,137.0,31.0,41.0,66.0,103.0,35.0,91.0
+SCE,School of Engineering,Engineering General,2025,32.0,15.0,17.0,370.0,204.0,91.0,84.0,58.0,55.0,309.0,119.0,50.0
+SCE,School of Engineering,Engineering General,2026,31.0,17.0,19.0,422.0,230.0,112.0,66.0,53.0,52.0,277.0,123.0,58.0
+SCE,School of Engineering,Mechanical Engineering,2025,79.0,41.0,58.0,1425.0,701.0,546.0,66.0,43.0,42.0,936.0,299.0,231.0
+SCE,School of Engineering,Mechanical Engineering,2026,122.0,31.0,70.0,1616.0,672.0,590.0,63.0,44.0,56.0,1026.0,297.0,331.0
+SCE,School of Engineering,Structural Engineering with Architecture,2025,9.0,10.0,14.0,102.0,72.0,76.0,58.0,71.0,61.0,59.0,51.0,46.0
+SCE,School of Engineering,Structural Engineering with Architecture,2026,8.0,9.0,12.0,87.0,77.0,75.0,48.0,61.0,61.0,42.0,47.0,46.0
+SCE,School of Geosciences,BSc Geography,2025,7.0,11.0,28.0,60.0,231.0,172.0,65.0,43.0,55.0,39.0,100.0,95.0
+SCE,School of Geosciences,BSc Geography,2026,0.0,15.0,22.0,44.0,177.0,137.0,70.0,58.0,82.0,31.0,103.0,113.0
+SCE,School of Geosciences,Earth Sciences,2025,25.0,19.0,29.0,327.0,252.0,169.0,75.0,77.0,71.0,246.0,193.0,120.0
+SCE,School of Geosciences,Earth Sciences,2026,17.0,28.0,26.0,283.0,232.0,159.0,77.0,86.0,82.0,219.0,200.0,131.0
+SCE,School of Geosciences,Ecological Sciences,2025,,,19.0,,,103.0,,,67.0,,,69.0
+SCE,School of Geosciences,MA Geography,2025,,38.0,39.0,59.0,335.0,145.0,86.0,61.0,87.0,51.0,204.0,126.0
+SCE,School of Geosciences,MA Geography,2026,6.0,31.0,39.0,65.0,371.0,169.0,89.0,53.0,92.0,58.0,198.0,156.0
+SCE,School of Informatics,Informatics,2025,159.0,44.0,130.0,2942.0,740.0,747.0,41.0,32.0,40.0,1204.0,239.0,299.0
+SCE,School of Informatics,Informatics,2026,233.0,46.0,129.0,2988.0,700.0,651.0,49.0,36.0,47.0,1452.0,253.0,309.0
+SCE,School of Mathematics,Mathematics,2025,154.0,68.0,96.0,1724.0,853.0,436.0,50.0,43.0,62.0,867.0,371.0,269.0
+SCE,School of Mathematics,Mathematics,2026,167.0,42.0,77.0,1544.0,618.0,401.0,73.0,53.0,65.0,1123.0,330.0,260.0
+SCE,School of Physics and Astronomy,Physics,2025,111.0,72.0,105.0,1009.0,774.0,451.0,78.0,53.0,76.0,784.0,412.0,342.0
+SCE,School of Physics and Astronomy,Physics,2026,112.0,65.0,99.0,1087.0,639.0,411.0,81.0,65.0,82.0,885.0,417.0,335.0
